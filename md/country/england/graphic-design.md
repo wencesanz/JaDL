@@ -1,6 +1,6 @@
 ---
 title: "Graphic Design studios in England · Just a Design List"
-description: "140 independent studios working in graphic design in England, from the Just a Design List index."
+description: "141 independent studios working in graphic design in England, from the Just a Design List index."
 url: "https://justadesignlist.com/country/england/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in England
 
-140 independent studios working in graphic design in England, from the Just a Design List index.
+141 independent studios working in graphic design in England, from the Just a Design List index.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England
@@ -35,6 +35,7 @@ Country · Graphic Design
 - [Bureau Antoine Roux](https://justadesignlist.com/studio/bureau-antoine-roux) — Paris, London, England, France
 - [Canefantasma](https://justadesignlist.com/studio/canefantasma) — Cambridge, England
 - [Cartlidge Levene](https://justadesignlist.com/studio/cartlidge-levene) — London, England
+- [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio) — Oxfordshire, England
 - [Chris Chapman](https://justadesignlist.com/studio/chris-chapman) — London, England
 - [Colville-Walker](https://justadesignlist.com/studio/colville-walker) — London, England
 - [Combination](https://justadesignlist.com/studio/combination) — London, England

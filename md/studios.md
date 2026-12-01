@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1490 design studios and independent designers, A to Z."
+description: "Browse the full index of 1493 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1490 studios and designers
+# All 1493 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -70,6 +70,7 @@ The List
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia · Branding, Motion, Interactive/Digital, Packaging, Illustration
 - [Alvan](https://justadesignlist.com/studio/alvan) — Helsinki, Finland · Branding, Graphic Design, Motion, Interactive/Digital, Typography, Packaging
 - [Alvaro Dominguez](https://justadesignlist.com/studio/alvaro-dominguez) — New York, USA · Graphic Design
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA · Branding, Graphic Design, Typography, Motion, Interactive/Digital
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA · Industrial Design, Interactive/Digital, Packaging, Branding
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain · Branding, Graphic Design, Motion, Interactive/Digital
 - [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt) — Berlin, Germany · Branding, Interactive/Digital
@@ -254,6 +255,7 @@ The List
 - [Casamira](https://justadesignlist.com/studio/casamira) — Barcelona, Spain · Graphic Design, Typography, Illustration, Branding
 - [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA · Branding, Graphic Design, Interactive/Digital, Packaging, Motion, Advertising/Campaigns
 - [Caserne](https://justadesignlist.com/studio/caserne) — Montreal, Canada · Branding, Graphic Design, Advertising/Campaigns, Interactive/Digital, Packaging
+- [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio) — Oxfordshire, England · Graphic Design
 - [CATK](https://justadesignlist.com/studio/catk) — Berlin, Germany · Branding, Advertising/Campaigns, Motion, Interactive/Digital
 - [CCRZ](https://justadesignlist.com/studio/ccrz) — Balerna, Switzerland · Anzano del Parco, Italy · Graphic Design, Branding, Packaging, Interactive/Digital
 - [Cécile + Roger](https://justadesignlist.com/studio/cecile-roger) — Genève, Switzerland · Graphic Design
@@ -932,6 +934,7 @@ The List
 - [Object-Matter](https://justadesignlist.com/studio/object-matter) — Los Angeles, USA · Branding, Graphic Design, Illustration, Packaging, Interactive/Digital, Motion, Advertising/Campaigns
 - [Obys Agency](https://justadesignlist.com/studio/obys-agency) — Amsterdam, The Netherlands · Warsaw, Poland · Berlin, Germany · Interactive/Digital, Branding, Motion
 - [Odd works](https://justadesignlist.com/studio/odd-works) — Lisbon, Portugal · London, England · Branding, Graphic Design, Motion, Typography
+- [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA · Branding, Graphic Design, Industrial Design
 - [Office of Joe Diver](https://justadesignlist.com/studio/office-of-joe-diver) — London, England · Branding, Interactive/Digital, Advertising/Campaigns
 - [Office of Overview](https://justadesignlist.com/studio/office-of-overview) — London, England · Branding, Graphic Design
 - [Ofform Studio](https://justadesignlist.com/studio/ofform-studio) — Paris, France · Branding, Graphic Design, Interactive/Digital

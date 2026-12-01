@@ -1,6 +1,6 @@
 ---
 title: "Graphic Design studios in New York · Just a Design List"
-description: "95 independent studios working in graphic design in New York, from the Just a Design List index."
+description: "97 independent studios working in graphic design in New York, from the Just a Design List index."
 url: "https://justadesignlist.com/city/new-york/graphic-design"
 ---
 
@@ -10,13 +10,14 @@ City · Graphic Design
 
 # Graphic Design in New York
 
-95 independent studios working in graphic design in New York, from the Just a Design List index.
+97 independent studios working in graphic design in New York, from the Just a Design List index.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
 - [Alexander Shoukas](https://justadesignlist.com/studio/alexander-shoukas) — New York, USA
 - [Alvaro Dominguez](https://justadesignlist.com/studio/alvaro-dominguez) — New York, USA
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [ANTIANTI](https://justadesignlist.com/studio/antianti) — New York, USA
 - [Arce Studio](https://justadesignlist.com/studio/arce-studio) — Madrid, New York, Spain, USA
 - [Axel Peemöller](https://justadesignlist.com/studio/axel-peemoller) — New York, USA
@@ -70,6 +71,7 @@ City · Graphic Design
 - [Noah Beckwith](https://justadesignlist.com/studio/noah-beckwith) — New York, USA
 - [Non-Objective](https://justadesignlist.com/studio/non-objective) — Seoul, New York, South Korea, USA
 - [NR2154](https://justadesignlist.com/studio/nr2154) — New York, Copenhagen, Paris, USA, Denmark, France
+- [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA
 - [order](https://justadesignlist.com/studio/order) — New York, USA
 - [Ordinary People](https://justadesignlist.com/studio/ordinary-people) — Seoul, New York, South Korea, USA
 - [OTM©](https://justadesignlist.com/studio/otm) — New York, USA

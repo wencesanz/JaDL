@@ -1,6 +1,6 @@
 ---
 title: "Branding design studios in New York · Just a Design List"
-description: "139 independent studios working in branding in New York, from the Just a Design List index."
+description: "141 independent studios working in branding in New York, from the Just a Design List index."
 url: "https://justadesignlist.com/city/new-york/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in New York
 
-139 independent studios working in branding in New York, from the Just a Design List index.
+141 independent studios working in branding in New York, from the Just a Design List index.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -18,6 +18,7 @@ City · Branding
 - [50,000feet](https://justadesignlist.com/studio/50-000feet) — Chicago, New York, USA
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Ania et Lucie](https://justadesignlist.com/studio/ania-et-lucie) — New York, USA
 - [ANTIANTI](https://justadesignlist.com/studio/antianti) — New York, USA
@@ -102,6 +103,7 @@ City · Branding
 - [Noë & Associates](https://justadesignlist.com/studio/noe-and-associates) — New York, London, Dubai, USA, England, United Arab Emirates
 - [Non-Objective](https://justadesignlist.com/studio/non-objective) — Seoul, New York, South Korea, USA
 - [NR2154](https://justadesignlist.com/studio/nr2154) — New York, Copenhagen, Paris, USA, Denmark, France
+- [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA
 - [order](https://justadesignlist.com/studio/order) — New York, USA
 - [OTM©](https://justadesignlist.com/studio/otm) — New York, USA
 - [Parasol](https://justadesignlist.com/studio/parasol) — Stockholm, Barcelona, New York, Sweden, Spain, USA

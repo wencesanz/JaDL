@@ -1,6 +1,6 @@
 ---
 title: "Design studios in the UK & Ireland · Just a Design List"
-description: "244 independent design studios and designers based in the UK & Ireland, from the Just a Design List index. Browse by country, city and discipline."
+description: "245 independent design studios and designers based in the UK & Ireland, from the Just a Design List index. Browse by country, city and discipline."
 url: "https://justadesignlist.com/region/uk-and-ireland"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # UK & Ireland
 
-244 independent design studios and designers based in the UK & Ireland, from the Just a Design List index. Browse by country, city and discipline.
+245 independent design studios and designers based in the UK & Ireland, from the Just a Design List index. Browse by country, city and discipline.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -52,6 +52,7 @@ Region
 - [Bureau for Visual Affairs](https://justadesignlist.com/studio/bureau-for-visual-affairs) — London, Berlin, England, Germany
 - [Canefantasma](https://justadesignlist.com/studio/canefantasma) — Cambridge, England
 - [Cartlidge Levene](https://justadesignlist.com/studio/cartlidge-levene) — London, England
+- [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio) — Oxfordshire, England
 - [Charles Smith Design](https://justadesignlist.com/studio/charles-smith-design) — London, England
 - [Chris Chapman](https://justadesignlist.com/studio/chris-chapman) — London, England
 - [Clever Ghost](https://justadesignlist.com/studio/clever-ghost) — Holywood, Northern Ireland
@@ -211,7 +212,6 @@ Region
 - [Soft Power](https://justadesignlist.com/studio/soft-power) — London, England
 - [Something](https://justadesignlist.com/studio/something) — London, New South Wales, England, Australia
 - [Sophie O’Connor](https://justadesignlist.com/studio/sophie-o-connor) — Manchester, England
-- [SOUP](https://justadesignlist.com/studio/soup) — London, England
 
 ---
 

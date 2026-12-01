@@ -1,6 +1,6 @@
 ---
 title: "Motion design studios in USA · Just a Design List"
-description: "50 independent studios working in motion in USA, from the Just a Design List index."
+description: "51 independent studios working in motion in USA, from the Just a Design List index."
 url: "https://justadesignlist.com/country/usa/motion"
 ---
 
@@ -10,9 +10,10 @@ Country · Motion
 
 # Motion in USA
 
-50 independent studios working in motion in USA, from the Just a Design List index.
+51 independent studios working in motion in USA, from the Just a Design List index.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 - [Axel Peemöller](https://justadesignlist.com/studio/axel-peemoller) — New York, USA
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam

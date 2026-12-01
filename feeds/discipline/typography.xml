@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/discipline/typography</link>
     <description>New additions to Just a Design List: Typography studios.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 10:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:38:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/typography.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amanda Guo</title>
+      <link>https://justadesignlist.com/studio/amanda-guo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/amanda-guo</guid>
+      <pubDate>Mon, 30 Nov 2026 14:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Motion · Interactive/Digital — New York, USA. https://byamandaguo.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Pifarré–Vallejo Studio</title>
       <link>https://justadesignlist.com/studio/pifarre-vallejo-studio</link>
@@ -329,15 +341,6 @@
       <category>Interactive/Digital</category>
       <category>Packaging</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>MuirMcNeil</title>
-      <link>https://justadesignlist.com/studio/muirmcneil</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/muirmcneil</guid>
-      <pubDate>Thu, 10 Sep 2026 08:38:00 GMT</pubDate>
-      <description>Graphic Design · Typography — London, England. https://muirmcneil.com/</description>
-      <category>Graphic Design</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

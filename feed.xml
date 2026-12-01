@@ -5,8 +5,38 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:01:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:26:43 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amanda Guo</title>
+      <link>https://byamandaguo.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/amanda-guo</guid>
+      <pubDate>Mon, 30 Nov 2026 14:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Motion · Interactive/Digital — New York, USA.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Casey Roarty Studio</title>
+      <link>https://caseyroarty.studio/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/casey-roarty-studio</guid>
+      <pubDate>Mon, 30 Nov 2026 14:36:00 GMT</pubDate>
+      <description>Graphic Design — Oxfordshire, England.</description>
+      <category>Graphic Design</category>
+    </item>
+    <item>
+      <title>Office Ben Ganz</title>
+      <link>https://officebenganz.com/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/office-ben-ganz</guid>
+      <pubDate>Mon, 30 Nov 2026 14:33:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Industrial Design — New York, USA.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Heim+Viladrich</title>
       <link>https://heimviladrich.com</link>
@@ -274,39 +304,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Typography</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Oleg Vishnevsky</title>
-      <link>https://lovelyfriendly.com/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/oleg-vishnevsky</guid>
-      <pubDate>Mon, 16 Nov 2026 11:56:00 GMT</pubDate>
-      <description>Interactive/Digital · Branding · Graphic Design — Tbilisi, Georgia.</description>
-      <category>Interactive/Digital</category>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>adaaap</title>
-      <link>https://adaaap.com/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/adaaap</guid>
-      <pubDate>Mon, 16 Nov 2026 09:28:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — Bordeaux, France.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Michael Verze</title>
-      <link>https://www.micheleverze.com/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/michael-verze</guid>
-      <pubDate>Fri, 13 Nov 2026 09:46:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Illustration · Motion · Packaging · Interactive/Digital — Sydney, Australia.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Illustration</category>
-      <category>Motion</category>
       <category>Packaging</category>
       <category>Interactive/Digital</category>
     </item>

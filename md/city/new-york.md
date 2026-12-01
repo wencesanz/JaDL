@@ -1,6 +1,6 @@
 ---
 title: "Design studios in New York · Just a Design List"
-description: "172 independent design studios based in New York, from the Just a Design List index. Browse by discipline."
+description: "174 independent design studios based in New York, from the Just a Design List index. Browse by discipline."
 url: "https://justadesignlist.com/city/new-york"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # New York
 
-172 independent design studios based in New York, from the Just a Design List index. Browse by discipline.
+174 independent design studios based in New York, from the Just a Design List index. Browse by discipline.
 
-By discipline: [Branding design studios in New York](https://justadesignlist.com/city/new-york/branding) (139), [Graphic Design studios in New York](https://justadesignlist.com/city/new-york/graphic-design) (95), [Interactive/Digital design studios in New York](https://justadesignlist.com/city/new-york/interactive-digital) (84), [Packaging design studios in New York](https://justadesignlist.com/city/new-york/packaging) (49), [Motion design studios in New York](https://justadesignlist.com/city/new-york/motion) (28), [Typography design studios in New York](https://justadesignlist.com/city/new-york/typography) (27), [Advertising/Campaigns design studios in New York](https://justadesignlist.com/city/new-york/advertising-campaigns) (14), [Illustration design studios in New York](https://justadesignlist.com/city/new-york/illustration) (8)
+By discipline: [Branding design studios in New York](https://justadesignlist.com/city/new-york/branding) (141), [Graphic Design studios in New York](https://justadesignlist.com/city/new-york/graphic-design) (97), [Interactive/Digital design studios in New York](https://justadesignlist.com/city/new-york/interactive-digital) (85), [Packaging design studios in New York](https://justadesignlist.com/city/new-york/packaging) (49), [Motion design studios in New York](https://justadesignlist.com/city/new-york/motion) (29), [Typography design studios in New York](https://justadesignlist.com/city/new-york/typography) (28), [Advertising/Campaigns design studios in New York](https://justadesignlist.com/city/new-york/advertising-campaigns) (14), [Illustration design studios in New York](https://justadesignlist.com/city/new-york/illustration) (8)
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -22,6 +22,7 @@ By discipline: [Branding design studios in New York](https://justadesignlist.com
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
 - [Alexander Shoukas](https://justadesignlist.com/studio/alexander-shoukas) — New York, USA
 - [Alvaro Dominguez](https://justadesignlist.com/studio/alvaro-dominguez) — New York, USA
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Ania et Lucie](https://justadesignlist.com/studio/ania-et-lucie) — New York, USA
 - [ANTIANTI](https://justadesignlist.com/studio/antianti) — New York, USA
@@ -125,6 +126,7 @@ By discipline: [Branding design studios in New York](https://justadesignlist.com
 - [Noë & Associates](https://justadesignlist.com/studio/noe-and-associates) — New York, London, Dubai, USA, England, United Arab Emirates
 - [Non-Objective](https://justadesignlist.com/studio/non-objective) — Seoul, New York, South Korea, USA
 - [NR2154](https://justadesignlist.com/studio/nr2154) — New York, Copenhagen, Paris, USA, Denmark, France
+- [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA
 - [order](https://justadesignlist.com/studio/order) — New York, USA
 - [Ordinary People](https://justadesignlist.com/studio/ordinary-people) — Seoul, New York, South Korea, USA
 - [OTM©](https://justadesignlist.com/studio/otm) — New York, USA

@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/discipline/interactive-digital</link>
     <description>New additions to Just a Design List: Interactive/Digital studios.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 18:54:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:38:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/interactive-digital.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amanda Guo</title>
+      <link>https://justadesignlist.com/studio/amanda-guo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/amanda-guo</guid>
+      <pubDate>Mon, 30 Nov 2026 14:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Motion · Interactive/Digital — New York, USA. https://byamandaguo.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Folder</title>
       <link>https://justadesignlist.com/studio/folder</link>
@@ -325,18 +337,6 @@
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>Domino New York</title>
-      <link>https://justadesignlist.com/studio/domino-new-york</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/domino-new-york</guid>
-      <pubDate>Wed, 04 Nov 2026 09:27:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Typography · Interactive/Digital — New York, USA. https://www.dominony.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Typography</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

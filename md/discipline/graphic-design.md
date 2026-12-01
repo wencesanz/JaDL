@@ -1,6 +1,6 @@
 ---
 title: "Graphic Design studios · Just a Design List"
-description: "916 independent studios and designers working in graphic design, collected in the Just a Design List index. Browse by country and city."
+description: "919 independent studios and designers working in graphic design, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Graphic Design
 
-916 independent studios and designers working in graphic design, collected in the Just a Design List index. Browse by country and city.
+919 independent studios and designers working in graphic design, collected in the Just a Design List index. Browse by country and city.
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
@@ -47,6 +47,7 @@ Discipline
 - [alonglongtime](https://justadesignlist.com/studio/alonglongtime) — Hong Kong, China
 - [Alvan](https://justadesignlist.com/studio/alvan) — Helsinki, Finland
 - [Alvaro Dominguez](https://justadesignlist.com/studio/alvaro-dominguez) — New York, USA
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [and atelier](https://justadesignlist.com/studio/and-atelier) — Porto, Portugal
 - [ANDMADE Inc.](https://justadesignlist.com/studio/andmade-inc) — Tokyo, Japan
@@ -162,6 +163,7 @@ Discipline
 - [Casamira](https://justadesignlist.com/studio/casamira) — Barcelona, Spain
 - [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA
 - [Caserne](https://justadesignlist.com/studio/caserne) — Montreal, Canada
+- [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio) — Oxfordshire, England
 - [CCRZ](https://justadesignlist.com/studio/ccrz) — Balerna, Anzano del Parco, Switzerland, Italy
 - [Cécile + Roger](https://justadesignlist.com/studio/cecile-roger) — Genève, Switzerland
 - [Celta](https://justadesignlist.com/studio/celta) — Antwerp, Belgium
@@ -210,8 +212,6 @@ Discipline
 - [CRV by Josiah Craven](https://justadesignlist.com/studio/crv-by-josiah-craven) — Manchester, England
 - [Crystal Zapata](https://justadesignlist.com/studio/crystal-zapata) — Chicago, USA
 - [Cuchillo©](https://justadesignlist.com/studio/cuchillo) — Bilbao, Spain
-- [Cul De Sac Studio](https://justadesignlist.com/studio/cul-de-sac-studio) — Los Angeles, USA
-- [D. Kim](https://justadesignlist.com/studio/d-kim) — San Francisco, USA
 
 ---
 

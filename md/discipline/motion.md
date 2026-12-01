@@ -1,6 +1,6 @@
 ---
 title: "Motion design studios · Just a Design List"
-description: "232 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city."
+description: "233 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/motion"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Motion
 
-232 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city.
+233 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -28,6 +28,7 @@ Discipline
 - [Alphabetical](https://justadesignlist.com/studio/alphabetical) — London, England
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia
 - [Alvan](https://justadesignlist.com/studio/alvan) — Helsinki, Finland
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Anna Bosch](https://justadesignlist.com/studio/anna-bosch) — Banyoles, Spain
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
@@ -211,7 +212,6 @@ Discipline
 - [studio marcus kraft](https://justadesignlist.com/studio/studio-marcus-kraft) — Zurich, Switzerland
 - [Studio Miko](https://justadesignlist.com/studio/studio-miko) — Norwich, England
 - [Studio NMW](https://justadesignlist.com/studio/studio-nmw) — New York, USA
-- [Studio Odea](https://justadesignlist.com/studio/studio-odea) — Sydney, Brisbane, Australia
 
 ---
 

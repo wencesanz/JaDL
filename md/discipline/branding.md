@@ -1,6 +1,6 @@
 ---
 title: "Branding design studios · Just a Design List"
-description: "1186 independent studios and designers working in branding, collected in the Just a Design List index. Browse by country and city."
+description: "1188 independent studios and designers working in branding, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/branding"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Branding
 
-1186 independent studios and designers working in branding, collected in the Just a Design List index. Browse by country and city.
+1188 independent studios and designers working in branding, collected in the Just a Design List index. Browse by country and city.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -63,6 +63,7 @@ Discipline
 - [Alphamark™](https://justadesignlist.com/studio/alphamark) — Skopje, North Macedonia
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia
 - [Alvan](https://justadesignlist.com/studio/alvan) — Helsinki, Finland
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt) — Berlin, Germany
@@ -211,7 +212,6 @@ Discipline
 - [Casamira](https://justadesignlist.com/studio/casamira) — Barcelona, Spain
 - [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA
 - [Caserne](https://justadesignlist.com/studio/caserne) — Montreal, Canada
-- [CATK](https://justadesignlist.com/studio/catk) — Berlin, Germany
 
 ---
 

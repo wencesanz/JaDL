@@ -1,6 +1,6 @@
 ---
 title: "Typography design studios in USA · Just a Design List"
-description: "49 independent studios working in typography in USA, from the Just a Design List index."
+description: "50 independent studios working in typography in USA, from the Just a Design List index."
 url: "https://justadesignlist.com/country/usa/typography"
 ---
 
@@ -10,10 +10,11 @@ Country · Typography
 
 # Typography in USA
 
-49 independent studios working in typography in USA, from the Just a Design List index.
+50 independent studios working in typography in USA, from the Just a Design List index.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Ayaka B. Ito](https://justadesignlist.com/studio/ayaka-b-ito) — New York, Tokyo, USA, Japan
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Ben Fehrman-Lee](https://justadesignlist.com/studio/ben-fehrman-lee) — New York, USA

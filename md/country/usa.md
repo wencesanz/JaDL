@@ -1,6 +1,6 @@
 ---
 title: "Design studios in USA · Just a Design List"
-description: "337 independent design studios and practices based in USA. A curated index — browse by city and discipline."
+description: "339 independent design studios and practices based in USA. A curated index — browse by city and discipline."
 url: "https://justadesignlist.com/country/usa"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # USA
 
-337 independent design studios and practices based in USA. A curated index — browse by city and discipline.
+339 independent design studios and practices based in USA. A curated index — browse by city and discipline.
 
-By discipline: [Branding design studios in USA](https://justadesignlist.com/country/usa/branding) (271), [Graphic Design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (181), [Interactive/Digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (160), [Packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (110), [Motion design studios in USA](https://justadesignlist.com/country/usa/motion) (50), [Typography design studios in USA](https://justadesignlist.com/country/usa/typography) (49), [Advertising/Campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [Illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30)
+By discipline: [Branding design studios in USA](https://justadesignlist.com/country/usa/branding) (273), [Graphic Design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (183), [Interactive/Digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (161), [Packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (110), [Motion design studios in USA](https://justadesignlist.com/country/usa/motion) (51), [Typography design studios in USA](https://justadesignlist.com/country/usa/typography) (50), [Advertising/Campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [Illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30), [Industrial Design studios in USA](https://justadesignlist.com/country/usa/industrial-design) (5)
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -27,6 +27,7 @@ By discipline: [Branding design studios in USA](https://justadesignlist.com/coun
 - [Alexander Shoukas](https://justadesignlist.com/studio/alexander-shoukas) — New York, USA
 - [All True](https://justadesignlist.com/studio/all-true) — Springfield, USA
 - [Alvaro Dominguez](https://justadesignlist.com/studio/alvaro-dominguez) — New York, USA
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Andre do Amaral](https://justadesignlist.com/studio/andre-do-amaral) — Los Angeles, USA
@@ -213,7 +214,6 @@ By discipline: [Branding design studios in USA](https://justadesignlist.com/coun
 - [Mouthwash Studio](https://justadesignlist.com/studio/mouthwash-studio) — Los Angeles, USA
 - [Movetic](https://justadesignlist.com/studio/movetic) — San Diego, USA
 - [Moxie Sozo](https://justadesignlist.com/studio/moxie-sozo) — Boulder, USA
-- [Mucca](https://justadesignlist.com/studio/mucca) — New York, USA
 
 ---
 

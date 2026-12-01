@@ -1,6 +1,6 @@
 ---
 title: "Design studios in North America · Just a Design List"
-description: "349 independent design studios and designers based in North America, from the Just a Design List index. Browse by country, city and discipline."
+description: "351 independent design studios and designers based in North America, from the Just a Design List index. Browse by country, city and discipline."
 url: "https://justadesignlist.com/region/north-america"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # North America
 
-349 independent design studios and designers based in North America, from the Just a Design List index. Browse by country, city and discipline.
+351 independent design studios and designers based in North America, from the Just a Design List index. Browse by country, city and discipline.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China
@@ -25,6 +25,7 @@ Region
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [All True](https://justadesignlist.com/studio/all-true) — Springfield, USA
 - [Alvaro Dominguez](https://justadesignlist.com/studio/alvaro-dominguez) — New York, USA
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Andre do Amaral](https://justadesignlist.com/studio/andre-do-amaral) — Los Angeles, USA
@@ -211,7 +212,6 @@ Region
 - [Matija Gabrilo](https://justadesignlist.com/studio/matija-gabrilo) — Vancouver, Canada
 - [Matt van Leeuwen](https://justadesignlist.com/studio/matt-van-leeuwen) — New York, USA
 - [Matt Wiley](https://justadesignlist.com/studio/matt-wiley) — New York, USA
-- [Mayda](https://justadesignlist.com/studio/mayda) — New York, USA
 
 ---
 

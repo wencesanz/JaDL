@@ -1,12 +1,12 @@
 ---
 title: "TYPO72TYPO — Typography, Oxfordshire, England · Just a Design List"
-description: "TYPO72TYPO: typography practice based in Oxfordshire, England. One of 2 studios from Oxfordshire on Just a Design List, added in August 2026."
+description: "TYPO72TYPO: typography practice based in Oxfordshire, England. One of 3 studios from Oxfordshire on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/typo72typo"
 ---
 
 # TYPO72TYPO
 
-TYPO72TYPO: typography practice based in Oxfordshire, England. One of 2 studios from Oxfordshire on Just a Design List, added in August 2026.
+TYPO72TYPO: typography practice based in Oxfordshire, England. One of 3 studios from Oxfordshire on Just a Design List, added in August 2026.
 
 - **Discipline:** Typography
 - **City:** Oxfordshire
@@ -21,6 +21,7 @@ TYPO72TYPO: typography practice based in Oxfordshire, England. One of 2 studios 
 
 ## More from Oxfordshire
 
+- [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio)
 - [Lunqdvist & Dallyn](https://justadesignlist.com/studio/lunqdvist-and-dallyn)
 
 ---

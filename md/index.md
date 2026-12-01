@@ -1,10 +1,10 @@
 ---
 title: "Just a Design List — A curated directory of design practices"
-description: "A slow, curated index of design studios and independent designers. 1490 entries across 176 countries."
+description: "A slow, curated index of design studios and independent designers. 1493 entries across 176 countries."
 url: "https://justadesignlist.com/"
 ---
 
-# 1490 design studios and independent designers, collected without ranking.
+# 1493 design studios and independent designers, collected without ranking.
 
 A working index of studios and independent designers whose practice the editor finds worth returning to. Entries are collected slowly, without ranking, and each is kept short on purpose — a pointer, not a review. Navigate by discipline, geography, or simply read it as a list.
 
@@ -12,6 +12,9 @@ A working index of studios and independent designers whose practice the editor f
 
 ## Recent additions
 
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
+- [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio) — Oxfordshire, England
+- [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA
 - [Heim+Viladrich](https://justadesignlist.com/studio/heim-viladrich) — Fabrègues, France
 - [Folder](https://justadesignlist.com/studio/folder) — Los Angeles, USA
 - [Studio Erimus](https://justadesignlist.com/studio/studio-erimus) — Bordeaux, France
@@ -29,27 +32,24 @@ A working index of studios and independent designers whose practice the editor f
 - [Massive](https://justadesignlist.com/studio/massive) — Los Angeles, USA
 - [Tom Mussak](https://justadesignlist.com/studio/tom-mussak) — England
 - [Pifarré–Vallejo Studio](https://justadesignlist.com/studio/pifarre-vallejo-studio) — Barcelona, Spain
-- [FLUORO®](https://justadesignlist.com/studio/fluoro) — London, England
-- [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, England · Madrid, Spain
-- [Roots](https://justadesignlist.com/studio/roots) — Singapore
 
 ## By discipline
 
-- [Branding](https://justadesignlist.com/discipline/branding) (1186)
-- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (916)
-- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (735)
+- [Branding](https://justadesignlist.com/discipline/branding) (1188)
+- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (919)
+- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (736)
 - [Packaging](https://justadesignlist.com/discipline/packaging) (471)
-- [Motion](https://justadesignlist.com/discipline/motion) (232)
-- [Typography](https://justadesignlist.com/discipline/typography) (195)
+- [Motion](https://justadesignlist.com/discipline/motion) (233)
+- [Typography](https://justadesignlist.com/discipline/typography) (196)
 - [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (143)
 - [Illustration](https://justadesignlist.com/discipline/illustration) (115)
-- [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (15)
+- [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (16)
 
 ## By region
 
 - [Iberia](https://justadesignlist.com/region/iberia) (204)
-- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (244)
-- [North America](https://justadesignlist.com/region/north-america) (349)
+- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (245)
+- [North America](https://justadesignlist.com/region/north-america) (351)
 - [Nordics](https://justadesignlist.com/region/nordics) (110)
 - [Oceania](https://justadesignlist.com/region/oceania) (95)
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (391)
@@ -57,8 +57,8 @@ A working index of studios and independent designers whose practice the editor f
 
 ## Most represented countries
 
-- [USA](https://justadesignlist.com/country/usa) (337)
-- [England](https://justadesignlist.com/country/england) (247)
+- [USA](https://justadesignlist.com/country/usa) (339)
+- [England](https://justadesignlist.com/country/england) (248)
 - [Spain](https://justadesignlist.com/country/spain) (202)
 - [Germany](https://justadesignlist.com/country/germany) (101)
 - [Australia](https://justadesignlist.com/country/australia) (93)

@@ -1,6 +1,6 @@
 ---
 title: "Typography design studios · Just a Design List"
-description: "195 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city."
+description: "196 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/typography"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Typography
 
-195 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city.
+196 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -21,6 +21,7 @@ Discipline
 - [All Purpose](https://justadesignlist.com/studio/all-purpose) — London, England
 - [Alphabetical](https://justadesignlist.com/studio/alphabetical) — London, England
 - [Alvan](https://justadesignlist.com/studio/alvan) — Helsinki, Finland
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain
 - [Anti Average®](https://justadesignlist.com/studio/anti-average) — Manchester, England

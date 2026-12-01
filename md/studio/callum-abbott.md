@@ -1,12 +1,12 @@
 ---
 title: "Callum Abbott — Graphic Design, New York, USA · Just a Design List"
-description: "Callum Abbott: graphic design practice based in New York, USA. One of 172 studios from New York on Just a Design List, added in November 2026."
+description: "Callum Abbott: graphic design practice based in New York, USA. One of 174 studios from New York on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/callum-abbott"
 ---
 
 # Callum Abbott
 
-Callum Abbott: graphic design practice based in New York, USA. One of 172 studios from New York on Just a Design List, added in November 2026.
+Callum Abbott: graphic design practice based in New York, USA. One of 174 studios from New York on Just a Design List, added in November 2026.
 
 - **Discipline:** Graphic Design
 - **City:** New York

@@ -1,6 +1,6 @@
 ---
 title: "Design studios in England · Just a Design List"
-description: "247 independent design studios and practices based in England. A curated index — browse by city and discipline."
+description: "248 independent design studios and practices based in England. A curated index — browse by city and discipline."
 url: "https://justadesignlist.com/country/england"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # England
 
-247 independent design studios and practices based in England. A curated index — browse by city and discipline.
+248 independent design studios and practices based in England. A curated index — browse by city and discipline.
 
-By discipline: [Branding design studios in England](https://justadesignlist.com/country/england/branding) (213), [Graphic Design studios in England](https://justadesignlist.com/country/england/graphic-design) (140), [Interactive/Digital design studios in England](https://justadesignlist.com/country/england/interactive-digital) (133), [Packaging design studios in England](https://justadesignlist.com/country/england/packaging) (63), [Motion design studios in England](https://justadesignlist.com/country/england/motion) (50), [Advertising/Campaigns design studios in England](https://justadesignlist.com/country/england/advertising-campaigns) (36), [Typography design studios in England](https://justadesignlist.com/country/england/typography) (33), [Illustration design studios in England](https://justadesignlist.com/country/england/illustration) (18)
+By discipline: [Branding design studios in England](https://justadesignlist.com/country/england/branding) (213), [Graphic Design studios in England](https://justadesignlist.com/country/england/graphic-design) (141), [Interactive/Digital design studios in England](https://justadesignlist.com/country/england/interactive-digital) (133), [Packaging design studios in England](https://justadesignlist.com/country/england/packaging) (63), [Motion design studios in England](https://justadesignlist.com/country/england/motion) (50), [Advertising/Campaigns design studios in England](https://justadesignlist.com/country/england/advertising-campaigns) (36), [Typography design studios in England](https://justadesignlist.com/country/england/typography) (33), [Illustration design studios in England](https://justadesignlist.com/country/england/illustration) (18)
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -58,6 +58,7 @@ By discipline: [Branding design studios in England](https://justadesignlist.com/
 - [Bureau for Visual Affairs](https://justadesignlist.com/studio/bureau-for-visual-affairs) — London, Berlin, England, Germany
 - [Canefantasma](https://justadesignlist.com/studio/canefantasma) — Cambridge, England
 - [Cartlidge Levene](https://justadesignlist.com/studio/cartlidge-levene) — London, England
+- [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio) — Oxfordshire, England
 - [Charles Smith Design](https://justadesignlist.com/studio/charles-smith-design) — London, England
 - [Chris Chapman](https://justadesignlist.com/studio/chris-chapman) — London, England
 - [Colt](https://justadesignlist.com/studio/colt) — London, England
@@ -213,7 +214,6 @@ By discipline: [Branding design studios in England](https://justadesignlist.com/
 - [Significant](https://justadesignlist.com/studio/significant) — London, England
 - [Six](https://justadesignlist.com/studio/six) — Leicester, England
 - [Smiling Wolf](https://justadesignlist.com/studio/smiling-wolf) — Liverpool, England
-- [SocioDesign](https://justadesignlist.com/studio/sociodesign) — London, England
 
 ---
 

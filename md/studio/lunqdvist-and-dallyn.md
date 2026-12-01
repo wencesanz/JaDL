@@ -1,12 +1,12 @@
 ---
 title: "Lunqdvist & Dallyn — Branding, Oxfordshire, England · Just a Design List"
-description: "Lunqdvist & Dallyn: branding, graphic design and typography practice based in Oxfordshire, England. One of 2 studios from Oxfordshire on Just a Design List, added in June 2024."
+description: "Lunqdvist & Dallyn: branding, graphic design and typography practice based in Oxfordshire, England. One of 3 studios from Oxfordshire on Just a Design List, added in June 2024."
 url: "https://justadesignlist.com/studio/lunqdvist-and-dallyn"
 ---
 
 # Lunqdvist & Dallyn
 
-Lunqdvist & Dallyn: branding, graphic design and typography practice based in Oxfordshire, England. One of 2 studios from Oxfordshire on Just a Design List, added in June 2024.
+Lunqdvist & Dallyn: branding, graphic design and typography practice based in Oxfordshire, England. One of 3 studios from Oxfordshire on Just a Design List, added in June 2024.
 
 - **Discipline:** Branding, Graphic Design, Typography, Motion, Interactive/Digital
 - **City:** Oxfordshire
@@ -21,6 +21,7 @@ Lunqdvist & Dallyn: branding, graphic design and typography practice based in Ox
 
 ## More from Oxfordshire
 
+- [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio)
 - [TYPO72TYPO](https://justadesignlist.com/studio/typo72typo)
 
 ---

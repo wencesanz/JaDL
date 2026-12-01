@@ -5,8 +5,30 @@
     <link>https://justadesignlist.com/region/north-america</link>
     <description>New additions to Just a Design List: design studios in North America.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 18:54:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:38:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/north-america.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amanda Guo</title>
+      <link>https://justadesignlist.com/studio/amanda-guo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/amanda-guo</guid>
+      <pubDate>Mon, 30 Nov 2026 14:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Motion · Interactive/Digital — New York, USA. https://byamandaguo.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Office Ben Ganz</title>
+      <link>https://justadesignlist.com/studio/office-ben-ganz</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/office-ben-ganz</guid>
+      <pubDate>Mon, 30 Nov 2026 14:33:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Industrial Design — New York, USA. https://officebenganz.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Folder</title>
       <link>https://justadesignlist.com/studio/folder</link>
@@ -291,26 +313,6 @@
       <description>Branding · Graphic Design · Packaging — Montreal, Canada. https://jmmercier.com/</description>
       <category>Branding</category>
       <category>Graphic Design</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>edition.studio</title>
-      <link>https://justadesignlist.com/studio/edition-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/edition-studio</guid>
-      <pubDate>Mon, 28 Sep 2026 13:25:00 GMT</pubDate>
-      <description>Graphic Design · Interactive/Digital · Typography — New York, USA. https://edition.studio/</description>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Typography</category>
-    </item>
-    <item>
-      <title>Buddy-Buddy</title>
-      <link>https://justadesignlist.com/studio/buddy-buddy</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/buddy-buddy</guid>
-      <pubDate>Mon, 28 Sep 2026 13:06:00 GMT</pubDate>
-      <description>Branding · Illustration · Packaging — Minneapolis, USA. https://buddy-buddy.co/</description>
-      <category>Branding</category>
-      <category>Illustration</category>
       <category>Packaging</category>
     </item>
   </channel>

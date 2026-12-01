@@ -1,6 +1,6 @@
 ---
 title: "Branding design studios in USA · Just a Design List"
-description: "271 independent studios working in branding in USA, from the Just a Design List index."
+description: "273 independent studios working in branding in USA, from the Just a Design List index."
 url: "https://justadesignlist.com/country/usa/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in USA
 
-271 independent studios working in branding in USA, from the Just a Design List index.
+273 independent studios working in branding in USA, from the Just a Design List index.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -20,6 +20,7 @@ Country · Branding
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
 - [All True](https://justadesignlist.com/studio/all-true) — Springfield, USA
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Ania et Lucie](https://justadesignlist.com/studio/ania-et-lucie) — New York, USA
@@ -184,6 +185,7 @@ Country · Branding
 - [Non-Objective](https://justadesignlist.com/studio/non-objective) — Seoul, New York, South Korea, USA
 - [NR2154](https://justadesignlist.com/studio/nr2154) — New York, Copenhagen, Paris, USA, Denmark, France
 - [Object-Matter](https://justadesignlist.com/studio/object-matter) — Los Angeles, USA
+- [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA
 - [Old Friend](https://justadesignlist.com/studio/old-friend) — Portland, USA
 - [One Design Company](https://justadesignlist.com/studio/one-design-company) — Chicago, USA
 - [order](https://justadesignlist.com/studio/order) — New York, USA

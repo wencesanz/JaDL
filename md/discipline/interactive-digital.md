@@ -1,6 +1,6 @@
 ---
 title: "Interactive/Digital design studios · Just a Design List"
-description: "735 independent studios and designers working in interactive/digital, collected in the Just a Design List index. Browse by country and city."
+description: "736 independent studios and designers working in interactive/digital, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Interactive/Digital
 
-735 independent studios and designers working in interactive/digital, collected in the Just a Design List index. Browse by country and city.
+736 independent studios and designers working in interactive/digital, collected in the Just a Design List index. Browse by country and city.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -45,6 +45,7 @@ Discipline
 - [Alphamark™](https://justadesignlist.com/studio/alphamark) — Skopje, North Macedonia
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia
 - [Alvan](https://justadesignlist.com/studio/alvan) — Helsinki, Finland
+- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt) — Berlin, Germany
@@ -211,7 +212,6 @@ Discipline
 - [Esiete](https://justadesignlist.com/studio/esiete) — Barcelona, Spain
 - [Essen](https://justadesignlist.com/studio/essen) — Amsterdam, New York, San Francisco, Stockholm, The Netherlands, USA, Sweden
 - [Essentis](https://justadesignlist.com/studio/essentis) — Porto Alegre, Brazil
-- [EST+6](https://justadesignlist.com/studio/est-6) — New York, Barcelona, USA, Spain
 
 ---
 

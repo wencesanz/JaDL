@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/discipline/motion</link>
     <description>New additions to Just a Design List: Motion studios.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 09:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:38:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/motion.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amanda Guo</title>
+      <link>https://justadesignlist.com/studio/amanda-guo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/amanda-guo</guid>
+      <pubDate>Mon, 30 Nov 2026 14:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Motion · Interactive/Digital — New York, USA. https://byamandaguo.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>North</title>
       <link>https://justadesignlist.com/studio/north</link>
@@ -344,16 +356,6 @@
       <category>Motion</category>
       <category>Interactive/Digital</category>
       <category>Illustration</category>
-    </item>
-    <item>
-      <title>Most Studios</title>
-      <link>https://justadesignlist.com/studio/most-studios</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/most-studios</guid>
-      <pubDate>Fri, 18 Sep 2026 07:58:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital · Motion — Stockholm, Sweden. https://moststudios.com/</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Motion</category>
     </item>
   </channel>
 </rss>
