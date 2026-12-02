@@ -52,13 +52,21 @@ jobs:
       - name: Prerender main pages
         run: node scripts/prerender-pages.mjs && node scripts/markdown.mjs
 
+      # Cloudflare Pages copies of vercel.json, and the share cards as static
+      # files (og/), so the site can also be served from Cloudflare.
+      - name: Cloudflare files and share cards
+        run: |
+          node scripts/cloudflare.mjs
+          npm install --no-save --no-package-lock @vercel/og@0.6.5 react@18.3.1 esbuild@0.24.0 sharp@0.33.5
+          node scripts/og-static.mjs
+
       - name: Commit changes (if any)
         id: commit
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A studios.json sitemap.xml feed.xml studio index.html disciplines.html countries.html cities.html regions.html discipline country city region feeds studios.html geography.html categories.html about.html submit.html 404.html md scripts/https-ok.json vercel.json
-          if [[ -n "$(git status --porcelain studios.json sitemap.xml feed.xml studio index.html disciplines.html countries.html cities.html regions.html discipline country city region feeds studios.html geography.html categories.html about.html submit.html 404.html md scripts/https-ok.json vercel.json)" ]]; then
+          git add -A studios.json sitemap.xml feed.xml studio index.html disciplines.html countries.html cities.html regions.html discipline country city region feeds studios.html geography.html categories.html about.html submit.html 404.html md scripts/https-ok.json vercel.json _headers _redirects _routes.json og
+          if [[ -n "$(git status --porcelain studios.json sitemap.xml feed.xml studio index.html disciplines.html countries.html cities.html regions.html discipline country city region feeds studios.html geography.html categories.html about.html submit.html 404.html md scripts/https-ok.json vercel.json _headers _redirects _routes.json og)" ]]; then
             git commit -m "chore: sync studios from Notion"
             git push
             echo "pushed=true" >> "$GITHUB_OUTPUT"
