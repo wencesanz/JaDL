@@ -45,7 +45,7 @@ window.SITE = {
 
 // Async loader so studios.json isn't inlined (it's ~100KB).
 // Index of own website screenshots (written by the monthly capture task).
-const JADL_SHOTS_READY = fetch("/shots.json", { cache: "no-cache" })
+const JADL_SHOTS_READY = fetch("/shots.json")
   .then((r) => (r.ok ? r.json() : null))
   .then((j) => {
     if (j && j.ref && Array.isArray(j.slugs)) {
