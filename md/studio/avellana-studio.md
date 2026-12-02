@@ -1,12 +1,12 @@
 ---
 title: "Avellana Studio — Branding, Madrid, Spain · Just a Design List"
-description: "Avellana Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2026."
+description: "Avellana Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2026."
 url: "https://justadesignlist.com/studio/avellana-studio"
 ---
 
 # Avellana Studio
 
-Avellana Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2026.
+Avellana Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2026.
 
 - **Discipline:** Branding, Graphic Design, Packaging, Interactive/Digital
 - **City:** Madrid

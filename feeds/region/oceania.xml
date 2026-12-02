@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/region/oceania</link>
     <description>New additions to Just a Design List: design studios in Oceania.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 22:18:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:13:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/oceania.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ortolan</title>
+      <link>https://justadesignlist.com/studio/ortolan</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/ortolan</guid>
+      <pubDate>Tue, 01 Dec 2026 14:13:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Advertising/Campaigns · Interactive/Digital · Packaging — Melbourne, Australia. https://ortolan.com.au/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Advertising/Campaigns</category>
+      <category>Interactive/Digital</category>
+      <category>Packaging</category>
+    </item>
     <item>
       <title>Jeremy Matthews design</title>
       <link>https://justadesignlist.com/studio/jeremy-matthews-design</link>
@@ -306,18 +318,6 @@
       <category>Interactive/Digital</category>
       <category>Advertising/Campaigns</category>
       <category>Motion</category>
-    </item>
-    <item>
-      <title>South</title>
-      <link>https://justadesignlist.com/studio/south</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/south</guid>
-      <pubDate>Thu, 30 Jul 2026 09:20:00 GMT</pubDate>
-      <description>Branding · Packaging · Interactive/Digital · Graphic Design · Advertising/Campaigns — Auckland, New Zealand. https://www.studiosouth.co.nz/</description>
-      <category>Branding</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-      <category>Graphic Design</category>
-      <category>Advertising/Campaigns</category>
     </item>
   </channel>
 </rss>

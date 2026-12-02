@@ -1,12 +1,12 @@
 ---
 title: "Koln Studio — Graphic Design, Madrid, Spain · Just a Design List"
-description: "Koln Studio: graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Koln Studio: graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/koln-studio"
 ---
 
 # Koln Studio
 
-Koln Studio: graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Koln Studio: graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design, Interactive/Digital
 - **City:** Madrid

@@ -1,12 +1,12 @@
 ---
 title: "TERMS — Industrial Design, Melbourne, Australia · Just a Design List"
-description: "TERMS: industrial design practice based in Melbourne, Australia. One of 52 studios from Melbourne on Just a Design List, added in November 2026."
+description: "TERMS: industrial design practice based in Melbourne, Australia. One of 53 studios from Melbourne on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/terms"
 ---
 
 # TERMS
 
-TERMS: industrial design practice based in Melbourne, Australia. One of 52 studios from Melbourne on Just a Design List, added in November 2026.
+TERMS: industrial design practice based in Melbourne, Australia. One of 53 studios from Melbourne on Just a Design List, added in November 2026.
 
 - **Discipline:** Industrial Design
 - **City:** Melbourne

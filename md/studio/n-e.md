@@ -1,12 +1,12 @@
 ---
 title: "N-E — Branding, Madrid, Spain · Just a Design List"
-description: "N-E: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026."
+description: "N-E: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/n-e"
 ---
 
 # N-E
 
-N-E: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026.
+N-E: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Madrid

@@ -1,12 +1,12 @@
 ---
 title: "Samu Coronado — Graphic Design, Madrid, Spain · Just a Design List"
-description: "Samu Coronado: graphic design, branding and illustration practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2023."
+description: "Samu Coronado: graphic design, branding and illustration practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/samu-coronado"
 ---
 
 # Samu Coronado
 
-Samu Coronado: graphic design, branding and illustration practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2023.
+Samu Coronado: graphic design, branding and illustration practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Branding, Illustration, Typography
 - **City:** Madrid

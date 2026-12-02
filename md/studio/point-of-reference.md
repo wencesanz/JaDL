@@ -1,12 +1,12 @@
 ---
 title: "Point Of Reference — Branding, Madrid, Spain · Just a Design List"
-description: "Point Of Reference: branding and graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2026."
+description: "Point Of Reference: branding and graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2026."
 url: "https://justadesignlist.com/studio/point-of-reference"
 ---
 
 # Point Of Reference
 
-Point Of Reference: branding and graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2026.
+Point Of Reference: branding and graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2026.
 
 - **Discipline:** Branding, Graphic Design
 - **City:** Madrid

@@ -1,12 +1,12 @@
 ---
 title: "Propelland — Branding, Madrid, Spain · Just a Design List"
-description: "Propelland: branding, interactive/digital and industrial design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in October 2024."
+description: "Propelland: branding, interactive/digital and industrial design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in October 2024."
 url: "https://justadesignlist.com/studio/propelland"
 ---
 
 # Propelland
 
-Propelland: branding, interactive/digital and industrial design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in October 2024.
+Propelland: branding, interactive/digital and industrial design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in October 2024.
 
 - **Discipline:** Branding, Interactive/Digital, Industrial Design
 - **City:** Madrid, San Francisco, New York

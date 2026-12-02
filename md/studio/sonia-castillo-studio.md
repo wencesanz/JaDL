@@ -1,12 +1,12 @@
 ---
 title: "Sonia Castillo Studio — Branding, Madrid, Spain · Just a Design List"
-description: "Sonia Castillo Studio: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in July 2026."
+description: "Sonia Castillo Studio: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/sonia-castillo-studio"
 ---
 
 # Sonia Castillo Studio
 
-Sonia Castillo Studio: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in July 2026.
+Sonia Castillo Studio: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital, Packaging, Illustration
 - **City:** Madrid

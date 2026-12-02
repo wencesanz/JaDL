@@ -1,6 +1,6 @@
 ---
 title: "Advertising/Campaigns design studios in Australia · Just a Design List"
-description: "14 independent studios working in advertising/campaigns in Australia, from the Just a Design List index."
+description: "15 independent studios working in advertising/campaigns in Australia, from the Just a Design List index."
 url: "https://justadesignlist.com/country/australia/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in Australia
 
-14 independent studios working in advertising/campaigns in Australia, from the Just a Design List index.
+15 independent studios working in advertising/campaigns in Australia, from the Just a Design List index.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [Atollon](https://justadesignlist.com/studio/atollon) — Melbourne, Australia
@@ -19,6 +19,7 @@ Country · Advertising/Campaigns
 - [Lovework Studio](https://justadesignlist.com/studio/lovework-studio) — Brisbane, Australia
 - [Michael Longton](https://justadesignlist.com/studio/michael-longton) — Melbourne, Australia
 - [OIlver Grace](https://justadesignlist.com/studio/oilver-grace) — Melbourne, Australia
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [Primary Works](https://justadesignlist.com/studio/primary-works) — Sydney, Australia
 - [SCCO Studio](https://justadesignlist.com/studio/scco-studio) — Sydney, Australia
 - [Something Great](https://justadesignlist.com/studio/something-great) — Melbourne, Australia

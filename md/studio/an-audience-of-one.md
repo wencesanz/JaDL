@@ -1,12 +1,12 @@
 ---
 title: "An Audience of One — Branding, Madrid, Spain · Just a Design List"
-description: "An Audience of One: branding, graphic design and motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2026."
+description: "An Audience of One: branding, graphic design and motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2026."
 url: "https://justadesignlist.com/studio/an-audience-of-one"
 ---
 
 # An Audience of One
 
-An Audience of One: branding, graphic design and motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2026.
+An Audience of One: branding, graphic design and motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2026.
 
 - **Discipline:** Branding, Graphic Design, Motion, Interactive/Digital
 - **City:** Madrid

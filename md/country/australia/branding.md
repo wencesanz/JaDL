@@ -1,6 +1,6 @@
 ---
 title: "Branding design studios in Australia · Just a Design List"
-description: "82 independent studios working in branding in Australia, from the Just a Design List index."
+description: "83 independent studios working in branding in Australia, from the Just a Design List index."
 url: "https://justadesignlist.com/country/australia/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Australia
 
-82 independent studios working in branding in Australia, from the Just a Design List index.
+83 independent studios working in branding in Australia, from the Just a Design List index.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
@@ -56,6 +56,7 @@ Country · Branding
 - [Never Sit Still](https://justadesignlist.com/studio/never-sit-still) — Sydney, Australia
 - [New Association](https://justadesignlist.com/studio/new-association) — Melbourne, Australia
 - [OIlver Grace](https://justadesignlist.com/studio/oilver-grace) — Melbourne, Australia
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [Parallax Design](https://justadesignlist.com/studio/parallax-design) — Adelaide, Australia
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia
 - [Primary Works](https://justadesignlist.com/studio/primary-works) — Sydney, Australia

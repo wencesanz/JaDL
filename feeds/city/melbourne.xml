@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/city/melbourne</link>
     <description>New additions to Just a Design List: design studios in Melbourne.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 21 Nov 2026 10:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:13:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/melbourne.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ortolan</title>
+      <link>https://justadesignlist.com/studio/ortolan</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/ortolan</guid>
+      <pubDate>Tue, 01 Dec 2026 14:13:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Advertising/Campaigns · Interactive/Digital · Packaging — Melbourne, Australia. https://ortolan.com.au/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Advertising/Campaigns</category>
+      <category>Interactive/Digital</category>
+      <category>Packaging</category>
+    </item>
     <item>
       <title>TERMS</title>
       <link>https://justadesignlist.com/studio/terms</link>
@@ -308,15 +320,6 @@
       <description>Branding · Motion · Interactive/Digital — Helsinki, Finland. https://www.kallan.co/</description>
       <category>Branding</category>
       <category>Motion</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>New Association</title>
-      <link>https://justadesignlist.com/studio/new-association</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/new-association</guid>
-      <pubDate>Wed, 16 Apr 2025 13:07:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital — Melbourne, Australia. https://newassoc.world/</description>
-      <category>Branding</category>
       <category>Interactive/Digital</category>
     </item>
   </channel>

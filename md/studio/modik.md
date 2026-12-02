@@ -1,12 +1,12 @@
 ---
 title: "Modik — Motion, Madrid, Spain · Just a Design List"
-description: "Modik: motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Modik: motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/modik"
 ---
 
 # Modik
 
-Modik: motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Modik: motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Motion
 - **City:** Madrid

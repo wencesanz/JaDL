@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Madrid · Just a Design List"
-description: "52 independent design studios based in Madrid, from the Just a Design List index. Browse by discipline."
+description: "53 independent design studios based in Madrid, from the Just a Design List index. Browse by discipline."
 url: "https://justadesignlist.com/city/madrid"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Madrid
 
-52 independent design studios based in Madrid, from the Just a Design List index. Browse by discipline.
+53 independent design studios based in Madrid, from the Just a Design List index. Browse by discipline.
 
-By discipline: [Branding design studios in Madrid](https://justadesignlist.com/city/madrid/branding) (39), [Graphic Design studios in Madrid](https://justadesignlist.com/city/madrid/graphic-design) (36), [Interactive/Digital design studios in Madrid](https://justadesignlist.com/city/madrid/interactive-digital) (28), [Packaging design studios in Madrid](https://justadesignlist.com/city/madrid/packaging) (17), [Motion design studios in Madrid](https://justadesignlist.com/city/madrid/motion) (9), [Typography design studios in Madrid](https://justadesignlist.com/city/madrid/typography) (8), [Illustration design studios in Madrid](https://justadesignlist.com/city/madrid/illustration) (7)
+By discipline: [Branding design studios in Madrid](https://justadesignlist.com/city/madrid/branding) (39), [Graphic Design studios in Madrid](https://justadesignlist.com/city/madrid/graphic-design) (36), [Interactive/Digital design studios in Madrid](https://justadesignlist.com/city/madrid/interactive-digital) (29), [Packaging design studios in Madrid](https://justadesignlist.com/city/madrid/packaging) (17), [Motion design studios in Madrid](https://justadesignlist.com/city/madrid/motion) (9), [Typography design studios in Madrid](https://justadesignlist.com/city/madrid/typography) (8), [Illustration design studios in Madrid](https://justadesignlist.com/city/madrid/illustration) (7)
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain
@@ -41,6 +41,7 @@ By discipline: [Branding design studios in Madrid](https://justadesignlist.com/c
 - [NOHO](https://justadesignlist.com/studio/noho) — Madrid, Barcelona, London, Spain, England
 - [NSUE Studio](https://justadesignlist.com/studio/nsue-studio) — Madrid, Spain
 - [Ollo Studio](https://justadesignlist.com/studio/ollo-studio) — Madrid, Spain
+- [Oscar Pico](https://justadesignlist.com/studio/oscar-pico) — Madrid, Spain
 - [PAISANA Studio](https://justadesignlist.com/studio/paisana-studio) — Madrid, Spain
 - [Parámetro Studio](https://justadesignlist.com/studio/parametro-studio) — Monterrey, New York, Paris, Madrid, Mexico, USA, France, Spain
 - [Paseo](https://justadesignlist.com/studio/paseo) — Madrid, Utrecht, Spain, The Netherlands

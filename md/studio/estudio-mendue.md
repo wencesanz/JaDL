@@ -1,12 +1,12 @@
 ---
 title: "Estudio Mendue — Branding, Madrid, Spain · Just a Design List"
-description: "Estudio Mendue: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in August 2026."
+description: "Estudio Mendue: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/estudio-mendue"
 ---
 
 # Estudio Mendue
 
-Estudio Mendue: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in August 2026.
+Estudio Mendue: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in August 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Madrid

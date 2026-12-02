@@ -1,12 +1,12 @@
 ---
 title: "Rifle — Graphic Design, Madrid, Spain · Just a Design List"
-description: "Rifle: graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026."
+description: "Rifle: graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/rifle"
 ---
 
 # Rifle
 
-Rifle: graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026.
+Rifle: graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026.
 
 - **Discipline:** Graphic Design
 - **City:** Madrid

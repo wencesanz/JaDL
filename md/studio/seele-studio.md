@@ -1,12 +1,12 @@
 ---
 title: "seele.studio — Branding, Madrid, Spain · Just a Design List"
-description: "seele.studio: branding, graphic design and motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026."
+description: "seele.studio: branding, graphic design and motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/seele-studio"
 ---
 
 # seele.studio
 
-seele.studio: branding, graphic design and motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026.
+seele.studio: branding, graphic design and motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Graphic Design, Motion, Interactive/Digital, Packaging, Typography
 - **City:** Madrid, Murcia

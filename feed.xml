@@ -5,8 +5,28 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:26:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:38:14 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ortolan</title>
+      <link>https://ortolan.com.au/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/ortolan</guid>
+      <pubDate>Tue, 01 Dec 2026 14:13:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Advertising/Campaigns · Interactive/Digital · Packaging — Melbourne, Australia.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Advertising/Campaigns</category>
+      <category>Interactive/Digital</category>
+      <category>Packaging</category>
+    </item>
+    <item>
+      <title>Oscar Pico</title>
+      <link>https://www.oscarpico.es/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/oscar-pico</guid>
+      <pubDate>Tue, 01 Dec 2026 13:51:00 GMT</pubDate>
+      <description>Interactive/Digital — Madrid, Spain.</description>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Amanda Guo</title>
       <link>https://byamandaguo.com</link>
@@ -282,29 +302,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Motion</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>eTypes</title>
-      <link>https://e-types.com/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/etypes</guid>
-      <pubDate>Mon, 16 Nov 2026 18:57:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital · Advertising/Campaigns · Typography — Copenhagen, Denmark.</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Advertising/Campaigns</category>
-      <category>Typography</category>
-    </item>
-    <item>
-      <title>Dum Dum Studio ®</title>
-      <link>https://dumdum.studio</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/dum-dum-studio</guid>
-      <pubDate>Mon, 16 Nov 2026 18:55:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Typography · Packaging · Interactive/Digital — Monterrey, Mexico.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Typography</category>
-      <category>Packaging</category>
       <category>Interactive/Digital</category>
     </item>
   </channel>

@@ -1,12 +1,12 @@
 ---
 title: "Saffron — Branding, Madrid, Spain · Just a Design List"
-description: "Saffron: branding and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Saffron: branding and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/saffron"
 ---
 
 # Saffron
 
-Saffron: branding and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Saffron: branding and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Packaging
 - **City:** Madrid, London, Vienna, Istanbul

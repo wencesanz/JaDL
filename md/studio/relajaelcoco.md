@@ -1,12 +1,12 @@
 ---
 title: "Relajaelcoco — Branding, Madrid, Spain · Just a Design List"
-description: "Relajaelcoco: branding, graphic design and motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026."
+description: "Relajaelcoco: branding, graphic design and motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/relajaelcoco"
 ---
 
 # Relajaelcoco
 
-Relajaelcoco: branding, graphic design and motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026.
+Relajaelcoco: branding, graphic design and motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Graphic Design, Motion, Interactive/Digital, Illustration, Packaging
 - **City:** Madrid

@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Melbourne · Just a Design List"
-description: "52 independent design studios based in Melbourne, from the Just a Design List index. Browse by discipline."
+description: "53 independent design studios based in Melbourne, from the Just a Design List index. Browse by discipline."
 url: "https://justadesignlist.com/city/melbourne"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Melbourne
 
-52 independent design studios based in Melbourne, from the Just a Design List index. Browse by discipline.
+53 independent design studios based in Melbourne, from the Just a Design List index. Browse by discipline.
 
-By discipline: [Branding design studios in Melbourne](https://justadesignlist.com/city/melbourne/branding) (46), [Interactive/Digital design studios in Melbourne](https://justadesignlist.com/city/melbourne/interactive-digital) (31), [Graphic Design studios in Melbourne](https://justadesignlist.com/city/melbourne/graphic-design) (29), [Packaging design studios in Melbourne](https://justadesignlist.com/city/melbourne/packaging) (15), [Motion design studios in Melbourne](https://justadesignlist.com/city/melbourne/motion) (11), [Advertising/Campaigns design studios in Melbourne](https://justadesignlist.com/city/melbourne/advertising-campaigns) (10), [Illustration design studios in Melbourne](https://justadesignlist.com/city/melbourne/illustration) (5), [Typography design studios in Melbourne](https://justadesignlist.com/city/melbourne/typography) (5)
+By discipline: [Branding design studios in Melbourne](https://justadesignlist.com/city/melbourne/branding) (47), [Interactive/Digital design studios in Melbourne](https://justadesignlist.com/city/melbourne/interactive-digital) (32), [Graphic Design studios in Melbourne](https://justadesignlist.com/city/melbourne/graphic-design) (30), [Packaging design studios in Melbourne](https://justadesignlist.com/city/melbourne/packaging) (16), [Advertising/Campaigns design studios in Melbourne](https://justadesignlist.com/city/melbourne/advertising-campaigns) (11), [Motion design studios in Melbourne](https://justadesignlist.com/city/melbourne/motion) (11), [Illustration design studios in Melbourne](https://justadesignlist.com/city/melbourne/illustration) (5), [Typography design studios in Melbourne](https://justadesignlist.com/city/melbourne/typography) (5)
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
@@ -41,6 +41,7 @@ By discipline: [Branding design studios in Melbourne](https://justadesignlist.co
 - [Never Now](https://justadesignlist.com/studio/never-now) — Melbourne, Australia
 - [New Association](https://justadesignlist.com/studio/new-association) — Melbourne, Australia
 - [OIlver Grace](https://justadesignlist.com/studio/oilver-grace) — Melbourne, Australia
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia
 - [Round](https://justadesignlist.com/studio/round) — Melbourne, Australia
 - [Shoreditch Design](https://justadesignlist.com/studio/shoreditch-design) — London, Los Angeles, Melbourne, England, USA, Australia

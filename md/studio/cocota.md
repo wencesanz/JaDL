@@ -1,12 +1,12 @@
 ---
 title: "Cocota — Branding, Madrid, Spain · Just a Design List"
-description: "Cocota: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026."
+description: "Cocota: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/cocota"
 ---
 
 # Cocota
 
-Cocota: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026.
+Cocota: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital, Packaging
 - **City:** Madrid

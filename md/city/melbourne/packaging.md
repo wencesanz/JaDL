@@ -1,6 +1,6 @@
 ---
 title: "Packaging design studios in Melbourne · Just a Design List"
-description: "15 independent studios working in packaging in Melbourne, from the Just a Design List index."
+description: "16 independent studios working in packaging in Melbourne, from the Just a Design List index."
 url: "https://justadesignlist.com/city/melbourne/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Melbourne
 
-15 independent studios working in packaging in Melbourne, from the Just a Design List index.
+16 independent studios working in packaging in Melbourne, from the Just a Design List index.
 
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia
@@ -21,6 +21,7 @@ City · Packaging
 - [Latitude](https://justadesignlist.com/studio/latitude) — Melbourne, Australia
 - [Michael Longton](https://justadesignlist.com/studio/michael-longton) — Melbourne, Australia
 - [Never Now](https://justadesignlist.com/studio/never-now) — Melbourne, Australia
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia
 - [SODAA](https://justadesignlist.com/studio/sodaa) — Melbourne, Australia
 - [Studio Sly](https://justadesignlist.com/studio/studio-sly) — Melbourne, Australia

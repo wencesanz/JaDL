@@ -10,11 +10,11 @@ Geography
 
 ## Regions
 
-- [Iberia](https://justadesignlist.com/region/iberia) (204)
+- [Iberia](https://justadesignlist.com/region/iberia) (205)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (245)
 - [North America](https://justadesignlist.com/region/north-america) (351)
 - [Nordics](https://justadesignlist.com/region/nordics) (110)
-- [Oceania](https://justadesignlist.com/region/oceania) (95)
+- [Oceania](https://justadesignlist.com/region/oceania) (96)
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (391)
 - [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (96)
 
@@ -22,9 +22,9 @@ Geography
 
 - [USA](https://justadesignlist.com/country/usa) (339)
 - [England](https://justadesignlist.com/country/england) (248)
-- [Spain](https://justadesignlist.com/country/spain) (202)
+- [Spain](https://justadesignlist.com/country/spain) (203)
 - [Germany](https://justadesignlist.com/country/germany) (101)
-- [Australia](https://justadesignlist.com/country/australia) (93)
+- [Australia](https://justadesignlist.com/country/australia) (94)
 - [France](https://justadesignlist.com/country/france) (86)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)
 - [Switzerland](https://justadesignlist.com/country/switzerland) (59)
@@ -92,8 +92,8 @@ Geography
 - [Barcelona](https://justadesignlist.com/city/barcelona) (95)
 - [Paris](https://justadesignlist.com/city/paris) (73)
 - [Los Angeles](https://justadesignlist.com/city/los-angeles) (57)
-- [Madrid](https://justadesignlist.com/city/madrid) (52)
-- [Melbourne](https://justadesignlist.com/city/melbourne) (52)
+- [Madrid](https://justadesignlist.com/city/madrid) (53)
+- [Melbourne](https://justadesignlist.com/city/melbourne) (53)
 - [Berlin](https://justadesignlist.com/city/berlin) (46)
 - [Amsterdam](https://justadesignlist.com/city/amsterdam) (45)
 - [Stockholm](https://justadesignlist.com/city/stockholm) (41)

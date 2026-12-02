@@ -1,12 +1,12 @@
 ---
 title: "Knom — Branding, Madrid, Spain · Just a Design List"
-description: "Knom: branding and graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2024."
+description: "Knom: branding and graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2024."
 url: "https://justadesignlist.com/studio/knom"
 ---
 
 # Knom
 
-Knom: branding and graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2024.
+Knom: branding and graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2024.
 
 - **Discipline:** Branding, Graphic Design
 - **City:** Madrid

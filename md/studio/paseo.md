@@ -1,12 +1,12 @@
 ---
 title: "Paseo — Branding, Madrid, Spain · Just a Design List"
-description: "Paseo: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Paseo: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/paseo"
 ---
 
 # Paseo
 
-Paseo: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Paseo: branding, graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Madrid, Utrecht

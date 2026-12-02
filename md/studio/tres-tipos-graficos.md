@@ -1,12 +1,12 @@
 ---
 title: "Tres Tipos Gráficos — Graphic Design, Madrid, Spain · Just a Design List"
-description: "Tres Tipos Gráficos: graphic design, branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Tres Tipos Gráficos: graphic design, branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/tres-tipos-graficos"
 ---
 
 # Tres Tipos Gráficos
 
-Tres Tipos Gráficos: graphic design, branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Tres Tipos Gráficos: graphic design, branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design, Branding, Interactive/Digital
 - **City:** Madrid

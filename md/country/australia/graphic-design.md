@@ -1,6 +1,6 @@
 ---
 title: "Graphic Design studios in Australia · Just a Design List"
-description: "47 independent studios working in graphic design in Australia, from the Just a Design List index."
+description: "48 independent studios working in graphic design in Australia, from the Just a Design List index."
 url: "https://justadesignlist.com/country/australia/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Australia
 
-47 independent studios working in graphic design in Australia, from the Just a Design List index.
+48 independent studios working in graphic design in Australia, from the Just a Design List index.
 
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
@@ -36,6 +36,7 @@ Country · Graphic Design
 - [Michael Verze](https://justadesignlist.com/studio/michael-verze) — Sydney, Australia
 - [Moffitt.Moffitt](https://justadesignlist.com/studio/moffitt-moffitt) — Sydney, Australia
 - [Never Now](https://justadesignlist.com/studio/never-now) — Melbourne, Australia
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia
 - [Primary Works](https://justadesignlist.com/studio/primary-works) — Sydney, Australia
 - [Round](https://justadesignlist.com/studio/round) — Melbourne, Australia

@@ -1,6 +1,6 @@
 ---
 title: "Packaging design studios in Australia · Just a Design List"
-description: "26 independent studios working in packaging in Australia, from the Just a Design List index."
+description: "27 independent studios working in packaging in Australia, from the Just a Design List index."
 url: "https://justadesignlist.com/country/australia/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Australia
 
-26 independent studios working in packaging in Australia, from the Just a Design List index.
+27 independent studios working in packaging in Australia, from the Just a Design List index.
 
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia
@@ -27,6 +27,7 @@ Country · Packaging
 - [Michael Longton](https://justadesignlist.com/studio/michael-longton) — Melbourne, Australia
 - [Michael Verze](https://justadesignlist.com/studio/michael-verze) — Sydney, Australia
 - [Never Now](https://justadesignlist.com/studio/never-now) — Melbourne, Australia
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia
 - [SCCO Studio](https://justadesignlist.com/studio/scco-studio) — Sydney, Australia
 - [Smack Bang](https://justadesignlist.com/studio/smack-bang) — Sydney, Australia

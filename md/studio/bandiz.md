@@ -1,12 +1,12 @@
 ---
 title: "Bandiz — Graphic Design, Madrid, Spain · Just a Design List"
-description: "Bandiz: graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Bandiz: graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/bandiz"
 ---
 
 # Bandiz
 
-Bandiz: graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Bandiz: graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Madrid

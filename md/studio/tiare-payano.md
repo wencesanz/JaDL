@@ -1,12 +1,12 @@
 ---
 title: "Tiare Payano — Branding, Madrid, Spain · Just a Design List"
-description: "Tiare Payano: branding, graphic design and advertising/campaigns practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in July 2026."
+description: "Tiare Payano: branding, graphic design and advertising/campaigns practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/tiare-payano"
 ---
 
 # Tiare Payano
 
-Tiare Payano: branding, graphic design and advertising/campaigns practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in July 2026.
+Tiare Payano: branding, graphic design and advertising/campaigns practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Graphic Design, Advertising/Campaigns, Interactive/Digital, Packaging
 - **City:** Madrid

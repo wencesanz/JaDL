@@ -1,12 +1,12 @@
 ---
 title: "Ollo Studio — Graphic Design, Madrid, Spain · Just a Design List"
-description: "Ollo Studio: graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026."
+description: "Ollo Studio: graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/ollo-studio"
 ---
 
 # Ollo Studio
 
-Ollo Studio: graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026.
+Ollo Studio: graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026.
 
 - **Discipline:** Graphic Design
 - **City:** Madrid

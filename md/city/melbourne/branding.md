@@ -1,6 +1,6 @@
 ---
 title: "Branding design studios in Melbourne · Just a Design List"
-description: "46 independent studios working in branding in Melbourne, from the Just a Design List index."
+description: "47 independent studios working in branding in Melbourne, from the Just a Design List index."
 url: "https://justadesignlist.com/city/melbourne/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Melbourne
 
-46 independent studios working in branding in Melbourne, from the Just a Design List index.
+47 independent studios working in branding in Melbourne, from the Just a Design List index.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
@@ -34,6 +34,7 @@ City · Branding
 - [Never Now](https://justadesignlist.com/studio/never-now) — Melbourne, Australia
 - [New Association](https://justadesignlist.com/studio/new-association) — Melbourne, Australia
 - [OIlver Grace](https://justadesignlist.com/studio/oilver-grace) — Melbourne, Australia
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia
 - [Round](https://justadesignlist.com/studio/round) — Melbourne, Australia
 - [Shoreditch Design](https://justadesignlist.com/studio/shoreditch-design) — London, Los Angeles, Melbourne, England, USA, Australia

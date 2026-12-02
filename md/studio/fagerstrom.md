@@ -1,12 +1,12 @@
 ---
 title: "fagerström — Branding, Madrid, Spain · Just a Design List"
-description: "fagerström: branding, illustration and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "fagerström: branding, illustration and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/fagerstrom"
 ---
 
 # fagerström
 
-fagerström: branding, illustration and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+fagerström: branding, illustration and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Illustration, Interactive/Digital
 - **City:** Madrid

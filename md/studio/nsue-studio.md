@@ -1,12 +1,12 @@
 ---
 title: "NSUE Studio — Motion, Madrid, Spain · Just a Design List"
-description: "NSUE Studio: motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026."
+description: "NSUE Studio: motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/nsue-studio"
 ---
 
 # NSUE Studio
 
-NSUE Studio: motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026.
+NSUE Studio: motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026.
 
 - **Discipline:** Motion
 - **City:** Madrid

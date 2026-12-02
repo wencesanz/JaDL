@@ -1,12 +1,12 @@
 ---
 title: "Wozere — Graphic Design, Madrid, Spain · Just a Design List"
-description: "Wozere: graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Wozere: graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/wozere"
 ---
 
 # Wozere
 
-Wozere: graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Wozere: graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Madrid

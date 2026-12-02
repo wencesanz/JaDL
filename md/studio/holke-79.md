@@ -1,12 +1,12 @@
 ---
 title: "Holke 79 — Motion, Madrid, Spain · Just a Design List"
-description: "Holke 79: motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Holke 79: motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/holke-79"
 ---
 
 # Holke 79
 
-Holke 79: motion practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Holke 79: motion practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Motion
 - **City:** Madrid

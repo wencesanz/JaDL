@@ -1,12 +1,12 @@
 ---
 title: "Plural — Branding, Madrid, Spain · Just a Design List"
-description: "Plural: branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in November 2024."
+description: "Plural: branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in November 2024."
 url: "https://justadesignlist.com/studio/plural"
 ---
 
 # Plural
 
-Plural: branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in November 2024.
+Plural: branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in November 2024.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Madrid

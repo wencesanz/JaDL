@@ -1,12 +1,12 @@
 ---
 title: "VRANDED Haus — Branding, Madrid, Spain · Just a Design List"
-description: "VRANDED Haus: branding practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "VRANDED Haus: branding practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/vranded-haus"
 ---
 
 # VRANDED Haus
 
-VRANDED Haus: branding practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+VRANDED Haus: branding practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding
 - **City:** Madrid

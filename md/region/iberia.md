@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Iberia · Just a Design List"
-description: "204 independent design studios and designers based in Iberia, from the Just a Design List index. Browse by country, city and discipline."
+description: "205 independent design studios and designers based in Iberia, from the Just a Design List index. Browse by country, city and discipline."
 url: "https://justadesignlist.com/region/iberia"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Iberia
 
-204 independent design studios and designers based in Iberia, from the Just a Design List index. Browse by country, city and discipline.
+205 independent design studios and designers based in Iberia, from the Just a Design List index. Browse by country, city and discipline.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
@@ -145,6 +145,7 @@ Region
 - [Ordinari](https://justadesignlist.com/studio/ordinari) — Valencia, Spain
 - [ORDRE](https://justadesignlist.com/studio/ordre) — Barcelona, Spain
 - [Oriol Corsà](https://justadesignlist.com/studio/oriol-corsa) — Barcelona, Spain
+- [Oscar Pico](https://justadesignlist.com/studio/oscar-pico) — Madrid, Spain
 - [P.A.R](https://justadesignlist.com/studio/p-a-r) — Barcelona, Spain
 - [PAISANA Studio](https://justadesignlist.com/studio/paisana-studio) — Madrid, Spain
 - [Paseo](https://justadesignlist.com/studio/paseo) — Madrid, Utrecht, Spain, The Netherlands
@@ -211,7 +212,6 @@ Region
 - [V–A Studio](https://justadesignlist.com/studio/v-a-studio) — Lisbon, Portugal
 - [Vasava](https://justadesignlist.com/studio/vasava) — Barcelona, Spain
 - [vengavale](https://justadesignlist.com/studio/vengavale) — Madrid, Spain
-- [VRANDED Haus](https://justadesignlist.com/studio/vranded-haus) — Madrid, Spain
 
 ---
 

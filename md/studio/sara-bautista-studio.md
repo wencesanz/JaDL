@@ -1,12 +1,12 @@
 ---
 title: "Sara Bautista Studio — Branding, Madrid, Spain · Just a Design List"
-description: "Sara Bautista Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026."
+description: "Sara Bautista Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/sara-bautista-studio"
 ---
 
 # Sara Bautista Studio
 
-Sara Bautista Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2026.
+Sara Bautista Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Graphic Design, Packaging
 - **City:** Madrid

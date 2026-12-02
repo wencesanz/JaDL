@@ -1,6 +1,6 @@
 ---
 title: "Graphic Design studios in Melbourne · Just a Design List"
-description: "29 independent studios working in graphic design in Melbourne, from the Just a Design List index."
+description: "30 independent studios working in graphic design in Melbourne, from the Just a Design List index."
 url: "https://justadesignlist.com/city/melbourne/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Melbourne
 
-29 independent studios working in graphic design in Melbourne, from the Just a Design List index.
+30 independent studios working in graphic design in Melbourne, from the Just a Design List index.
 
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
@@ -26,6 +26,7 @@ City · Graphic Design
 - [Luke Brown](https://justadesignlist.com/studio/luke-brown) — Melbourne, Australia
 - [Michael Longton](https://justadesignlist.com/studio/michael-longton) — Melbourne, Australia
 - [Never Now](https://justadesignlist.com/studio/never-now) — Melbourne, Australia
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia
 - [Round](https://justadesignlist.com/studio/round) — Melbourne, Australia
 - [SODAA](https://justadesignlist.com/studio/sodaa) — Melbourne, Australia

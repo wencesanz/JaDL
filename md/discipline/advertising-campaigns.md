@@ -1,6 +1,6 @@
 ---
 title: "Advertising/Campaigns design studios · Just a Design List"
-description: "143 independent studios and designers working in advertising/campaigns, collected in the Just a Design List index. Browse by country and city."
+description: "144 independent studios and designers working in advertising/campaigns, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Advertising/Campaigns
 
-143 independent studios and designers working in advertising/campaigns, collected in the Just a Design List index. Browse by country and city.
+144 independent studios and designers working in advertising/campaigns, collected in the Just a Design List index. Browse by country and city.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -107,6 +107,7 @@ Discipline
 - [OIlver Grace](https://justadesignlist.com/studio/oilver-grace) — Melbourne, Australia
 - [Omni Design](https://justadesignlist.com/studio/omni-design) — Murcia, Spain
 - [one23west](https://justadesignlist.com/studio/one23west) — Vancouver, Toronto, Canada
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [OTTO Creative Studio](https://justadesignlist.com/studio/otto-creative-studio) — Leeds, England
 - [Ovyon Labs](https://justadesignlist.com/studio/ovyon-labs) — Tallinn, Estonia
 - [Ozon Studio](https://justadesignlist.com/studio/ozon-studio) — Amsterdam, Groningen, The Netherlands

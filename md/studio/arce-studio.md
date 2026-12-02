@@ -1,12 +1,12 @@
 ---
 title: "Arce Studio — Branding, Madrid, Spain · Just a Design List"
-description: "Arce Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2024."
+description: "Arce Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2024."
 url: "https://justadesignlist.com/studio/arce-studio"
 ---
 
 # Arce Studio
 
-Arce Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2024.
+Arce Studio: branding, graphic design and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2024.
 
 - **Discipline:** Branding, Graphic Design, Packaging, Interactive/Digital
 - **City:** Madrid, New York

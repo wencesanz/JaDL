@@ -1,12 +1,12 @@
 ---
 title: "mendesaltaren — Interactive/Digital, Madrid, Spain · Just a Design List"
-description: "mendesaltaren: interactive/digital, branding and graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2024."
+description: "mendesaltaren: interactive/digital, branding and graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2024."
 url: "https://justadesignlist.com/studio/mendesaltaren"
 ---
 
 # mendesaltaren
 
-mendesaltaren: interactive/digital, branding and graphic design practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2024.
+mendesaltaren: interactive/digital, branding and graphic design practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2024.
 
 - **Discipline:** Interactive/Digital, Branding, Graphic Design, Motion
 - **City:** Madrid

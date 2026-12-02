@@ -1,12 +1,12 @@
 ---
 title: "Carlos Mayo — Graphic Design, Madrid, Spain · Just a Design List"
-description: "Carlos Mayo: graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2023."
+description: "Carlos Mayo: graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/carlos-mayo"
 ---
 
 # Carlos Mayo
 
-Carlos Mayo: graphic design and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in May 2023.
+Carlos Mayo: graphic design and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Interactive/Digital
 - **City:** Madrid

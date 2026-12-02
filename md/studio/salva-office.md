@@ -1,12 +1,12 @@
 ---
 title: "Salva Office — Graphic Design, Madrid, Spain · Just a Design List"
-description: "Salva Office: graphic design, branding and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Salva Office: graphic design, branding and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/salva-office"
 ---
 
 # Salva Office
 
-Salva Office: graphic design, branding and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Salva Office: graphic design, branding and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design, Branding, Packaging
 - **City:** Madrid

@@ -12,9 +12,9 @@ Browse
 
 - [USA](https://justadesignlist.com/country/usa) (339)
 - [England](https://justadesignlist.com/country/england) (248)
-- [Spain](https://justadesignlist.com/country/spain) (202)
+- [Spain](https://justadesignlist.com/country/spain) (203)
 - [Germany](https://justadesignlist.com/country/germany) (101)
-- [Australia](https://justadesignlist.com/country/australia) (93)
+- [Australia](https://justadesignlist.com/country/australia) (94)
 - [France](https://justadesignlist.com/country/france) (86)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)
 - [Switzerland](https://justadesignlist.com/country/switzerland) (59)

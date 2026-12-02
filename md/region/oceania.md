@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Oceania · Just a Design List"
-description: "95 independent design studios and designers based in Oceania, from the Just a Design List index. Browse by country, city and discipline."
+description: "96 independent design studios and designers based in Oceania, from the Just a Design List index. Browse by country, city and discipline."
 url: "https://justadesignlist.com/region/oceania"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Oceania
 
-95 independent design studios and designers based in Oceania, from the Just a Design List index. Browse by country, city and discipline.
+96 independent design studios and designers based in Oceania, from the Just a Design List index. Browse by country, city and discipline.
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
@@ -66,6 +66,7 @@ Region
 - [Never Sit Still](https://justadesignlist.com/studio/never-sit-still) — Sydney, Australia
 - [New Association](https://justadesignlist.com/studio/new-association) — Melbourne, Australia
 - [OIlver Grace](https://justadesignlist.com/studio/oilver-grace) — Melbourne, Australia
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [Parallax Design](https://justadesignlist.com/studio/parallax-design) — Adelaide, Australia
 - [PERKS](https://justadesignlist.com/studio/perks) — Auckland, New Zealand
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia

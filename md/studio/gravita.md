@@ -1,12 +1,12 @@
 ---
 title: "Grávita — Branding, Madrid, Spain · Just a Design List"
-description: "Grávita: branding, interactive/digital and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in November 2024."
+description: "Grávita: branding, interactive/digital and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in November 2024."
 url: "https://justadesignlist.com/studio/gravita"
 ---
 
 # Grávita
 
-Grávita: branding, interactive/digital and packaging practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in November 2024.
+Grávita: branding, interactive/digital and packaging practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in November 2024.
 
 - **Discipline:** Branding, Interactive/Digital, Packaging
 - **City:** Madrid

@@ -1,12 +1,12 @@
 ---
 title: "Soluble — Branding, Madrid, Spain · Just a Design List"
-description: "Soluble: branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in November 2024."
+description: "Soluble: branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in November 2024."
 url: "https://justadesignlist.com/studio/soluble"
 ---
 
 # Soluble
 
-Soluble: branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in November 2024.
+Soluble: branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in November 2024.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Madrid, Barcelona

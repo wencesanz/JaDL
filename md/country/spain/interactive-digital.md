@@ -1,6 +1,6 @@
 ---
 title: "Interactive/Digital design studios in Spain · Just a Design List"
-description: "77 independent studios working in interactive/digital in Spain, from the Just a Design List index."
+description: "78 independent studios working in interactive/digital in Spain, from the Just a Design List index."
 url: "https://justadesignlist.com/country/spain/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Spain
 
-77 independent studios working in interactive/digital in Spain, from the Just a Design List index.
+78 independent studios working in interactive/digital in Spain, from the Just a Design List index.
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Anna Bosch](https://justadesignlist.com/studio/anna-bosch) — Banyoles, Spain
@@ -64,6 +64,7 @@ Country · Interactive/Digital
 - [N.O.V.A. Lab](https://justadesignlist.com/studio/n-o-v-a-lab) — Barcelona, Spain
 - [North Kingdom](https://justadesignlist.com/studio/north-kingdom) — Skellefteå, Stockholm, Barcelona, Sweden, Spain
 - [Ordinari](https://justadesignlist.com/studio/ordinari) — Valencia, Spain
+- [Oscar Pico](https://justadesignlist.com/studio/oscar-pico) — Madrid, Spain
 - [PAISANA Studio](https://justadesignlist.com/studio/paisana-studio) — Madrid, Spain
 - [Paseo](https://justadesignlist.com/studio/paseo) — Madrid, Utrecht, Spain, The Netherlands
 - [PHANTASIA](https://justadesignlist.com/studio/phantasia) — Barcelona, Spain

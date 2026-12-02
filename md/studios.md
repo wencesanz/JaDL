@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1493 design studios and independent designers, A to Z."
+description: "Browse the full index of 1495 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1493 studios and designers
+# All 1495 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -971,6 +971,8 @@ The List
 - [Oriol Corsà](https://justadesignlist.com/studio/oriol-corsa) — Barcelona, Spain · Branding, Graphic Design
 - [Orkestra](https://justadesignlist.com/studio/orkestra) — Montreal, Canada · Branding
 - [Ortner etc.](https://justadesignlist.com/studio/ortner-etc) — Linz, Austria · Branding, Graphic Design
+- [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia · Branding, Graphic Design, Advertising/Campaigns, Interactive/Digital, Packaging
+- [Oscar Pico](https://justadesignlist.com/studio/oscar-pico) — Madrid, Spain · Interactive/Digital
 - [Otherway](https://justadesignlist.com/studio/otherway) — London, England · San Francisco, USA · Branding
 - [OTM©](https://justadesignlist.com/studio/otm) — New York, USA · Graphic Design, Branding, Interactive/Digital
 - [OTTO Creative Studio](https://justadesignlist.com/studio/otto-creative-studio) — Leeds, England · Branding, Graphic Design, Advertising/Campaigns, Packaging, Motion, Interactive/Digital

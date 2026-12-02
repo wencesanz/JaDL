@@ -1,12 +1,12 @@
 ---
 title: "dous.studio — Branding, Madrid, Spain · Just a Design List"
-description: "dous.studio: branding, interactive/digital and illustration practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "dous.studio: branding, interactive/digital and illustration practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/dous-studio"
 ---
 
 # dous.studio
 
-dous.studio: branding, interactive/digital and illustration practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+dous.studio: branding, interactive/digital and illustration practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Interactive/Digital, Illustration
 - **City:** Madrid

@@ -1,12 +1,12 @@
 ---
 title: "Erretres — Branding, Madrid, Spain · Just a Design List"
-description: "Erretres: branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023."
+description: "Erretres: branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/erretres"
 ---
 
 # Erretres
 
-Erretres: branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in June 2023.
+Erretres: branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Madrid, Brussels

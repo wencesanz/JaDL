@@ -1,12 +1,12 @@
 ---
 title: "PAISANA Studio — Branding, Madrid, Spain · Just a Design List"
-description: "PAISANA Studio: branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in April 2025."
+description: "PAISANA Studio: branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in April 2025."
 url: "https://justadesignlist.com/studio/paisana-studio"
 ---
 
 # PAISANA Studio
 
-PAISANA Studio: branding and interactive/digital practice based in Madrid, Spain. One of 52 studios from Madrid on Just a Design List, added in April 2025.
+PAISANA Studio: branding and interactive/digital practice based in Madrid, Spain. One of 53 studios from Madrid on Just a Design List, added in April 2025.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Madrid
