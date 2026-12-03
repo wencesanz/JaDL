@@ -1,6 +1,6 @@
 ---
 title: "Interactive/Digital design studios in Denmark · Just a Design List"
-description: "18 independent studios working in interactive/digital in Denmark, from the Just a Design List index."
+description: "19 independent studios working in interactive/digital in Denmark, from the Just a Design List index."
 url: "https://justadesignlist.com/country/denmark/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Denmark
 
-18 independent studios working in interactive/digital in Denmark, from the Just a Design List index.
+19 independent studios working in interactive/digital in Denmark, from the Just a Design List index.
 
 - [28K Studio](https://justadesignlist.com/studio/28k-studio) — Copenhagen, Denmark
 - [Astrae Studio](https://justadesignlist.com/studio/astrae-studio) — Copenhagen, Denmark
@@ -25,6 +25,7 @@ Country · Interactive/Digital
 - [Overtone ®](https://justadesignlist.com/studio/overtone) — Aarhus, Denmark
 - [PONDER](https://justadesignlist.com/studio/ponder) — Copenhagen, Denmark
 - [Smile Studio](https://justadesignlist.com/studio/smile-studio) — Copenhagen, Denmark
+- [Studio GD](https://justadesignlist.com/studio/studio-gd) — Copenhagen, Denmark
 - [stupid studio](https://justadesignlist.com/studio/stupid-studio) — Copenhagen, Odense, Denmark
 - [Thank You](https://justadesignlist.com/studio/thank-you) — Reykjavik, Copenhagen, San Francisco, Iceland, Denmark, USA
 - [Urgent.Agency](https://justadesignlist.com/studio/urgent-agency) — Copenhagen, Denmark

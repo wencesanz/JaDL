@@ -1,12 +1,12 @@
 ---
 title: "GeneralPublic — Graphic Design, Paris, France · Just a Design List"
-description: "GeneralPublic: graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in July 2026."
+description: "GeneralPublic: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/generalpublic"
 ---
 
 # GeneralPublic
 
-GeneralPublic: graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in July 2026.
+GeneralPublic: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026.
 
 - **Discipline:** Graphic Design
 - **City:** Paris

@@ -1,6 +1,6 @@
 ---
 title: "Motion design studios · Just a Design List"
-description: "233 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city."
+description: "234 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/motion"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Motion
 
-233 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city.
+234 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -206,12 +206,12 @@ Discipline
 - [Studio Daniel Peter](https://justadesignlist.com/studio/studio-daniel-peter) — Bern, Switzerland
 - [STUDIO DIAL](https://justadesignlist.com/studio/studio-dial) — London, England
 - [Studio Dumbar](https://justadesignlist.com/studio/studio-dumbar) — Rotterdam, The Netherlands
+- [Studio GD](https://justadesignlist.com/studio/studio-gd) — Copenhagen, Denmark
 - [Studio Indice](https://justadesignlist.com/studio/studio-indice) — Paris, France
 - [Studio JAM](https://justadesignlist.com/studio/studio-jam) — San Marino, San Marino
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 - [studio marcus kraft](https://justadesignlist.com/studio/studio-marcus-kraft) — Zurich, Switzerland
 - [Studio Miko](https://justadesignlist.com/studio/studio-miko) — Norwich, England
-- [Studio NMW](https://justadesignlist.com/studio/studio-nmw) — New York, USA
 
 ---
 

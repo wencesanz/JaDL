@@ -1,12 +1,12 @@
 ---
 title: "Brand Apart — Branding, Paris, France · Just a Design List"
-description: "Brand Apart: branding and interactive/digital practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in August 2026."
+description: "Brand Apart: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/brand-apart"
 ---
 
 # Brand Apart
 
-Brand Apart: branding and interactive/digital practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in August 2026.
+Brand Apart: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in August 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Paris

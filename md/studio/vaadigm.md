@@ -1,12 +1,12 @@
 ---
 title: "vaadigm — Branding, Paris, France · Just a Design List"
-description: "vaadigm: branding, interactive/digital and motion practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2026."
+description: "vaadigm: branding, interactive/digital and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/vaadigm"
 ---
 
 # vaadigm
 
-vaadigm: branding, interactive/digital and motion practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2026.
+vaadigm: branding, interactive/digital and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Interactive/Digital, Motion
 - **City:** Paris

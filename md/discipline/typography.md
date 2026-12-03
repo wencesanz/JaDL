@@ -1,6 +1,6 @@
 ---
 title: "Typography design studios · Just a Design List"
-description: "196 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city."
+description: "197 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/typography"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Typography
 
-196 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city.
+197 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -90,6 +90,7 @@ Discipline
 - [Hyperfocus](https://justadesignlist.com/studio/hyperfocus) — Hamburg, Germany
 - [In-House Intl](https://justadesignlist.com/studio/in-house-intl) — Austin, USA
 - [Javas Lehn Studio](https://justadesignlist.com/studio/javas-lehn-studio) — New York, USA
+- [Jersey](https://justadesignlist.com/studio/jersey) — Paris, France
 - [Jordan Metcalf Studio](https://justadesignlist.com/studio/jordan-metcalf-studio) — Portland, USA
 - [Jozef Ondrik](https://justadesignlist.com/studio/jozef-ondrik) — Brno, Prague, Czech Republic
 - [Julia Miceli Pitta](https://justadesignlist.com/studio/julia-miceli-pitta) — London, England

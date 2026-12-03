@@ -1,12 +1,12 @@
 ---
 title: "eTypes — Branding, Copenhagen, Denmark · Just a Design List"
-description: "eTypes: branding, interactive/digital and advertising/campaigns practice based in Copenhagen, Denmark. One of 33 studios from Copenhagen on Just a Design List, added in November 2026."
+description: "eTypes: branding, interactive/digital and advertising/campaigns practice based in Copenhagen, Denmark. One of 34 studios from Copenhagen on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/etypes"
 ---
 
 # eTypes
 
-eTypes: branding, interactive/digital and advertising/campaigns practice based in Copenhagen, Denmark. One of 33 studios from Copenhagen on Just a Design List, added in November 2026.
+eTypes: branding, interactive/digital and advertising/campaigns practice based in Copenhagen, Denmark. One of 34 studios from Copenhagen on Just a Design List, added in November 2026.
 
 - **Discipline:** Branding, Interactive/Digital, Advertising/Campaigns, Typography
 - **City:** Copenhagen

@@ -5,8 +5,30 @@
     <link>https://justadesignlist.com/discipline/interactive-digital</link>
     <description>New additions to Just a Design List: Interactive/Digital studios.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:01:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/interactive-digital.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio GD</title>
+      <link>https://justadesignlist.com/studio/studio-gd</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-gd</guid>
+      <pubDate>Wed, 02 Dec 2026 14:01:00 GMT</pubDate>
+      <description>Motion · Branding · Interactive/Digital — Copenhagen, Denmark. https://www.studiogd.dk/</description>
+      <category>Motion</category>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Jersey</title>
+      <link>https://justadesignlist.com/studio/jersey</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/jersey</guid>
+      <pubDate>Wed, 02 Dec 2026 07:14:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital · Typography · Industrial Design — Paris, France. https://jerseyoffice.co/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Ortolan</title>
       <link>https://justadesignlist.com/studio/ortolan</link>
@@ -312,27 +334,6 @@
       <category>Motion</category>
       <category>Interactive/Digital</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>AKLR</title>
-      <link>https://justadesignlist.com/studio/aklr</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/aklr</guid>
-      <pubDate>Tue, 10 Nov 2026 10:24:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Packaging — Melbourne, Australia. https://www.aklr.xyz/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Adam Ho, I.S.P.</title>
-      <link>https://justadesignlist.com/studio/adam-ho-i-s-p</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/adam-ho-i-s-p</guid>
-      <pubDate>Tue, 10 Nov 2026 09:54:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — New York, USA. https://www.adamho.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

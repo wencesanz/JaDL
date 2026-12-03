@@ -1,6 +1,6 @@
 ---
 title: "Branding design studios in Copenhagen · Just a Design List"
-description: "29 independent studios working in branding in Copenhagen, from the Just a Design List index."
+description: "30 independent studios working in branding in Copenhagen, from the Just a Design List index."
 url: "https://justadesignlist.com/city/copenhagen/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Copenhagen
 
-29 independent studios working in branding in Copenhagen, from the Just a Design List index.
+30 independent studios working in branding in Copenhagen, from the Just a Design List index.
 
 - [Astrae Studio](https://justadesignlist.com/studio/astrae-studio) — Copenhagen, Denmark
 - [B14](https://justadesignlist.com/studio/b14) — Copenhagen, Denmark
@@ -36,6 +36,7 @@ City · Branding
 - [Re-public](https://justadesignlist.com/studio/re-public) — Copenhagen, Sweden
 - [Smile Studio](https://justadesignlist.com/studio/smile-studio) — Copenhagen, Denmark
 - [Studio C](https://justadesignlist.com/studio/studio-c) — Copenhagen, Denmark
+- [Studio GD](https://justadesignlist.com/studio/studio-gd) — Copenhagen, Denmark
 - [stupid studio](https://justadesignlist.com/studio/stupid-studio) — Copenhagen, Odense, Denmark
 - [Thank You](https://justadesignlist.com/studio/thank-you) — Reykjavik, Copenhagen, San Francisco, Iceland, Denmark, USA
 - [Urgent.Agency](https://justadesignlist.com/studio/urgent-agency) — Copenhagen, Denmark

@@ -1,12 +1,12 @@
 ---
 title: "Index Studio — Interactive/Digital, Paris, France · Just a Design List"
-description: "Index Studio: interactive/digital practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2026."
+description: "Index Studio: interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/index-studio"
 ---
 
 # Index Studio
 
-Index Studio: interactive/digital practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2026.
+Index Studio: interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026.
 
 - **Discipline:** Interactive/Digital
 - **City:** Paris

@@ -1,6 +1,6 @@
 ---
 title: "Typography design studios in France · Just a Design List"
-description: "14 independent studios working in typography in France, from the Just a Design List index."
+description: "15 independent studios working in typography in France, from the Just a Design List index."
 url: "https://justadesignlist.com/country/france/typography"
 ---
 
@@ -10,12 +10,13 @@ Country · Typography
 
 # Typography in France
 
-14 independent studios working in typography in France, from the Just a Design List index.
+15 independent studios working in typography in France, from the Just a Design List index.
 
 - [Boris Gautier](https://justadesignlist.com/studio/boris-gautier) — Paris, France
 - [Brand Brothers](https://justadesignlist.com/studio/brand-brothers) — Paris, Toulouse, France
 - [Horah, Inc.](https://justadesignlist.com/studio/horah-inc) — Paris, France
 - [Hubert Trevilly](https://justadesignlist.com/studio/hubert-trevilly) — Paris, France
+- [Jersey](https://justadesignlist.com/studio/jersey) — Paris, France
 - [Les Graphiquants](https://justadesignlist.com/studio/les-graphiquants) — Paris, France
 - [Marcel Häusler](https://justadesignlist.com/studio/marcel-hausler) — Hamburg, Paris, Germany, France
 - [Montasser Drissi](https://justadesignlist.com/studio/montasser-drissi) — Paris, France

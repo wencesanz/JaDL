@@ -5,8 +5,30 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:38:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:36:04 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio GD</title>
+      <link>https://www.studiogd.dk/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/studio-gd</guid>
+      <pubDate>Wed, 02 Dec 2026 14:01:00 GMT</pubDate>
+      <description>Motion · Branding · Interactive/Digital — Copenhagen, Denmark.</description>
+      <category>Motion</category>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Jersey</title>
+      <link>https://jerseyoffice.co/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/jersey</guid>
+      <pubDate>Wed, 02 Dec 2026 07:14:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital · Typography · Industrial Design — Paris, France.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Ortolan</title>
       <link>https://ortolan.com.au/</link>
@@ -282,27 +304,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Marinus Klinksik</title>
-      <link>https://marinusklinksik.de/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/marinus-klinksik</guid>
-      <pubDate>Tue, 17 Nov 2026 09:24:00 GMT</pubDate>
-      <description>Graphic Design · Typography · Motion — Hamburg, Germany.</description>
-      <category>Graphic Design</category>
-      <category>Typography</category>
-      <category>Motion</category>
-    </item>
-    <item>
-      <title>THIRD HORIZON Studios®</title>
-      <link>https://www.thirdhorizonstudios.com</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/third-horizon-studios</guid>
-      <pubDate>Mon, 16 Nov 2026 19:00:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Motion · Interactive/Digital — London, England.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

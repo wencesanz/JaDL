@@ -1,12 +1,12 @@
 ---
 title: "Studio Vicente Granger — Branding, Paris, France · Just a Design List"
-description: "Studio Vicente Granger: branding and graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in January 2024."
+description: "Studio Vicente Granger: branding and graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in January 2024."
 url: "https://justadesignlist.com/studio/studio-vicente-granger"
 ---
 
 # Studio Vicente Granger
 
-Studio Vicente Granger: branding and graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in January 2024.
+Studio Vicente Granger: branding and graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in January 2024.
 
 - **Discipline:** Branding, Graphic Design
 - **City:** Paris

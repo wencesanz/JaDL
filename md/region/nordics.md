@@ -1,6 +1,6 @@
 ---
 title: "Design studios in the Nordic countries · Just a Design List"
-description: "110 independent design studios and designers based in the Nordic countries, from the Just a Design List index. Browse by country, city and discipline."
+description: "111 independent design studios and designers based in the Nordic countries, from the Just a Design List index. Browse by country, city and discipline."
 url: "https://justadesignlist.com/region/nordics"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Nordics
 
-110 independent design studios and designers based in the Nordic countries, from the Just a Design List index. Browse by country, city and discipline.
+111 independent design studios and designers based in the Nordic countries, from the Just a Design List index. Browse by country, city and discipline.
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [20/20](https://justadesignlist.com/studio/20-20) — Helsinki, Finland
@@ -108,6 +108,7 @@ Region
 - [Studio Claus Due](https://justadesignlist.com/studio/studio-claus-due) — Copenhagen, Denmark
 - [Studio Czarnecki](https://justadesignlist.com/studio/studio-czarnecki) — Stockholm, Sweden
 - [Studio Eräpuro](https://justadesignlist.com/studio/studio-erapuro) — Helsinki, Finland
+- [Studio GD](https://justadesignlist.com/studio/studio-gd) — Copenhagen, Denmark
 - [Studio Marina Veziko](https://justadesignlist.com/studio/studio-marina-veziko) — Helsinki, Finland
 - [Studio Oker](https://justadesignlist.com/studio/studio-oker) — Stavanger, Norway
 - [Studio Reko](https://justadesignlist.com/studio/studio-reko) — Stockholm, Sweden

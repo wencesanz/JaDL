@@ -5,8 +5,30 @@
     <link>https://justadesignlist.com/discipline/branding</link>
     <description>New additions to Just a Design List: Branding studios.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:01:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/branding.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio GD</title>
+      <link>https://justadesignlist.com/studio/studio-gd</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-gd</guid>
+      <pubDate>Wed, 02 Dec 2026 14:01:00 GMT</pubDate>
+      <description>Motion · Branding · Interactive/Digital — Copenhagen, Denmark. https://www.studiogd.dk/</description>
+      <category>Motion</category>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Jersey</title>
+      <link>https://justadesignlist.com/studio/jersey</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/jersey</guid>
+      <pubDate>Wed, 02 Dec 2026 07:14:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital · Typography · Industrial Design — Paris, France. https://jerseyoffice.co/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Ortolan</title>
       <link>https://justadesignlist.com/studio/ortolan</link>
@@ -308,27 +330,6 @@
       <category>Illustration</category>
       <category>Interactive/Digital</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Office of Joe Diver</title>
-      <link>https://justadesignlist.com/studio/office-of-joe-diver</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/office-of-joe-diver</guid>
-      <pubDate>Thu, 12 Nov 2026 08:56:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital · Advertising/Campaigns — London, England. https://www.officeofjoediver.co/</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Grzegorz Sołowiński</title>
-      <link>https://justadesignlist.com/studio/grzegorz-so-owinski</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/grzegorz-so-owinski</guid>
-      <pubDate>Thu, 12 Nov 2026 08:50:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Typography — Warsaw, Poland. https://solowinski.work</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

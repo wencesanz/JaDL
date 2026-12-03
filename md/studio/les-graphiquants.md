@@ -1,12 +1,12 @@
 ---
 title: "Les Graphiquants — Graphic Design, Paris, France · Just a Design List"
-description: "Les Graphiquants: graphic design and typography practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023."
+description: "Les Graphiquants: graphic design and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/les-graphiquants"
 ---
 
 # Les Graphiquants
 
-Les Graphiquants: graphic design and typography practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023.
+Les Graphiquants: graphic design and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Typography
 - **City:** Paris

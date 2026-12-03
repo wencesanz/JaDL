@@ -1,6 +1,6 @@
 ---
 title: "Motion design studios in Denmark · Just a Design List"
-description: "7 independent studios working in motion in Denmark, from the Just a Design List index."
+description: "8 independent studios working in motion in Denmark, from the Just a Design List index."
 url: "https://justadesignlist.com/country/denmark/motion"
 ---
 
@@ -10,12 +10,13 @@ Country · Motion
 
 # Motion in Denmark
 
-7 independent studios working in motion in Denmark, from the Just a Design List index.
+8 independent studios working in motion in Denmark, from the Just a Design List index.
 
 - [Astrae Studio](https://justadesignlist.com/studio/astrae-studio) — Copenhagen, Denmark
 - [Bold](https://justadesignlist.com/studio/bold) — Stockholm, Copenhagen, Oslo, Sweden, Denmark, Norway
 - [Commplicated.Design](https://justadesignlist.com/studio/commplicated-design) — Copenhagen, London, Denmark, England
 - [Overtone ®](https://justadesignlist.com/studio/overtone) — Aarhus, Denmark
+- [Studio GD](https://justadesignlist.com/studio/studio-gd) — Copenhagen, Denmark
 - [Urgent.Agency](https://justadesignlist.com/studio/urgent-agency) — Copenhagen, Denmark
 - [WAAITT](https://justadesignlist.com/studio/waaitt) — Copenhagen, Denmark
 - [YummyColours](https://justadesignlist.com/studio/yummycolours) — New York, Copenhagen, USA, Denmark

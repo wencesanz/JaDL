@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/discipline/typography</link>
     <description>New additions to Just a Design List: Typography studios.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:14:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/typography.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Jersey</title>
+      <link>https://justadesignlist.com/studio/jersey</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/jersey</guid>
+      <pubDate>Wed, 02 Dec 2026 07:14:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital · Typography · Industrial Design — Paris, France. https://jerseyoffice.co/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Amanda Guo</title>
       <link>https://justadesignlist.com/studio/amanda-guo</link>
@@ -326,21 +338,6 @@
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
       <category>Typography</category>
-    </item>
-    <item>
-      <title>LIT Create</title>
-      <link>https://justadesignlist.com/studio/lit-create</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/lit-create</guid>
-      <pubDate>Fri, 11 Sep 2026 10:26:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Typography · Illustration · Motion · Interactive/Digital · Packaging · Advertising/Campaigns — Berlin, Germany. https://www.litcreate.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Typography</category>
-      <category>Illustration</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
-      <category>Advertising/Campaigns</category>
     </item>
   </channel>
 </rss>

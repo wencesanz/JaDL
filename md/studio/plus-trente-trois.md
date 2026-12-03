@@ -1,12 +1,12 @@
 ---
 title: "Plus Trente Trois — Branding, Paris, France · Just a Design List"
-description: "Plus Trente Trois: branding and graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in September 2026."
+description: "Plus Trente Trois: branding and graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/plus-trente-trois"
 ---
 
 # Plus Trente Trois
 
-Plus Trente Trois: branding and graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in September 2026.
+Plus Trente Trois: branding and graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Graphic Design
 - **City:** Paris

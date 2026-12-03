@@ -1,6 +1,6 @@
 ---
 title: "Interactive/Digital design studios in France · Just a Design List"
-description: "42 independent studios working in interactive/digital in France, from the Just a Design List index."
+description: "43 independent studios working in interactive/digital in France, from the Just a Design List index."
 url: "https://justadesignlist.com/country/france/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in France
 
-42 independent studios working in interactive/digital in France, from the Just a Design List index.
+43 independent studios working in interactive/digital in France, from the Just a Design List index.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [adaaap](https://justadesignlist.com/studio/adaaap) — Bordeaux, France
@@ -27,6 +27,7 @@ Country · Interactive/Digital
 - [Format](https://justadesignlist.com/studio/format) — Vincennes, France
 - [Grace Margetson Studio](https://justadesignlist.com/studio/grace-margetson-studio) — London, Paris, England, France
 - [Index Studio](https://justadesignlist.com/studio/index-studio) — Paris, France
+- [Jersey](https://justadesignlist.com/studio/jersey) — Paris, France
 - [Jonathan Da Costa](https://justadesignlist.com/studio/jonathan-da-costa) — Paris, France
 - [Le Fruit Studio](https://justadesignlist.com/studio/le-fruit-studio) — Paris, France
 - [Local Studio](https://justadesignlist.com/studio/local-studio) — Paris, France

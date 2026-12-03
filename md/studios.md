@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1495 design studios and independent designers, A to Z."
+description: "Browse the full index of 1497 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1495 studios and designers
+# All 1497 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -660,6 +660,7 @@ The List
 - [Jekyll](https://justadesignlist.com/studio/jekyll) — Kansas City, USA · Branding, Illustration, Motion, Interactive/Digital, Advertising/Campaigns, Packaging, Graphic Design
 - [Jens Nilsson](https://justadesignlist.com/studio/jens-nilsson) — Stockholm, Sweden · Graphic Design, Branding
 - [Jeremy Matthews design](https://justadesignlist.com/studio/jeremy-matthews-design) — Sydney, Australia · Branding, Graphic Design
+- [Jersey](https://justadesignlist.com/studio/jersey) — Paris, France · Branding, Graphic Design, Interactive/Digital, Typography, Industrial Design
 - [Jiri Mocek](https://justadesignlist.com/studio/jiri-mocek) — Prague, Czech Republic · Graphic Design
 - [Joan Creative](https://justadesignlist.com/studio/joan-creative) — New York, USA · Berlin, Germany · London, England · Branding, Advertising/Campaigns, Illustration, Packaging
 - [Joe Perez](https://justadesignlist.com/studio/joe-perez) — Rhode Island, USA · Graphic Design
@@ -1274,6 +1275,7 @@ The List
 - [Studio Freight](https://justadesignlist.com/studio/studio-freight) — Columbus, USA · Branding, Interactive/Digital, Advertising/Campaigns
 - [Studio Furious](https://justadesignlist.com/studio/studio-furious) — Paris, France · Branding, Packaging
 - [Studio Furore](https://justadesignlist.com/studio/studio-furore) — Graz, Austria · Graphic Design, Interactive/Digital, Branding
+- [Studio GD](https://justadesignlist.com/studio/studio-gd) — Copenhagen, Denmark · Motion, Branding, Interactive/Digital
 - [Studio Ghazaal Vojdani](https://justadesignlist.com/studio/studio-ghazaal-vojdani) — Paris, France · Graphic Design
 - [Studio Gonzalo Hergueta](https://justadesignlist.com/studio/studio-gonzalo-hergueta) — New York, USA · Graphic Design
 - [Studio Gruhl](https://justadesignlist.com/studio/studio-gruhl) — Berlin, Germany · Branding, Graphic Design

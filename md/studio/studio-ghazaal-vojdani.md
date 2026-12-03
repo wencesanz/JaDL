@@ -1,12 +1,12 @@
 ---
 title: "Studio Ghazaal Vojdani — Graphic Design, Paris, France · Just a Design List"
-description: "Studio Ghazaal Vojdani: graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023."
+description: "Studio Ghazaal Vojdani: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/studio-ghazaal-vojdani"
 ---
 
 # Studio Ghazaal Vojdani
 
-Studio Ghazaal Vojdani: graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023.
+Studio Ghazaal Vojdani: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Paris

@@ -1,6 +1,6 @@
 ---
 title: "Design studios in the rest of Europe · Just a Design List"
-description: "391 independent design studios and designers based in the rest of Europe, from the Just a Design List index. Browse by country, city and discipline."
+description: "392 independent design studios and designers based in the rest of Europe, from the Just a Design List index. Browse by country, city and discipline."
 url: "https://justadesignlist.com/region/rest-of-europe"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of Europe
 
-391 independent design studios and designers based in the rest of Europe, from the Just a Design List index. Browse by country, city and discipline.
+392 independent design studios and designers based in the rest of Europe, from the Just a Design List index. Browse by country, city and discipline.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
@@ -165,6 +165,7 @@ Region
 - [Ina Bauer Kommunikationsdesign](https://justadesignlist.com/studio/ina-bauer-kommunikationsdesign) — Stuttgart, Germany
 - [Index Studio](https://justadesignlist.com/studio/index-studio) — Paris, France
 - [Irradié](https://justadesignlist.com/studio/irradie) — Paris, France
+- [Jersey](https://justadesignlist.com/studio/jersey) — Paris, France
 - [Jiri Mocek](https://justadesignlist.com/studio/jiri-mocek) — Prague, Czech Republic
 - [Jonathan Da Costa](https://justadesignlist.com/studio/jonathan-da-costa) — Paris, France
 - [Jozef Ondrik](https://justadesignlist.com/studio/jozef-ondrik) — Brno, Prague, Czech Republic
@@ -211,7 +212,6 @@ Region
 - [Matteo Gualandris](https://justadesignlist.com/studio/matteo-gualandris) — Milan, Italy
 - [Matter Of](https://justadesignlist.com/studio/matter-of) — Stuttgart, Germany
 - [Meaningful](https://justadesignlist.com/studio/meaningful) — Paris, France
-- [Meinhard Taxer](https://justadesignlist.com/studio/meinhard-taxer) — Innsbruck, Austria
 
 ---
 

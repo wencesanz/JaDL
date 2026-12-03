@@ -1,12 +1,12 @@
 ---
 title: "Boris Gautier — Branding, Paris, France · Just a Design List"
-description: "Boris Gautier: branding, graphic design and illustration practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in October 2024."
+description: "Boris Gautier: branding, graphic design and illustration practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2024."
 url: "https://justadesignlist.com/studio/boris-gautier"
 ---
 
 # Boris Gautier
 
-Boris Gautier: branding, graphic design and illustration practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in October 2024.
+Boris Gautier: branding, graphic design and illustration practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2024.
 
 - **Discipline:** Branding, Graphic Design, Illustration, Typography, Interactive/Digital, Packaging
 - **City:** Paris

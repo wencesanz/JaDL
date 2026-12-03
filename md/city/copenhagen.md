@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Copenhagen · Just a Design List"
-description: "33 independent design studios based in Copenhagen, from the Just a Design List index. Browse by discipline."
+description: "34 independent design studios based in Copenhagen, from the Just a Design List index. Browse by discipline."
 url: "https://justadesignlist.com/city/copenhagen"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Copenhagen
 
-33 independent design studios based in Copenhagen, from the Just a Design List index. Browse by discipline.
+34 independent design studios based in Copenhagen, from the Just a Design List index. Browse by discipline.
 
-By discipline: [Branding design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/branding) (29), [Interactive/Digital design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/interactive-digital) (18), [Graphic Design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/graphic-design) (17), [Packaging design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/packaging) (7), [Motion design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/motion) (6)
+By discipline: [Branding design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/branding) (30), [Interactive/Digital design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/interactive-digital) (19), [Graphic Design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/graphic-design) (17), [Packaging design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/packaging) (7), [Motion design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/motion) (7)
 
 - [28K Studio](https://justadesignlist.com/studio/28k-studio) — Copenhagen, Denmark
 - [All the Way to Paris](https://justadesignlist.com/studio/all-the-way-to-paris) — Copenhagen, Denmark
@@ -42,6 +42,7 @@ By discipline: [Branding design studios in Copenhagen](https://justadesignlist.c
 - [Smile Studio](https://justadesignlist.com/studio/smile-studio) — Copenhagen, Denmark
 - [Studio C](https://justadesignlist.com/studio/studio-c) — Copenhagen, Denmark
 - [Studio Claus Due](https://justadesignlist.com/studio/studio-claus-due) — Copenhagen, Denmark
+- [Studio GD](https://justadesignlist.com/studio/studio-gd) — Copenhagen, Denmark
 - [stupid studio](https://justadesignlist.com/studio/stupid-studio) — Copenhagen, Odense, Denmark
 - [Thank You](https://justadesignlist.com/studio/thank-you) — Reykjavik, Copenhagen, San Francisco, Iceland, Denmark, USA
 - [Urgent.Agency](https://justadesignlist.com/studio/urgent-agency) — Copenhagen, Denmark

@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/country/france</link>
     <description>New additions to Just a Design List: design studios in France.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:14:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/france.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Jersey</title>
+      <link>https://justadesignlist.com/studio/jersey</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/jersey</guid>
+      <pubDate>Wed, 02 Dec 2026 07:14:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital · Typography · Industrial Design — Paris, France. https://jerseyoffice.co/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Heim+Viladrich</title>
       <link>https://justadesignlist.com/studio/heim-viladrich</link>
@@ -296,14 +308,6 @@
       <category>Branding</category>
       <category>Advertising/Campaigns</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>GeneralPublic</title>
-      <link>https://justadesignlist.com/studio/generalpublic</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/generalpublic</guid>
-      <pubDate>Wed, 15 Jul 2026 08:13:00 GMT</pubDate>
-      <description>Graphic Design — Paris, France. https://www.generalpublic.fr/</description>
-      <category>Graphic Design</category>
     </item>
   </channel>
 </rss>

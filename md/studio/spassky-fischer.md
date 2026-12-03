@@ -1,12 +1,12 @@
 ---
 title: "Spassky Fischer — Graphic Design, Paris, France · Just a Design List"
-description: "Spassky Fischer: graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023."
+description: "Spassky Fischer: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/spassky-fischer"
 ---
 
 # Spassky Fischer
 
-Spassky Fischer: graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023.
+Spassky Fischer: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Paris

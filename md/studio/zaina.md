@@ -1,12 +1,12 @@
 ---
 title: "ZAINA — Typography, Paris, France · Just a Design List"
-description: "ZAINA: typography, interactive/digital and packaging practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in October 2024."
+description: "ZAINA: typography, interactive/digital and packaging practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2024."
 url: "https://justadesignlist.com/studio/zaina"
 ---
 
 # ZAINA
 
-ZAINA: typography, interactive/digital and packaging practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in October 2024.
+ZAINA: typography, interactive/digital and packaging practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2024.
 
 - **Discipline:** Typography, Interactive/Digital, Packaging, Graphic Design
 - **City:** Paris, Barcelona

@@ -1,12 +1,12 @@
 ---
 title: "Violaine et Jérémy — Graphic Design, Paris, France · Just a Design List"
-description: "Violaine et Jérémy: graphic design, illustration and typography practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023."
+description: "Violaine et Jérémy: graphic design, illustration and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/violaine-et-jeremy"
 ---
 
 # Violaine et Jérémy
 
-Violaine et Jérémy: graphic design, illustration and typography practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023.
+Violaine et Jérémy: graphic design, illustration and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Illustration, Typography
 - **City:** Paris

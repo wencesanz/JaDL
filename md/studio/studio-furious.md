@@ -1,12 +1,12 @@
 ---
 title: "Studio Furious — Branding, Paris, France · Just a Design List"
-description: "Studio Furious: branding and packaging practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023."
+description: "Studio Furious: branding and packaging practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/studio-furious"
 ---
 
 # Studio Furious
 
-Studio Furious: branding and packaging practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023.
+Studio Furious: branding and packaging practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Branding, Packaging
 - **City:** Paris

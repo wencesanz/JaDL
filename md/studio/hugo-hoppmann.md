@@ -1,12 +1,12 @@
 ---
 title: "Hugo Hoppmann — Branding, Paris, France · Just a Design List"
-description: "Hugo Hoppmann: branding practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023."
+description: "Hugo Hoppmann: branding practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/hugo-hoppmann"
 ---
 
 # Hugo Hoppmann
 
-Hugo Hoppmann: branding practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023.
+Hugo Hoppmann: branding practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Branding
 - **City:** Paris

@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/region/nordics</link>
     <description>New additions to Just a Design List: design studios in Nordics.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 16 Nov 2026 18:57:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:01:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/nordics.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio GD</title>
+      <link>https://justadesignlist.com/studio/studio-gd</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-gd</guid>
+      <pubDate>Wed, 02 Dec 2026 14:01:00 GMT</pubDate>
+      <description>Motion · Branding · Interactive/Digital — Copenhagen, Denmark. https://www.studiogd.dk/</description>
+      <category>Motion</category>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>eTypes</title>
       <link>https://justadesignlist.com/studio/etypes</link>
@@ -306,14 +316,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Illustration</category>
-    </item>
-    <item>
-      <title>NM Type</title>
-      <link>https://justadesignlist.com/studio/nm-type</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/nm-type</guid>
-      <pubDate>Mon, 11 May 2026 19:43:00 GMT</pubDate>
-      <description>Typography — Stockholm, Sweden. https://nmtype.com/</description>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

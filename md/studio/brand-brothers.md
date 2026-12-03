@@ -1,12 +1,12 @@
 ---
 title: "Brand Brothers — Branding, Paris, France · Just a Design List"
-description: "Brand Brothers: branding, graphic design and typography practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in July 2023."
+description: "Brand Brothers: branding, graphic design and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2023."
 url: "https://justadesignlist.com/studio/brand-brothers"
 ---
 
 # Brand Brothers
 
-Brand Brothers: branding, graphic design and typography practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in July 2023.
+Brand Brothers: branding, graphic design and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2023.
 
 - **Discipline:** Branding, Graphic Design, Typography
 - **City:** Paris, Toulouse

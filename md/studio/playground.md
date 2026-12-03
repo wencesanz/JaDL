@@ -1,12 +1,12 @@
 ---
 title: "Playground — Graphic Design, Paris, France · Just a Design List"
-description: "Playground: graphic design and illustration practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in June 2023."
+description: "Playground: graphic design and illustration practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/playground"
 ---
 
 # Playground
 
-Playground: graphic design and illustration practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in June 2023.
+Playground: graphic design and illustration practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design, Illustration
 - **City:** Paris

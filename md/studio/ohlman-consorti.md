@@ -1,12 +1,12 @@
 ---
 title: "Ohlman Consorti — Graphic Design, Paris, France · Just a Design List"
-description: "Ohlman Consorti: graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023."
+description: "Ohlman Consorti: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/ohlman-consorti"
 ---
 
 # Ohlman Consorti
 
-Ohlman Consorti: graphic design practice based in Paris, France. One of 73 studios from Paris on Just a Design List, added in May 2023.
+Ohlman Consorti: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Paris

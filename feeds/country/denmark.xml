@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/country/denmark</link>
     <description>New additions to Just a Design List: design studios in Denmark.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 16 Nov 2026 18:57:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:01:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/denmark.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio GD</title>
+      <link>https://justadesignlist.com/studio/studio-gd</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-gd</guid>
+      <pubDate>Wed, 02 Dec 2026 14:01:00 GMT</pubDate>
+      <description>Motion · Branding · Interactive/Digital — Copenhagen, Denmark. https://www.studiogd.dk/</description>
+      <category>Motion</category>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>eTypes</title>
       <link>https://justadesignlist.com/studio/etypes</link>
@@ -283,14 +293,6 @@
       <guid isPermaLink="true">https://justadesignlist.com/studio/barkas</guid>
       <pubDate>Tue, 30 May 2023 07:36:00 GMT</pubDate>
       <description>Branding — Copenhagen, Sweden. https://barkas.com/</description>
-      <category>Branding</category>
-    </item>
-    <item>
-      <title>Poulsen Projects</title>
-      <link>https://justadesignlist.com/studio/poulsen-projects</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/poulsen-projects</guid>
-      <pubDate>Tue, 30 May 2023 00:51:00 GMT</pubDate>
-      <description>Branding — New York, USA. https://www.poulsenprojects.com/</description>
       <category>Branding</category>
     </item>
   </channel>
