@@ -12,7 +12,7 @@ Ondřej Báchor: typography and graphic design practice based in Berlin, Germany
 - **City:** Berlin
 - **Country:** Germany
 
-[Visit Ondřej Báchor ↗](http://ondrejbachor.com/)
+[Visit Ondřej Báchor ↗](https://ondrejbachor.com/)
 
 - [Typography](https://justadesignlist.com/discipline/typography)
 - [Berlin](https://justadesignlist.com/city/berlin)
