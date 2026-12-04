@@ -1,6 +1,6 @@
 ---
 title: "Design studios in North America · Just a Design List"
-description: "351 independent design studios and designers based in North America, from the Just a Design List index. Browse by country, city and discipline."
+description: "352 independent design studios and designers based in North America, from the Just a Design List index. Browse by country, city and discipline."
 url: "https://justadesignlist.com/region/north-america"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # North America
 
-351 independent design studios and designers based in North America, from the Just a Design List index. Browse by country, city and discipline.
+352 independent design studios and designers based in North America, from the Just a Design List index. Browse by country, city and discipline.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China
@@ -123,6 +123,7 @@ Region
 - [ENVOY](https://justadesignlist.com/studio/envoy) — Irvine, USA
 - [Eric Hu studio](https://justadesignlist.com/studio/eric-hu-studio) — New York, USA
 - [Erik Jonsson](https://justadesignlist.com/studio/erik-jonsson) — San Francisco, USA
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [EST+6](https://justadesignlist.com/studio/est-6) — New York, Barcelona, USA, Spain
 - [ESTABLISHED.](https://justadesignlist.com/studio/established) — New York, Barcelona, USA, Spain
 - [Everything Studio](https://justadesignlist.com/studio/everything-studio) — New York, USA
@@ -211,7 +212,6 @@ Region
 - [Matey](https://justadesignlist.com/studio/matey) — Birmingham, USA
 - [Matija Gabrilo](https://justadesignlist.com/studio/matija-gabrilo) — Vancouver, Canada
 - [Matt van Leeuwen](https://justadesignlist.com/studio/matt-van-leeuwen) — New York, USA
-- [Matt Wiley](https://justadesignlist.com/studio/matt-wiley) — New York, USA
 
 ---
 

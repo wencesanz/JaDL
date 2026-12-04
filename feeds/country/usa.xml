@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/country/usa</link>
     <description>New additions to Just a Design List: design studios in USA.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:37:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/usa.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Essesi Design Studio</title>
+      <link>https://justadesignlist.com/studio/essesi-design-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/essesi-design-studio</guid>
+      <pubDate>Thu, 03 Dec 2026 15:37:00 GMT</pubDate>
+      <description>Interactive/Digital · Industrial Design — Los Angeles, USA. https://essesi.com/</description>
+      <category>Interactive/Digital</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Amanda Guo</title>
       <link>https://justadesignlist.com/studio/amanda-guo</link>
@@ -305,16 +314,6 @@
       <description>Branding · Interactive/Digital — Denver, USA. https://www.iheartwunderwerkz.com/</description>
       <category>Branding</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Verena Michelitsch</title>
-      <link>https://justadesignlist.com/studio/verena-michelitsch</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/verena-michelitsch</guid>
-      <pubDate>Thu, 24 Sep 2026 08:28:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging — New York, USA. https://verenamichelitsch.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

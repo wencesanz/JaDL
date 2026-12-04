@@ -1,12 +1,12 @@
 ---
 title: "Savvy — Branding, Mexico City, Mexico · Just a Design List"
-description: "Savvy: branding and graphic design practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in October 2024."
+description: "Savvy: branding and graphic design practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in October 2024."
 url: "https://justadesignlist.com/studio/savvy"
 ---
 
 # Savvy
 
-Savvy: branding and graphic design practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in October 2024.
+Savvy: branding and graphic design practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in October 2024.
 
 - **Discipline:** Branding, Graphic Design
 - **City:** Mexico City, New York
@@ -24,9 +24,9 @@ Savvy: branding and graphic design practice based in Mexico City, Mexico. One of
 - [Anagrama](https://justadesignlist.com/studio/anagrama)
 - [Atla](https://justadesignlist.com/studio/atla)
 - [BonTemps](https://justadesignlist.com/studio/bontemps)
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
 - [Faena Studio](https://justadesignlist.com/studio/faena-studio)
 - [Futura](https://justadesignlist.com/studio/futura)
-- [Hispánica](https://justadesignlist.com/studio/hispanica)
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Leftloft — Branding, Milan, Italy · Just a Design List"
-description: "Leftloft: branding practice based in Milan, Italy. One of 17 studios from Milan on Just a Design List, added in October 2024."
+description: "Leftloft: branding practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in October 2024."
 url: "https://justadesignlist.com/studio/leftloft"
 ---
 
 # Leftloft
 
-Leftloft: branding practice based in Milan, Italy. One of 17 studios from Milan on Just a Design List, added in October 2024.
+Leftloft: branding practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in October 2024.
 
 - **Discipline:** Branding
 - **City:** Milan
@@ -26,7 +26,7 @@ Leftloft: branding practice based in Milan, Italy. One of 17 studios from Milan 
 - [Calibro](https://justadesignlist.com/studio/calibro)
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency)
 - [Eremo](https://justadesignlist.com/studio/eremo)
-- [Giga](https://justadesignlist.com/studio/giga)
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
 
 ---
 

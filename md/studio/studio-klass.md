@@ -1,12 +1,12 @@
 ---
 title: "Studio Klass — Graphic Design, Milan, Italy · Just a Design List"
-description: "Studio Klass: graphic design and industrial design practice based in Milan, Italy. One of 17 studios from Milan on Just a Design List, added in November 2026."
+description: "Studio Klass: graphic design and industrial design practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/studio-klass"
 ---
 
 # Studio Klass
 
-Studio Klass: graphic design and industrial design practice based in Milan, Italy. One of 17 studios from Milan on Just a Design List, added in November 2026.
+Studio Klass: graphic design and industrial design practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in November 2026.
 
 - **Discipline:** Graphic Design, Industrial Design
 - **City:** Milan
@@ -26,7 +26,7 @@ Studio Klass: graphic design and industrial design practice based in Milan, Ital
 - [Calibro](https://justadesignlist.com/studio/calibro)
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency)
 - [Eremo](https://justadesignlist.com/studio/eremo)
-- [Giga](https://justadesignlist.com/studio/giga)
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
 
 ---
 

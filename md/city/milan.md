@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Milan · Just a Design List"
-description: "17 independent design studios based in Milan, from the Just a Design List index. Browse by discipline."
+description: "18 independent design studios based in Milan, from the Just a Design List index. Browse by discipline."
 url: "https://justadesignlist.com/city/milan"
 ---
 
@@ -10,15 +10,16 @@ City
 
 # Milan
 
-17 independent design studios based in Milan, from the Just a Design List index. Browse by discipline.
+18 independent design studios based in Milan, from the Just a Design List index. Browse by discipline.
 
-By discipline: [Branding design studios in Milan](https://justadesignlist.com/city/milan/branding) (14), [Graphic Design studios in Milan](https://justadesignlist.com/city/milan/graphic-design) (13), [Interactive/Digital design studios in Milan](https://justadesignlist.com/city/milan/interactive-digital) (10), [Packaging design studios in Milan](https://justadesignlist.com/city/milan/packaging) (8)
+By discipline: [Branding design studios in Milan](https://justadesignlist.com/city/milan/branding) (14), [Graphic Design studios in Milan](https://justadesignlist.com/city/milan/graphic-design) (13), [Interactive/Digital design studios in Milan](https://justadesignlist.com/city/milan/interactive-digital) (11), [Packaging design studios in Milan](https://justadesignlist.com/city/milan/packaging) (8)
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Apart](https://justadesignlist.com/studio/apart) — Milan, Italy
 - [Calibro](https://justadesignlist.com/studio/calibro) — Milan, Italy
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency) — Milan, Italy
 - [Eremo](https://justadesignlist.com/studio/eremo) — Milan, Italy
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [Giga](https://justadesignlist.com/studio/giga) — Milan, Italy
 - [LaTigre](https://justadesignlist.com/studio/latigre) — Milan, Italy
 - [Leftloft](https://justadesignlist.com/studio/leftloft) — Milan, Italy

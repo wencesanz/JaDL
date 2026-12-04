@@ -1,6 +1,6 @@
 ---
 title: "Interactive/Digital design studios in USA · Just a Design List"
-description: "161 independent studios working in interactive/digital in USA, from the Just a Design List index."
+description: "162 independent studios working in interactive/digital in USA, from the Just a Design List index."
 url: "https://justadesignlist.com/country/usa/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in USA
 
-161 independent studios working in interactive/digital in USA, from the Just a Design List index.
+162 independent studios working in interactive/digital in USA, from the Just a Design List index.
 
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
 - [All True](https://justadesignlist.com/studio/all-true) — Springfield, USA
@@ -51,6 +51,7 @@ Country · Interactive/Digital
 - [ENVOY](https://justadesignlist.com/studio/envoy) — Irvine, USA
 - [Erik Jonsson](https://justadesignlist.com/studio/erik-jonsson) — San Francisco, USA
 - [Essen](https://justadesignlist.com/studio/essen) — Amsterdam, New York, San Francisco, Stockholm, The Netherlands, USA, Sweden
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [EST+6](https://justadesignlist.com/studio/est-6) — New York, Barcelona, USA, Spain
 - [ESTABLISHED.](https://justadesignlist.com/studio/established) — New York, Barcelona, USA, Spain
 - [Everything Studio](https://justadesignlist.com/studio/everything-studio) — New York, USA

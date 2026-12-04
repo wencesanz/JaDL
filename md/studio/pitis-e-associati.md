@@ -1,12 +1,12 @@
 ---
 title: "Pitis e Associati — Branding, Milan, Italy · Just a Design List"
-description: "Pitis e Associati: branding, graphic design and interactive/digital practice based in Milan, Italy. One of 17 studios from Milan on Just a Design List, added in September 2026."
+description: "Pitis e Associati: branding, graphic design and interactive/digital practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/pitis-e-associati"
 ---
 
 # Pitis e Associati
 
-Pitis e Associati: branding, graphic design and interactive/digital practice based in Milan, Italy. One of 17 studios from Milan on Just a Design List, added in September 2026.
+Pitis e Associati: branding, graphic design and interactive/digital practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital, Typography
 - **City:** Milan, Paris
@@ -26,7 +26,7 @@ Pitis e Associati: branding, graphic design and interactive/digital practice bas
 - [Calibro](https://justadesignlist.com/studio/calibro)
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency)
 - [Eremo](https://justadesignlist.com/studio/eremo)
-- [Giga](https://justadesignlist.com/studio/giga)
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
 
 ---
 

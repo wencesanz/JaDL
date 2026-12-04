@@ -1,6 +1,6 @@
 ---
 title: "Industrial Design studios · Just a Design List"
-description: "17 independent studios and designers working in industrial design, collected in the Just a Design List index. Browse by country and city."
+description: "18 independent studios and designers working in industrial design, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/industrial-design"
 ---
 
@@ -10,13 +10,14 @@ Discipline
 
 # Industrial Design
 
-17 independent studios and designers working in industrial design, collected in the Just a Design List index. Browse by country and city.
+18 independent studios and designers working in industrial design, collected in the Just a Design List index. Browse by country and city.
 
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Aruliden](https://justadesignlist.com/studio/aruliden) — New York, USA
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [Boostep](https://justadesignlist.com/studio/boostep) — Mar del Plata, Argentina
 - [elium](https://justadesignlist.com/studio/elium) — Paris, France
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [Formeta Design](https://justadesignlist.com/studio/formeta-design) — Istanbul, Turkey
 - [Heim+Viladrich](https://justadesignlist.com/studio/heim-viladrich) — Fabrègues, France
 - [James Walsh Studio](https://justadesignlist.com/studio/james-walsh-studio) — Melbourne, Australia

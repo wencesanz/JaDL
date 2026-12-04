@@ -1,12 +1,12 @@
 ---
 title: "Futura — Graphic Design, Mexico City, Mexico · Just a Design List"
-description: "Futura: graphic design and branding practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in June 2023."
+description: "Futura: graphic design and branding practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/futura"
 ---
 
 # Futura
 
-Futura: graphic design and branding practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in June 2023.
+Futura: graphic design and branding practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design, Branding
 - **City:** Mexico City
@@ -24,9 +24,9 @@ Futura: graphic design and branding practice based in Mexico City, Mexico. One o
 - [Anagrama](https://justadesignlist.com/studio/anagrama)
 - [Atla](https://justadesignlist.com/studio/atla)
 - [BonTemps](https://justadesignlist.com/studio/bontemps)
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
 - [Faena Studio](https://justadesignlist.com/studio/faena-studio)
 - [Hispánica](https://justadesignlist.com/studio/hispanica)
-- [Saint Urbain](https://justadesignlist.com/studio/saint-urbain)
 
 ---
 

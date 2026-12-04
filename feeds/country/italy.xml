@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/country/italy</link>
     <description>New additions to Just a Design List: design studios in Italy.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 15:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:37:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/italy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Essesi Design Studio</title>
+      <link>https://justadesignlist.com/studio/essesi-design-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/essesi-design-studio</guid>
+      <pubDate>Thu, 03 Dec 2026 15:37:00 GMT</pubDate>
+      <description>Interactive/Digital · Industrial Design — Los Angeles, USA. https://essesi.com/</description>
+      <category>Interactive/Digital</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Studio Klass</title>
       <link>https://justadesignlist.com/studio/studio-klass</link>
@@ -304,15 +313,6 @@
       <pubDate>Wed, 31 May 2023 16:49:00 GMT</pubDate>
       <description>Graphic Design — Milan, Italy. https://www.matteogualandris.com/</description>
       <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>Apart</title>
-      <link>https://justadesignlist.com/studio/apart</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/apart</guid>
-      <pubDate>Tue, 30 May 2023 18:42:00 GMT</pubDate>
-      <description>Graphic Design · Branding — Milan, Italy. https://www.apart-collective.com/</description>
-      <category>Graphic Design</category>
-      <category>Branding</category>
     </item>
   </channel>
 </rss>

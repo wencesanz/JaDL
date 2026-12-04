@@ -1,6 +1,6 @@
 ---
 title: "Interactive/Digital design studios in Italy · Just a Design List"
-description: "21 independent studios working in interactive/digital in Italy, from the Just a Design List index."
+description: "22 independent studios working in interactive/digital in Italy, from the Just a Design List index."
 url: "https://justadesignlist.com/country/italy/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Italy
 
-21 independent studios working in interactive/digital in Italy, from the Just a Design List index.
+22 independent studios working in interactive/digital in Italy, from the Just a Design List index.
 
 - [2VSN Studio](https://justadesignlist.com/studio/2vsn-studio) — Brescia, Italy
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
@@ -20,6 +20,7 @@ Country · Interactive/Digital
 - [CCRZ](https://justadesignlist.com/studio/ccrz) — Balerna, Anzano del Parco, Switzerland, Italy
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency) — Milan, Italy
 - [Eremo](https://justadesignlist.com/studio/eremo) — Milan, Italy
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [Giga](https://justadesignlist.com/studio/giga) — Milan, Italy
 - [Gionatan Nese](https://justadesignlist.com/studio/gionatan-nese) — Cernusco Lombardone, Italy
 - [Gummy Industries](https://justadesignlist.com/studio/gummy-industries) — Brescia, Italy

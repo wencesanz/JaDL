@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/discipline/interactive-digital</link>
     <description>New additions to Just a Design List: Interactive/Digital studios.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:37:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/interactive-digital.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Essesi Design Studio</title>
+      <link>https://justadesignlist.com/studio/essesi-design-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/essesi-design-studio</guid>
+      <pubDate>Thu, 03 Dec 2026 15:37:00 GMT</pubDate>
+      <description>Interactive/Digital · Industrial Design — Los Angeles, USA. https://essesi.com/</description>
+      <category>Interactive/Digital</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Studio GD</title>
       <link>https://justadesignlist.com/studio/studio-gd</link>
@@ -323,17 +332,6 @@
       <category>Motion</category>
       <category>Packaging</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Anna Bosch</title>
-      <link>https://justadesignlist.com/studio/anna-bosch</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/anna-bosch</guid>
-      <pubDate>Tue, 10 Nov 2026 10:38:00 GMT</pubDate>
-      <description>Graphic Design · Motion · Interactive/Digital · Packaging — Banyoles, Spain. https://annaboschstudio.com/</description>
-      <category>Graphic Design</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/city/los-angeles</link>
     <description>New additions to Just a Design List: design studios in Los Angeles.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 18:54:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:37:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/los-angeles.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Essesi Design Studio</title>
+      <link>https://justadesignlist.com/studio/essesi-design-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/essesi-design-studio</guid>
+      <pubDate>Thu, 03 Dec 2026 15:37:00 GMT</pubDate>
+      <description>Interactive/Digital · Industrial Design — Los Angeles, USA. https://essesi.com/</description>
+      <category>Interactive/Digital</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Folder</title>
       <link>https://justadesignlist.com/studio/folder</link>
@@ -303,15 +312,6 @@
       <pubDate>Tue, 15 Oct 2024 10:49:00 GMT</pubDate>
       <description>Branding — New York, USA. https://coopbrand.co/</description>
       <category>Branding</category>
-    </item>
-    <item>
-      <title>Daikoku Design Institute</title>
-      <link>https://justadesignlist.com/studio/daikoku-design-institute</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/daikoku-design-institute</guid>
-      <pubDate>Thu, 10 Oct 2024 16:27:00 GMT</pubDate>
-      <description>Branding · Graphic Design — Los Angeles, USA. https://daikoku.ndc.co.jp/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
     </item>
   </channel>
 </rss>

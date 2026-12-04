@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Mexico · Just a Design List"
-description: "15 independent design studios and practices based in Mexico. A curated index — browse by city and discipline."
+description: "16 independent design studios and practices based in Mexico. A curated index — browse by city and discipline."
 url: "https://justadesignlist.com/country/mexico"
 ---
 
@@ -10,15 +10,16 @@ Country
 
 # Mexico
 
-15 independent design studios and practices based in Mexico. A curated index — browse by city and discipline.
+16 independent design studios and practices based in Mexico. A curated index — browse by city and discipline.
 
-By discipline: [Branding design studios in Mexico](https://justadesignlist.com/country/mexico/branding) (14), [Graphic Design studios in Mexico](https://justadesignlist.com/country/mexico/graphic-design) (11), [Packaging design studios in Mexico](https://justadesignlist.com/country/mexico/packaging) (9), [Interactive/Digital design studios in Mexico](https://justadesignlist.com/country/mexico/interactive-digital) (6)
+By discipline: [Branding design studios in Mexico](https://justadesignlist.com/country/mexico/branding) (14), [Graphic Design studios in Mexico](https://justadesignlist.com/country/mexico/graphic-design) (11), [Packaging design studios in Mexico](https://justadesignlist.com/country/mexico/packaging) (9), [Interactive/Digital design studios in Mexico](https://justadesignlist.com/country/mexico/interactive-digital) (7)
 
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 - [BonTemps](https://justadesignlist.com/studio/bontemps) — Mexico City, Mexico
 - [Brada](https://justadesignlist.com/studio/brada) — Queretaro, Mexico
 - [Dum Dum Studio ®](https://justadesignlist.com/studio/dum-dum-studio) — Monterrey, Mexico
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [Estudio Cariño](https://justadesignlist.com/studio/estudio-carino) — Guadalajara, Mexico
 - [Faena Studio](https://justadesignlist.com/studio/faena-studio) — Mexico City, Mexico
 - [Firmalt](https://justadesignlist.com/studio/firmalt) — Monterrey, Mexico

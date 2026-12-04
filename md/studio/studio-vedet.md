@@ -1,12 +1,12 @@
 ---
 title: "Studio Vedèt — Graphic Design, Milan, Italy · Just a Design List"
-description: "Studio Vedèt: graphic design, interactive/digital and branding practice based in Milan, Italy. One of 17 studios from Milan on Just a Design List, added in July 2026."
+description: "Studio Vedèt: graphic design, interactive/digital and branding practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/studio-vedet"
 ---
 
 # Studio Vedèt
 
-Studio Vedèt: graphic design, interactive/digital and branding practice based in Milan, Italy. One of 17 studios from Milan on Just a Design List, added in July 2026.
+Studio Vedèt: graphic design, interactive/digital and branding practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in July 2026.
 
 - **Discipline:** Graphic Design, Interactive/Digital, Branding, Packaging, Motion
 - **City:** Milan
@@ -26,7 +26,7 @@ Studio Vedèt: graphic design, interactive/digital and branding practice based i
 - [Calibro](https://justadesignlist.com/studio/calibro)
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency)
 - [Eremo](https://justadesignlist.com/studio/eremo)
-- [Giga](https://justadesignlist.com/studio/giga)
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Italy · Just a Design List"
-description: "33 independent design studios and practices based in Italy. A curated index — browse by city and discipline."
+description: "34 independent design studios and practices based in Italy. A curated index — browse by city and discipline."
 url: "https://justadesignlist.com/country/italy"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Italy
 
-33 independent design studios and practices based in Italy. A curated index — browse by city and discipline.
+34 independent design studios and practices based in Italy. A curated index — browse by city and discipline.
 
-By discipline: [Branding design studios in Italy](https://justadesignlist.com/country/italy/branding) (29), [Graphic Design studios in Italy](https://justadesignlist.com/country/italy/graphic-design) (25), [Interactive/Digital design studios in Italy](https://justadesignlist.com/country/italy/interactive-digital) (21), [Packaging design studios in Italy](https://justadesignlist.com/country/italy/packaging) (15), [Typography design studios in Italy](https://justadesignlist.com/country/italy/typography) (6)
+By discipline: [Branding design studios in Italy](https://justadesignlist.com/country/italy/branding) (29), [Graphic Design studios in Italy](https://justadesignlist.com/country/italy/graphic-design) (25), [Interactive/Digital design studios in Italy](https://justadesignlist.com/country/italy/interactive-digital) (22), [Packaging design studios in Italy](https://justadesignlist.com/country/italy/packaging) (15), [Typography design studios in Italy](https://justadesignlist.com/country/italy/typography) (6)
 
 - [2VSN Studio](https://justadesignlist.com/studio/2vsn-studio) — Brescia, Italy
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
@@ -26,6 +26,7 @@ By discipline: [Branding design studios in Italy](https://justadesignlist.com/co
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency) — Milan, Italy
 - [Due Studio](https://justadesignlist.com/studio/due-studio) — Perugia, Italy
 - [Eremo](https://justadesignlist.com/studio/eremo) — Milan, Italy
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [Giga](https://justadesignlist.com/studio/giga) — Milan, Italy
 - [Gionatan Nese](https://justadesignlist.com/studio/gionatan-nese) — Cernusco Lombardone, Italy
 - [Gummy Industries](https://justadesignlist.com/studio/gummy-industries) — Brescia, Italy

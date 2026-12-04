@@ -1,12 +1,12 @@
 ---
 title: "Folder — Graphic Design, Los Angeles, USA · Just a Design List"
-description: "Folder: graphic design, branding and interactive/digital practice based in Los Angeles, USA. One of 57 studios from Los Angeles on Just a Design List, added in November 2026."
+description: "Folder: graphic design, branding and interactive/digital practice based in Los Angeles, USA. One of 58 studios from Los Angeles on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/folder"
 ---
 
 # Folder
 
-Folder: graphic design, branding and interactive/digital practice based in Los Angeles, USA. One of 57 studios from Los Angeles on Just a Design List, added in November 2026.
+Folder: graphic design, branding and interactive/digital practice based in Los Angeles, USA. One of 58 studios from Los Angeles on Just a Design List, added in November 2026.
 
 - **Discipline:** Graphic Design, Branding, Interactive/Digital
 - **City:** Los Angeles

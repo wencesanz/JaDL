@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Mexico City · Just a Design List"
-description: "9 independent design studios based in Mexico City, from the Just a Design List index. Browse by discipline."
+description: "10 independent design studios based in Mexico City, from the Just a Design List index. Browse by discipline."
 url: "https://justadesignlist.com/city/mexico-city"
 ---
 
@@ -10,13 +10,14 @@ City
 
 # Mexico City
 
-9 independent design studios based in Mexico City, from the Just a Design List index. Browse by discipline.
+10 independent design studios based in Mexico City, from the Just a Design List index. Browse by discipline.
 
-By discipline: [Branding design studios in Mexico City](https://justadesignlist.com/city/mexico-city/branding) (9), [Graphic Design studios in Mexico City](https://justadesignlist.com/city/mexico-city/graphic-design) (7), [Packaging design studios in Mexico City](https://justadesignlist.com/city/mexico-city/packaging) (5)
+By discipline: [Branding design studios in Mexico City](https://justadesignlist.com/city/mexico-city/branding) (9), [Graphic Design studios in Mexico City](https://justadesignlist.com/city/mexico-city/graphic-design) (7), [Packaging design studios in Mexico City](https://justadesignlist.com/city/mexico-city/packaging) (5), [Interactive/Digital design studios in Mexico City](https://justadesignlist.com/city/mexico-city/interactive-digital) (5)
 
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 - [BonTemps](https://justadesignlist.com/studio/bontemps) — Mexico City, Mexico
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [Faena Studio](https://justadesignlist.com/studio/faena-studio) — Mexico City, Mexico
 - [Futura](https://justadesignlist.com/studio/futura) — Mexico City, Mexico
 - [Hispánica](https://justadesignlist.com/studio/hispanica) — Mexico City, Mexico

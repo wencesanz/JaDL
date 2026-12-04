@@ -1,12 +1,12 @@
 ---
 title: "SociedadAnónima — Branding, Mexico City, Mexico · Just a Design List"
-description: "SociedadAnónima: branding, graphic design and interactive/digital practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in November 2024."
+description: "SociedadAnónima: branding, graphic design and interactive/digital practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in November 2024."
 url: "https://justadesignlist.com/studio/sociedadanonima"
 ---
 
 # SociedadAnónima
 
-SociedadAnónima: branding, graphic design and interactive/digital practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in November 2024.
+SociedadAnónima: branding, graphic design and interactive/digital practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in November 2024.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital, Packaging
 - **City:** Mexico City
@@ -24,9 +24,9 @@ SociedadAnónima: branding, graphic design and interactive/digital practice base
 - [Anagrama](https://justadesignlist.com/studio/anagrama)
 - [Atla](https://justadesignlist.com/studio/atla)
 - [BonTemps](https://justadesignlist.com/studio/bontemps)
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
 - [Faena Studio](https://justadesignlist.com/studio/faena-studio)
 - [Futura](https://justadesignlist.com/studio/futura)
-- [Hispánica](https://justadesignlist.com/studio/hispanica)
 
 ---
 

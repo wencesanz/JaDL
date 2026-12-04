@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:36:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:36:57 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Essesi Design Studio</title>
+      <link>https://essesi.com/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/essesi-design-studio</guid>
+      <pubDate>Thu, 03 Dec 2026 15:37:00 GMT</pubDate>
+      <description>Interactive/Digital · Industrial Design — Los Angeles, Milan, Mexico City, USA, Italy, Mexico.</description>
+      <category>Interactive/Digital</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Studio GD</title>
       <link>https://www.studiogd.dk/</link>
@@ -294,16 +303,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>Marina Zertuche</title>
-      <link>https://www.marinazertuche.work/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/marina-zertuche</guid>
-      <pubDate>Tue, 17 Nov 2026 13:09:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Advertising/Campaigns — Austin, USA.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Advertising/Campaigns</category>
     </item>
   </channel>
 </rss>

@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1497 design studios and independent designers, A to Z."
+description: "Browse the full index of 1498 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1497 studios and designers
+# All 1498 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -428,6 +428,7 @@ The List
 - [espluga+associates](https://justadesignlist.com/studio/espluga-associates) — Barcelona, Spain · Branding
 - [Essen](https://justadesignlist.com/studio/essen) — Amsterdam, The Netherlands · New York, San Francisco, USA · Stockholm, Sweden · Branding, Interactive/Digital
 - [Essentis](https://justadesignlist.com/studio/essentis) — Porto Alegre, Brazil · Branding, Graphic Design, Interactive/Digital
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, USA · Milan, Italy · Mexico City, Mexico · Interactive/Digital, Industrial Design
 - [EST+6](https://justadesignlist.com/studio/est-6) — New York, USA · Barcelona, Spain · Branding, Interactive/Digital, Packaging, Motion
 - [ESTABLISHED.](https://justadesignlist.com/studio/established) — New York, USA · Barcelona, Spain · Branding, Interactive/Digital, Advertising/Campaigns, Packaging
 - [Estudio Blende](https://justadesignlist.com/studio/estudio-blende) — Montevideo, Uruguay · Graphic Design, Branding

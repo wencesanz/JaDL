@@ -1,12 +1,12 @@
 ---
 title: "Anagrama — Branding, Mexico City, Mexico · Just a Design List"
-description: "Anagrama: branding and packaging practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in June 2023."
+description: "Anagrama: branding and packaging practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/anagrama"
 ---
 
 # Anagrama
 
-Anagrama: branding and packaging practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in June 2023.
+Anagrama: branding and packaging practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Packaging
 - **City:** Mexico City, Monterrey, Tokyo
@@ -23,10 +23,10 @@ Anagrama: branding and packaging practice based in Mexico City, Mexico. One of 9
 
 - [Atla](https://justadesignlist.com/studio/atla)
 - [BonTemps](https://justadesignlist.com/studio/bontemps)
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
 - [Faena Studio](https://justadesignlist.com/studio/faena-studio)
 - [Futura](https://justadesignlist.com/studio/futura)
 - [Hispánica](https://justadesignlist.com/studio/hispanica)
-- [Saint Urbain](https://justadesignlist.com/studio/saint-urbain)
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Faena Studio — Branding, Mexico City, Mexico · Just a Design List"
-description: "Faena Studio: branding and packaging practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in July 2026."
+description: "Faena Studio: branding and packaging practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/faena-studio"
 ---
 
 # Faena Studio
 
-Faena Studio: branding and packaging practice based in Mexico City, Mexico. One of 9 studios from Mexico City on Just a Design List, added in July 2026.
+Faena Studio: branding and packaging practice based in Mexico City, Mexico. One of 10 studios from Mexico City on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Packaging
 - **City:** Mexico City
@@ -24,9 +24,9 @@ Faena Studio: branding and packaging practice based in Mexico City, Mexico. One 
 - [Anagrama](https://justadesignlist.com/studio/anagrama)
 - [Atla](https://justadesignlist.com/studio/atla)
 - [BonTemps](https://justadesignlist.com/studio/bontemps)
+- [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
 - [Futura](https://justadesignlist.com/studio/futura)
 - [Hispánica](https://justadesignlist.com/studio/hispanica)
-- [Saint Urbain](https://justadesignlist.com/studio/saint-urbain)
 
 ---
 
