@@ -20,6 +20,20 @@ function writeStudiosState(patch) {
     }));
   } catch {}
 }
+// Shown when a search or filter finds nothing: a way out, and a way in for a missing studio.
+function EmptyResults({ q, filtered, onClear, go }) {
+  const term = String(q || "").trim();
+  const href = "/submit" + (term ? "?name=" + encodeURIComponent(term) : "");
+  return React.createElement("div", { className: "st-empty" },
+    React.createElement("p", { className: "st-empty-msg" }, term ? React.createElement(React.Fragment, null, "Nothing matches \u201c", term, "\u201d.") : "Nothing matches that filter."),
+    React.createElement("div", { className: "st-empty-actions" },
+      React.createElement("button", { type: "button", className: "back-btn", onClick: onClear },
+        React.createElement("span", { className: "arr" }, "\u00d7"),
+        React.createElement("span", null, term && filtered ? "Clear search and filters" : term ? "Clear search" : "Clear filters")),
+      React.createElement("a", { className: "back-btn", href, onClick: e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); window.jadlNavigate ? window.jadlNavigate(href) : go("submit"); } },
+        React.createElement("span", { className: "arr" }, "\u2192"),
+        React.createElement("span", null, "Not on the list? Suggest it"))));
+}
 function StudiosView({
   go,
   initialFilter
@@ -33,6 +47,13 @@ function StudiosView({
   const [country, setCountry] = useSt(initialFilter?.country || (hasInitial ? "All" : saved.country || "All"));
   const [city, setCity] = useSt(initialFilter?.city || (hasInitial ? "All" : saved.city || "All"));
   const [type, setType] = useSt(initialFilter?.type || (hasInitial ? "All" : saved.type || "All"));
+  const clearAll = () => {
+    setQ("");
+    setCat("All");
+    setCountry("All");
+    setCity("All");
+    setType("All");
+  };
   const [sort, setSort] = useSt(saved.sort || "name");
   const [mode, setMode] = useSt(saved.mode || "list");
   useEf(() => {
@@ -226,6 +247,11 @@ function StudiosView({
   }, " ", d.byType[t]) : null))))), mode === "list" && sort === "name" && grouped && React.createElement(AlphabetIndex, {
     grouped: grouped,
     onBeforeJump: () => setLimit(filtered.length)
+  }), mode !== "list" && filtered.length === 0 && React.createElement(EmptyResults, {
+    q: q,
+    filtered: cat !== "All" || country !== "All" || city !== "All" || type !== "All",
+    onClear: clearAll,
+    go: go
   }), mode === "list" ? React.createElement("div", {
     className: "st-list"
   }, sort === "name" && grouped ? limitedGroups.map(([L, rows]) => React.createElement("div", {
@@ -246,17 +272,12 @@ function StudiosView({
     ref: more,
     className: "st-more",
     "aria-hidden": "true"
-  }), filtered.length === 0 && React.createElement("div", {
-    style: {
-      padding: "80px 0",
-      textAlign: "center",
-      color: "var(--mute)",
-      fontFamily: "var(--mono)",
-      fontSize: 12,
-      letterSpacing: ".06em",
-      textTransform: "uppercase"
-    }
-  }, "Nothing matches that filter.")) : React.createElement("div", {
+  }), filtered.length === 0 && React.createElement(EmptyResults, {
+    q: q,
+    filtered: cat !== "All" || country !== "All" || city !== "All" || type !== "All",
+    onClear: clearAll,
+    go: go
+  })) : React.createElement("div", {
     className: "work-grid",
     style: {
       paddingTop: 24
