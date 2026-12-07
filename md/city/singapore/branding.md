@@ -1,7 +1,7 @@
 ---
 title: "Branding design studios in Singapore · Just a Design List"
 description: "9 independent studios working in branding in Singapore, from the Just a Design List index."
-url: "https://justadesignlist.com/city/singapore/branding"
+url: "https://justadesignlist.com/country/singapore/branding"
 ---
 
 [All studios in Singapore](https://justadesignlist.com/city/singapore) · [All Branding studios](https://justadesignlist.com/discipline/branding)

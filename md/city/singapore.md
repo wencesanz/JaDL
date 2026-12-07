@@ -1,7 +1,7 @@
 ---
 title: "Design studios in Singapore · Just a Design List"
 description: "9 independent design studios based in Singapore, from the Just a Design List index. Browse by discipline."
-url: "https://justadesignlist.com/city/singapore"
+url: "https://justadesignlist.com/country/singapore"
 ---
 
 [All cities](https://justadesignlist.com/cities)

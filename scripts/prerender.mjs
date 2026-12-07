@@ -26,6 +26,7 @@
 
 import { regionOf } from './regions.mjs';
 import { place } from './places.mjs';
+import { ogStatic } from './og-key.mjs';
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 
 const TEMPLATE_PATH = process.env.TEMPLATE_PATH || 'index.html';
@@ -103,7 +104,7 @@ function metaForStudio(s) {
   // directory grows — reliable for crawlers like LinkedIn (unlike lazy mshots).
   const metaLine = [cat, loc1].filter(Boolean).join(' · ') || 'A curated directory of design practices';
   // v=2: block layout matching the "From the list" posts (bump to refresh crawler caches).
-  const image = `${SITE_BASE}/api/og?name=${encodeURIComponent(s.name)}&meta=${encodeURIComponent(metaLine)}&v=2`;
+  const image = ogStatic({ name: s.name }, SITE_BASE, `${SITE_BASE}/api/og?name=${encodeURIComponent(s.name)}&meta=${encodeURIComponent(metaLine)}&v=2`);
   return { title, desc, url, image, cat, loc };
 }
 

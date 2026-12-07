@@ -1,7 +1,7 @@
 ---
 title: "Graphic Design studios in Singapore · Just a Design List"
 description: "7 independent studios working in graphic design in Singapore, from the Just a Design List index."
-url: "https://justadesignlist.com/city/singapore/graphic-design"
+url: "https://justadesignlist.com/country/singapore/graphic-design"
 ---
 
 [All studios in Singapore](https://justadesignlist.com/city/singapore) · [All Graphic Design studios](https://justadesignlist.com/discipline/graphic-design)

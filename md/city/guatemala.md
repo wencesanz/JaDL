@@ -1,7 +1,7 @@
 ---
 title: "Design studios in Guatemala · Just a Design List"
 description: "1 independent design studio based in Guatemala, from the Just a Design List index. Browse by discipline."
-url: "https://justadesignlist.com/city/guatemala"
+url: "https://justadesignlist.com/country/guatemala"
 robots: "noindex"
 ---
 

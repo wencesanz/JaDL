@@ -13,23 +13,23 @@ window.SITE = {
   categoriesOrder: [
     "Branding",
     "Graphic Design",
-    "Interactive",
+    "Interactive/Digital",
     "Packaging",
     "Typography",
-    "Motion Graphics",
+    "Motion",
     "Illustration",
-    "Advertising",
+    "Advertising/Campaigns",
     "Industrial Design",
   ],
   categoryBlurbs: {
     "Branding": "Identity systems, marks, and brand architecture.",
     "Graphic Design": "Print, editorial, and graphic practices in the broadest sense.",
-    "Interactive": "Digital product, art direction for the web, motion-led sites.",
+    "Interactive/Digital": "Digital product, art direction for the web, motion-led sites.",
     "Packaging": "Form, label, and the object that leaves the shelf.",
     "Typography": "Type design, custom lettering, and the specimen as a medium.",
-    "Motion Graphics": "Title sequences, loops, and design that moves.",
+    "Motion": "Title sequences, loops, and design that moves.",
     "Illustration": "Drawing as a discipline, alone or alongside design.",
-    "Advertising": "Campaigns and the applied arts of persuasion.",
+    "Advertising/Campaigns": "Campaigns and the applied arts of persuasion.",
     "Industrial Design": "Objects, furniture, and the three-dimensional edge of the field.",
   },
   contact: {
@@ -76,6 +76,8 @@ window.SITE_READY = Promise.all([fetch("studios.json").then((r) => r.json()), JA
       if (t) byType[t] = (byType[t] || 0) + 1;
     });
     window.SITE.byCat = byCat;
+    // Any discipline that appears in the data but not in categoriesOrder (e.g. renamed in Notion) is appended, so it never silently disappears from filters.
+    Object.keys(byCat).sort((x, y) => byCat[y] - byCat[x]).forEach((c) => { if (!window.SITE.categoriesOrder.includes(c)) window.SITE.categoriesOrder.push(c); });
     window.SITE.byCountry = byCountry;
     window.SITE.byCity = byCity;
     window.SITE.byType = byType;

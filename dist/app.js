@@ -350,6 +350,10 @@ function setMeta(route) {
     if (studios.length < 2) robots = "noindex, follow";
     image = `${SITE_BASE}/api/og?kind=${route.kind}&value=${encodeURIComponent(route.value || "")}&v=1`;
     const cfg = (window.COLLECTION_KINDS || {})[route.kind] || {};
+    if (route.kind === "city" && window.collStudiosFor) {
+      const asCountry = window.collStudiosFor("country", route.value);
+      if (asCountry.length && asCountry.length >= window.collStudiosFor("city", route.value).length) url = `${SITE_BASE}/country/${slugify(route.value)}${route.sub ? "/" + slugify(route.sub) : ""}`;
+    }
     const crumbs = [["Home", SITE_BASE + "/"], [cfg.labelPlural || "Collections", SITE_BASE + "/" + (cfg.plural || "")], [route.value, route.sub ? `${SITE_BASE}/${cfg.singular}/${slugify(route.value)}` : url]];
     if (route.sub) crumbs.push([route.sub, url]);
     jsonld = [collectionLd(title, desc, url, studios), breadcrumbLd(crumbs)];
@@ -531,11 +535,26 @@ function App() {
   }
   return React.createElement("div", {
     className: "page",
+    "data-live": "",
     "data-screen-label": route.view
-  }, React.createElement(TopBar, {
+  }, React.createElement("a", {
+    className: "skip-link",
+    href: "#main",
+    onClick: (e) => {
+      e.preventDefault();
+      const m = document.getElementById("main");
+      if (m) {
+        m.focus();
+        m.scrollIntoView();
+      }
+    }
+  }, "Skip to content"), React.createElement(TopBar, {
     view: route.view,
     go
-  }), React.createElement("main", null, body), React.createElement(Footer, {
+  }), React.createElement("main", {
+    id: "main",
+    tabIndex: -1
+  }, body), React.createElement(Footer, {
     go
   }), React.createElement(Tweaks, null));
 }

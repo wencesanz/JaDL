@@ -1844,3 +1844,17 @@ html.qs-lock { overflow: hidden; }
 /* Click-sound toggle (sits between search and theme) */
 .search-toggle + .sound-toggle, .sound-toggle + .theme-toggle { margin-left: 8px; }
 .sound-toggle[aria-pressed="false"] { color: var(--mute); }
+
+/* Plain-text snapshot in #root is for crawlers and no-JS. With JS on, keep it out of sight
+   until the app renders; if the app never renders, it reveals itself after 5s. */
+.js #root > .page:not([data-live]) { opacity: 0; animation: jadl-snap-reveal 0s linear 5s forwards; }
+@keyframes jadl-snap-reveal { to { opacity: 1; } }
+
+/* Skip link: hidden until focused with the keyboard. */
+.skip-link { position: fixed; left: 12px; top: 10px; z-index: 1000; padding: 10px 14px; font-family: var(--mono); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; background: var(--ink); color: var(--paper); border-radius: 999px; transform: translateY(-160%); transition: transform .15s ease; }
+.skip-link:focus { transform: none; outline: 2px solid var(--accent); outline-offset: 2px; }
+main:focus { outline: none; }
+/* A–Z rail: bigger click targets (24px) where the screen is tall enough. */
+.az-letter { width: 24px; }
+@media (min-height: 780px) { .az-letter { height: 22px; } .az-index { gap: 2px; } }
+

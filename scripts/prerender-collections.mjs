@@ -28,6 +28,7 @@
 
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { regionOf, REGION_PLACE } from './regions.mjs';
+import { ogStatic } from './og-key.mjs';
 
 const TEMPLATE_PATH = process.env.TEMPLATE_PATH || 'index.html';
 const DATA_PATH     = process.env.DATA_PATH     || 'studios.json';
@@ -265,6 +266,10 @@ function renderPage(template, { title, desc, url, robots, jsonld, snapshot, imag
 
   let leaves = 0, hubs = 0, thin = 0, combos = 0;
   const sitemapUrls = []; // { path, priority } for indexable pages
+  // City-states (Singapore, San Marino…) are both a city and a country with the
+  // same studios. The city page then points its canonical at the country page
+  // and stays out of the sitemap, so search engines see one page, not two.
+  const countryBySlug = new Map([...groupBy(studios, KINDS.country.field).entries()].map(([v, g]) => [slugify(v), g.length]));
 
   for (const kind of Object.keys(KINDS)) {
     const cfg = KINDS[kind];
@@ -295,14 +300,16 @@ function renderPage(template, { title, desc, url, robots, jsonld, snapshot, imag
       seen.add(slug);
       const copy = copyFor(kind, value, group.length);
       const url = `${SITE_BASE}/${cfg.singular}/${slug}`;
+      const sameAsCountry = kind === 'city' && countryBySlug.get(slug) >= group.length;
+      const canon = sameAsCountry ? `${SITE_BASE}/country/${slug}` : url;
       const indexable = group.length >= MIN_INDEXABLE;
       const sorted = [...group].sort((a, b) => (a.name || '').localeCompare(b.name || ''));
       const combosHere = COMBO_KINDS.includes(kind)
         ? [...groupBy(group, 'category').entries()].filter(([, g]) => g.length >= COMBO_MIN).map(([d, g]) => [d, g.length]).sort((a, b) => b[1] - a[1])
         : [];
       await writeFile(`${cfg.singular}/${slug}.html`, renderPage(template, {
-        title: copy.title, desc: copy.desc, url,
-        image: `${SITE_BASE}/api/og?kind=${kind}&value=${encodeURIComponent(value)}&v=1`,
+        title: copy.title, desc: copy.desc, url: canon,
+        image: ogStatic({ kind, value }, SITE_BASE, `${SITE_BASE}/api/og?kind=${kind}&value=${encodeURIComponent(value)}&v=1`),
         robots: indexable ? null : 'noindex, follow',
         jsonld: [
           collectionLd(copy.title, copy.desc, url, sorted),
@@ -313,8 +320,8 @@ function renderPage(template, { title, desc, url, robots, jsonld, snapshot, imag
       }), 'utf8');
       await writeFile(`feeds/${cfg.singular}/${slug}.xml`, feedFor(kind, value, slug, group), 'utf8');
       leaves++;
-      if (indexable) sitemapUrls.push({ path: `${cfg.singular}/${slug}`, priority: '0.6', lastmod: lastEdited(group) });
-      else thin++;
+      if (indexable && !sameAsCountry) sitemapUrls.push({ path: `${cfg.singular}/${slug}`, priority: '0.6', lastmod: lastEdited(group) });
+      else if (!indexable) thin++;
 
       // ---- discipline within this place ----
       if (COMBO_KINDS.includes(kind)) {
@@ -327,8 +334,8 @@ function renderPage(template, { title, desc, url, robots, jsonld, snapshot, imag
           const csorted = [...sub].sort((a, b) => (a.name || '').localeCompare(b.name || ''));
           await mkdir(`${cfg.singular}/${slug}`, { recursive: true });
           await writeFile(`${cfg.singular}/${slug}/${dslug}.html`, renderPage(template, {
-            title: ccopy.title, desc: ccopy.desc, url: curl,
-            image: `${SITE_BASE}/api/og?kind=${kind}&value=${encodeURIComponent(value)}&v=1`,
+            title: ccopy.title, desc: ccopy.desc, url: sameAsCountry ? `${SITE_BASE}/country/${slug}/${dslug}` : curl,
+            image: ogStatic({ kind, value }, SITE_BASE, `${SITE_BASE}/api/og?kind=${kind}&value=${encodeURIComponent(value)}&v=1`),
             robots: null,
             jsonld: [
               collectionLd(ccopy.title, ccopy.desc, curl, csorted),
@@ -337,7 +344,7 @@ function renderPage(template, { title, desc, url, robots, jsonld, snapshot, imag
             snapshot: comboSnapshot(kind, value, disc, csorted, ccopy),
           }), 'utf8');
           combos++;
-          sitemapUrls.push({ path: `${cfg.singular}/${slug}/${dslug}`, priority: '0.6', lastmod: lastEdited(sub) });
+          if (!sameAsCountry) sitemapUrls.push({ path: `${cfg.singular}/${slug}/${dslug}`, priority: '0.6', lastmod: lastEdited(sub) });
         }
       }
     }

@@ -1,7 +1,7 @@
 ---
 title: "Design studios in San Marino · Just a Design List"
 description: "1 independent design studio based in San Marino, from the Just a Design List index. Browse by discipline."
-url: "https://justadesignlist.com/city/san-marino"
+url: "https://justadesignlist.com/country/san-marino"
 robots: "noindex"
 ---
 
