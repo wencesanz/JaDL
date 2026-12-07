@@ -3,7 +3,14 @@
 const { useState: useSubSt } = React;
 function SubmitView() {
   const [form, setForm] = useSubSt({
-    name: "",
+    // /submit?name=… (from an empty search) pre-fills the studio name.
+    name: (() => {
+      try {
+        return (new URLSearchParams(location.search).get("name") || "").slice(0, 120);
+      } catch {
+        return "";
+      }
+    })(),
     url: "",
     ig: "",
     categories: [],
