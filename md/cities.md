@@ -8,12 +8,12 @@ Browse
 
 # Cities
 
-314 cities represented across the index.
+315 cities represented across the index.
 
 - [London](https://justadesignlist.com/city/london) (199)
 - [New York](https://justadesignlist.com/city/new-york) (174)
 - [Barcelona](https://justadesignlist.com/city/barcelona) (95)
-- [Paris](https://justadesignlist.com/city/paris) (74)
+- [Paris](https://justadesignlist.com/city/paris) (75)
 - [Los Angeles](https://justadesignlist.com/city/los-angeles) (58)
 - [Madrid](https://justadesignlist.com/city/madrid) (53)
 - [Melbourne](https://justadesignlist.com/city/melbourne) (53)
@@ -318,6 +318,7 @@ Browse
 - [Úbeda](https://justadesignlist.com/city/ubeda) (1)
 - [Udine](https://justadesignlist.com/city/udine) (1)
 - [Varberg](https://justadesignlist.com/city/varberg) (1)
+- [Victoria](https://justadesignlist.com/city/victoria) (1)
 - [Vilnius](https://justadesignlist.com/city/vilnius) (1)
 - [Vincennes](https://justadesignlist.com/city/vincennes) (1)
 - [Whangārei](https://justadesignlist.com/city/whangarei) (1)

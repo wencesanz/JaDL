@@ -1,12 +1,12 @@
 ---
 title: "Saint-Lazare — Branding, Paris, France · Just a Design List"
-description: "Saint-Lazare: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026."
+description: "Saint-Lazare: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/saint-lazare"
 ---
 
 # Saint-Lazare
 
-Saint-Lazare: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026.
+Saint-Lazare: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital, Packaging
 - **City:** Paris, New York

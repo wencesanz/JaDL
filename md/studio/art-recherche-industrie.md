@@ -1,12 +1,12 @@
 ---
 title: "Art Recherche Industrie — Branding, Paris, France · Just a Design List"
-description: "Art Recherche Industrie: branding and graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in November 2024."
+description: "Art Recherche Industrie: branding and graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in November 2024."
 url: "https://justadesignlist.com/studio/art-recherche-industrie"
 ---
 
 # Art Recherche Industrie
 
-Art Recherche Industrie: branding and graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in November 2024.
+Art Recherche Industrie: branding and graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in November 2024.
 
 - **Discipline:** Branding, Graphic Design
 - **City:** Paris

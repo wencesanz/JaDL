@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1498 design studios and independent designers, A to Z."
+description: "Browse the full index of 1500 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1498 studios and designers
+# All 1500 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -679,6 +679,7 @@ The List
 - [JUNO](https://justadesignlist.com/studio/juno) — Hamburg, Germany · Branding, Interactive/Digital, Advertising/Campaigns
 - [Justified Studio](https://justadesignlist.com/studio/justified-studio) — London, England · Branding, Interactive/Digital, Advertising/Campaigns
 - [Justin Hunt Sloane](https://justadesignlist.com/studio/justin-hunt-sloane) — Los Angeles, USA · Graphic Design, Packaging
+- [Kaer Studio](https://justadesignlist.com/studio/kaer-studio) — Paris, France · Branding, Graphic Design, Packaging, Interactive/Digital
 - [Kaleido Grafik](https://justadesignlist.com/studio/kaleido-grafik) — London, England · Interactive/Digital, Graphic Design, Illustration
 - [Kallan&Co](https://justadesignlist.com/studio/kallanandco) — Helsinki, Finland · Christchurch, New Zealand · Melbourne, Australia · Branding, Motion, Interactive/Digital
 - [Kanon Foundry](https://justadesignlist.com/studio/kanon-foundry) — Malmö, Sweden · Typography
@@ -885,6 +886,7 @@ The List
 - [N.O.V.A. Lab](https://justadesignlist.com/studio/n-o-v-a-lab) — Barcelona, Spain · Graphic Design, Branding, Advertising/Campaigns, Typography, Interactive/Digital
 - [n2.Studio](https://justadesignlist.com/studio/n2-studio) — Münster, Germany · Graphic Design, Interactive/Digital
 - [Nask](https://justadesignlist.com/studio/nask) — Genève, Switzerland · Branding, Graphic Design, Typography, Interactive/Digital
+- [Nathan Martell Studio](https://justadesignlist.com/studio/nathan-martell-studio) — Victoria, Canada · Industrial Design
 - [NB](https://justadesignlist.com/studio/nb) — London, England · Graphic Design, Branding, Packaging, Advertising/Campaigns, Motion, Interactive/Digital, Illustration
 - [Need.](https://justadesignlist.com/studio/need) — Glasgow, Scotland · Branding
 - [Neo Neo](https://justadesignlist.com/studio/neo-neo) — Carouge, Switzerland · Graphic Design

@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Canada · Just a Design List"
-description: "58 independent design studios and practices based in Canada. A curated index — browse by city and discipline."
+description: "59 independent design studios and practices based in Canada. A curated index — browse by city and discipline."
 url: "https://justadesignlist.com/country/canada"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Canada
 
-58 independent design studios and practices based in Canada. A curated index — browse by city and discipline.
+59 independent design studios and practices based in Canada. A curated index — browse by city and discipline.
 
 By discipline: [Branding design studios in Canada](https://justadesignlist.com/country/canada/branding) (49), [Graphic Design studios in Canada](https://justadesignlist.com/country/canada/graphic-design) (34), [Interactive/Digital design studios in Canada](https://justadesignlist.com/country/canada/interactive-digital) (28), [Packaging design studios in Canada](https://justadesignlist.com/country/canada/packaging) (21), [Advertising/Campaigns design studios in Canada](https://justadesignlist.com/country/canada/advertising-campaigns) (10), [Typography design studios in Canada](https://justadesignlist.com/country/canada/typography) (7), [Motion design studios in Canada](https://justadesignlist.com/country/canada/motion) (6)
 
@@ -47,6 +47,7 @@ By discipline: [Branding design studios in Canada](https://justadesignlist.com/c
 - [Memory](https://justadesignlist.com/studio/memory) — Vancouver, Canada
 - [Midday](https://justadesignlist.com/studio/midday) — London, Vancouver, England, Canada
 - [MILL3](https://justadesignlist.com/studio/mill3) — Montreal, Canada
+- [Nathan Martell Studio](https://justadesignlist.com/studio/nathan-martell-studio) — Victoria, Canada
 - [Nick Johnston](https://justadesignlist.com/studio/nick-johnston) — Squamish, Canada
 - [one23west](https://justadesignlist.com/studio/one23west) — Vancouver, Toronto, Canada
 - [Orkestra](https://justadesignlist.com/studio/orkestra) — Montreal, Canada

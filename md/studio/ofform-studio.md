@@ -1,12 +1,12 @@
 ---
 title: "Ofform Studio — Branding, Paris, France · Just a Design List"
-description: "Ofform Studio: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026."
+description: "Ofform Studio: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/ofform-studio"
 ---
 
 # Ofform Studio
 
-Ofform Studio: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026.
+Ofform Studio: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Paris

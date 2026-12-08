@@ -1,12 +1,12 @@
 ---
 title: "Ensemble — Branding, Paris, France · Just a Design List"
-description: "Ensemble: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in April 2025."
+description: "Ensemble: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in April 2025."
 url: "https://justadesignlist.com/studio/ensemble"
 ---
 
 # Ensemble
 
-Ensemble: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in April 2025.
+Ensemble: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in April 2025.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Paris

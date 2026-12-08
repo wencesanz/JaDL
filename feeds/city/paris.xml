@@ -5,8 +5,19 @@
     <link>https://justadesignlist.com/city/paris</link>
     <description>New additions to Just a Design List: design studios in Paris.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:14:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:52:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/paris.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kaer Studio</title>
+      <link>https://justadesignlist.com/studio/kaer-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/kaer-studio</guid>
+      <pubDate>Tue, 08 Dec 2026 10:52:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Interactive/Digital — Paris, France. https://kaer-studio.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Jersey</title>
       <link>https://justadesignlist.com/studio/jersey</link>
@@ -298,16 +309,6 @@
       <category>Graphic Design</category>
       <category>Motion</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Ofform Studio</title>
-      <link>https://justadesignlist.com/studio/ofform-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/ofform-studio</guid>
-      <pubDate>Mon, 11 May 2026 12:54:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — Paris, France. https://offormdesign.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

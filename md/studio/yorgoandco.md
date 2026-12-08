@@ -1,12 +1,12 @@
 ---
 title: "Yorgo&Co. — Branding, Paris, France · Just a Design List"
-description: "Yorgo&Co.: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in March 2025."
+description: "Yorgo&Co.: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in March 2025."
 url: "https://justadesignlist.com/studio/yorgoandco"
 ---
 
 # Yorgo&Co.
 
-Yorgo&Co.: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in March 2025.
+Yorgo&Co.: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in March 2025.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital, Typography, Advertising/Campaigns
 - **City:** Paris

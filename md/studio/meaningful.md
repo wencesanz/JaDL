@@ -1,12 +1,12 @@
 ---
 title: "Meaningful — Branding, Paris, France · Just a Design List"
-description: "Meaningful: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2024."
+description: "Meaningful: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2024."
 url: "https://justadesignlist.com/studio/meaningful"
 ---
 
 # Meaningful
 
-Meaningful: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2024.
+Meaningful: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2024.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Paris

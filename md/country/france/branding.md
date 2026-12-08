@@ -1,6 +1,6 @@
 ---
 title: "Branding design studios in France · Just a Design List"
-description: "56 independent studios working in branding in France, from the Just a Design List index."
+description: "57 independent studios working in branding in France, from the Just a Design List index."
 url: "https://justadesignlist.com/country/france/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in France
 
-56 independent studios working in branding in France, from the Just a Design List index.
+57 independent studios working in branding in France, from the Just a Design List index.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [adaaap](https://justadesignlist.com/studio/adaaap) — Bordeaux, France
@@ -36,6 +36,7 @@ Country · Branding
 - [Hugo Hoppmann](https://justadesignlist.com/studio/hugo-hoppmann) — Paris, France
 - [Irradié](https://justadesignlist.com/studio/irradie) — Paris, France
 - [Jersey](https://justadesignlist.com/studio/jersey) — Paris, France
+- [Kaer Studio](https://justadesignlist.com/studio/kaer-studio) — Paris, France
 - [Le Fruit Studio](https://justadesignlist.com/studio/le-fruit-studio) — Paris, France
 - [Local Studio](https://justadesignlist.com/studio/local-studio) — Paris, France
 - [Lome Studio](https://justadesignlist.com/studio/lome-studio) — Paris, France

@@ -5,8 +5,16 @@
     <link>https://justadesignlist.com/region/north-america</link>
     <description>New additions to Just a Design List: design studios in North America.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:41:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/north-america.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nathan Martell Studio</title>
+      <link>https://justadesignlist.com/studio/nathan-martell-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/nathan-martell-studio</guid>
+      <pubDate>Tue, 08 Dec 2026 14:41:00 GMT</pubDate>
+      <description>Industrial Design — Victoria, Canada. https://nathanmartell.com/</description>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Essesi Design Studio</title>
       <link>https://justadesignlist.com/studio/essesi-design-studio</link>
@@ -304,15 +312,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>Emi Takahashi</title>
-      <link>https://justadesignlist.com/studio/emi-takahashi</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/emi-takahashi</guid>
-      <pubDate>Wed, 30 Sep 2026 08:27:00 GMT</pubDate>
-      <description>Graphic Design · Typography — Montreal, Canada. https://emitakahashi.ca/</description>
-      <category>Graphic Design</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

@@ -1,12 +1,12 @@
 ---
 title: "Walk A Thought — Branding, Paris, France · Just a Design List"
-description: "Walk A Thought: branding, graphic design and illustration practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026."
+description: "Walk A Thought: branding, graphic design and illustration practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/walk-a-thought"
 ---
 
 # Walk A Thought
 
-Walk A Thought: branding, graphic design and illustration practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026.
+Walk A Thought: branding, graphic design and illustration practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Graphic Design, Illustration, Interactive/Digital, Packaging, Advertising/Campaigns
 - **City:** Paris

@@ -1,12 +1,12 @@
 ---
 title: "RXK Studio — Interactive/Digital, Paris, France · Just a Design List"
-description: "RXK Studio: interactive/digital and graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026."
+description: "RXK Studio: interactive/digital and graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/rxk-studio"
 ---
 
 # RXK Studio
 
-RXK Studio: interactive/digital and graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026.
+RXK Studio: interactive/digital and graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026.
 
 - **Discipline:** Interactive/Digital, Graphic Design
 - **City:** Paris

@@ -1,12 +1,12 @@
 ---
 title: "Hubert Trevilly — Typography, Paris, France · Just a Design List"
-description: "Hubert Trevilly: typography and branding practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026."
+description: "Hubert Trevilly: typography and branding practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/hubert-trevilly"
 ---
 
 # Hubert Trevilly
 
-Hubert Trevilly: typography and branding practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026.
+Hubert Trevilly: typography and branding practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2026.
 
 - **Discipline:** Typography, Branding
 - **City:** Paris

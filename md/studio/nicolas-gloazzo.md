@@ -1,12 +1,12 @@
 ---
 title: "Nicolás Gloazzo — Branding, Paris, France · Just a Design List"
-description: "Nicolás Gloazzo: branding, graphic design and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026."
+description: "Nicolás Gloazzo: branding, graphic design and motion practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/nicolas-gloazzo"
 ---
 
 # Nicolás Gloazzo
 
-Nicolás Gloazzo: branding, graphic design and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026.
+Nicolás Gloazzo: branding, graphic design and motion practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026.
 
 - **Discipline:** Branding, Graphic Design, Motion, Interactive/Digital, Advertising/Campaigns
 - **City:** Paris

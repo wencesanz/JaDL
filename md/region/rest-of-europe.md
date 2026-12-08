@@ -1,6 +1,6 @@
 ---
 title: "Design studios in the rest of Europe · Just a Design List"
-description: "392 independent design studios and designers based in the rest of Europe, from the Just a Design List index. Browse by country, city and discipline."
+description: "393 independent design studios and designers based in the rest of Europe, from the Just a Design List index. Browse by country, city and discipline."
 url: "https://justadesignlist.com/region/rest-of-europe"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of Europe
 
-392 independent design studios and designers based in the rest of Europe, from the Just a Design List index. Browse by country, city and discipline.
+393 independent design studios and designers based in the rest of Europe, from the Just a Design List index. Browse by country, city and discipline.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
@@ -171,6 +171,7 @@ Region
 - [Jozef Ondrik](https://justadesignlist.com/studio/jozef-ondrik) — Brno, Prague, Czech Republic
 - [Julien Lelièvre](https://justadesignlist.com/studio/julien-lelievre) — Paris, France
 - [JUNO](https://justadesignlist.com/studio/juno) — Hamburg, Germany
+- [Kaer Studio](https://justadesignlist.com/studio/kaer-studio) — Paris, France
 - [Karl Anders](https://justadesignlist.com/studio/karl-anders) — Hamburg, Germany
 - [Keller Maurer Design](https://justadesignlist.com/studio/keller-maurer-design) — Munich, Germany
 - [Kevin Hoegger Visual Services](https://justadesignlist.com/studio/kevin-hoegger-visual-services) — Zurich, Switzerland
@@ -211,7 +212,6 @@ Region
 - [Marmite Defontes](https://justadesignlist.com/studio/marmite-defontes) — Lausanne, Switzerland
 - [Matteo Gualandris](https://justadesignlist.com/studio/matteo-gualandris) — Milan, Italy
 - [Matter Of](https://justadesignlist.com/studio/matter-of) — Stuttgart, Germany
-- [Meaningful](https://justadesignlist.com/studio/meaningful) — Paris, France
 
 ---
 

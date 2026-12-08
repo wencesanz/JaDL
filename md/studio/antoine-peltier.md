@@ -1,12 +1,12 @@
 ---
 title: "Antoine Peltier — Branding, Paris, France · Just a Design List"
-description: "Antoine Peltier: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026."
+description: "Antoine Peltier: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/antoine-peltier"
 ---
 
 # Antoine Peltier
 
-Antoine Peltier: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026.
+Antoine Peltier: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Paris

@@ -1,12 +1,12 @@
 ---
 title: "NWB studio — Graphic Design, Paris, France · Just a Design List"
-description: "NWB studio: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
+description: "NWB studio: graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/nwb-studio"
 ---
 
 # NWB studio
 
-NWB studio: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
+NWB studio: graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Paris

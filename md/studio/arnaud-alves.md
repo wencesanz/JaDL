@@ -1,12 +1,12 @@
 ---
 title: "Arnaud Alves — Graphic Design, Paris, France · Just a Design List"
-description: "Arnaud Alves: graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
+description: "Arnaud Alves: graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/arnaud-alves"
 ---
 
 # Arnaud Alves
 
-Arnaud Alves: graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
+Arnaud Alves: graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Interactive/Digital
 - **City:** Paris

@@ -1,12 +1,12 @@
 ---
 title: "elium — Industrial Design, Paris, France · Just a Design List"
-description: "elium: industrial design and branding practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2024."
+description: "elium: industrial design and branding practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2024."
 url: "https://justadesignlist.com/studio/elium"
 ---
 
 # elium
 
-elium: industrial design and branding practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2024.
+elium: industrial design and branding practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2024.
 
 - **Discipline:** Industrial Design, Branding
 - **City:** Paris

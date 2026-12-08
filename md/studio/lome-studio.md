@@ -1,12 +1,12 @@
 ---
 title: "Lome Studio — Branding, Paris, France · Just a Design List"
-description: "Lome Studio: branding, graphic design and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026."
+description: "Lome Studio: branding, graphic design and motion practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/lome-studio"
 ---
 
 # Lome Studio
 
-Lome Studio: branding, graphic design and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026.
+Lome Studio: branding, graphic design and motion practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026.
 
 - **Discipline:** Branding, Graphic Design, Motion, Interactive/Digital
 - **City:** Paris

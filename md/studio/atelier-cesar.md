@@ -1,12 +1,12 @@
 ---
 title: "Atelier César — Branding, Paris, France · Just a Design List"
-description: "Atelier César: branding, packaging and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in August 2026."
+description: "Atelier César: branding, packaging and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/atelier-cesar"
 ---
 
 # Atelier César
 
-Atelier César: branding, packaging and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in August 2026.
+Atelier César: branding, packaging and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in August 2026.
 
 - **Discipline:** Branding, Packaging, Interactive/Digital, Motion, Illustration
 - **City:** Paris

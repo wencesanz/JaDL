@@ -5,8 +5,16 @@
     <link>https://justadesignlist.com/country/canada</link>
     <description>New additions to Just a Design List: design studios in Canada.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 10 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:41:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/canada.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nathan Martell Studio</title>
+      <link>https://justadesignlist.com/studio/nathan-martell-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/nathan-martell-studio</guid>
+      <pubDate>Tue, 08 Dec 2026 14:41:00 GMT</pubDate>
+      <description>Industrial Design — Victoria, Canada. https://nathanmartell.com/</description>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Applied Archive Atelier</title>
       <link>https://justadesignlist.com/studio/applied-archive-atelier</link>
@@ -303,15 +311,6 @@
       <category>Branding</category>
       <category>Interactive/Digital</category>
       <category>Motion</category>
-    </item>
-    <item>
-      <title>Fook</title>
-      <link>https://justadesignlist.com/studio/fook</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/fook</guid>
-      <pubDate>Wed, 13 Nov 2024 15:53:00 GMT</pubDate>
-      <description>Branding · Packaging — Toronto, Canada. https://www.fookcommunications.com/</description>
-      <category>Branding</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

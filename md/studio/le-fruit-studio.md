@@ -1,12 +1,12 @@
 ---
 title: "Le Fruit Studio — Branding, Paris, France · Just a Design List"
-description: "Le Fruit Studio: branding, advertising/campaigns and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026."
+description: "Le Fruit Studio: branding, advertising/campaigns and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/le-fruit-studio"
 ---
 
 # Le Fruit Studio
 
-Le Fruit Studio: branding, advertising/campaigns and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026.
+Le Fruit Studio: branding, advertising/campaigns and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Advertising/Campaigns, Interactive/Digital
 - **City:** Paris

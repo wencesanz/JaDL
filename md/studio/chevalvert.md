@@ -1,12 +1,12 @@
 ---
 title: "chevalvert — Graphic Design, Paris, France · Just a Design List"
-description: "chevalvert: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in June 2023."
+description: "chevalvert: graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/chevalvert"
 ---
 
 # chevalvert
 
-chevalvert: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in June 2023.
+chevalvert: graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Paris

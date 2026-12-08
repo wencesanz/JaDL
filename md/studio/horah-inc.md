@@ -1,12 +1,12 @@
 ---
 title: "Horah, Inc. — Graphic Design, Paris, France · Just a Design List"
-description: "Horah, Inc.: graphic design and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026."
+description: "Horah, Inc.: graphic design and typography practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/horah-inc"
 ---
 
 # Horah, Inc.
 
-Horah, Inc.: graphic design and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026.
+Horah, Inc.: graphic design and typography practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026.
 
 - **Discipline:** Graphic Design, Typography
 - **City:** Paris

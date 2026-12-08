@@ -1,12 +1,12 @@
 ---
 title: "Studio Indice — Branding, Paris, France · Just a Design List"
-description: "Studio Indice: branding, graphic design and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in August 2024."
+description: "Studio Indice: branding, graphic design and motion practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in August 2024."
 url: "https://justadesignlist.com/studio/studio-indice"
 ---
 
 # Studio Indice
 
-Studio Indice: branding, graphic design and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in August 2024.
+Studio Indice: branding, graphic design and motion practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in August 2024.
 
 - **Discipline:** Branding, Graphic Design, Motion, Interactive/Digital
 - **City:** Paris

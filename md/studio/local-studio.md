@@ -1,12 +1,12 @@
 ---
 title: "Local Studio — Branding, Paris, France · Just a Design List"
-description: "Local Studio: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026."
+description: "Local Studio: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/local-studio"
 ---
 
 # Local Studio
 
-Local Studio: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026.
+Local Studio: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Paris

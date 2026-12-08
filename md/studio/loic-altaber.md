@@ -1,12 +1,12 @@
 ---
 title: "Loïc Altaber — Graphic Design, Paris, France · Just a Design List"
-description: "Loïc Altaber: graphic design, motion and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026."
+description: "Loïc Altaber: graphic design, motion and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/loic-altaber"
 ---
 
 # Loïc Altaber
 
-Loïc Altaber: graphic design, motion and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026.
+Loïc Altaber: graphic design, motion and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026.
 
 - **Discipline:** Graphic Design, Motion, Interactive/Digital
 - **City:** Paris

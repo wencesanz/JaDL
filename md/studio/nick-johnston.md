@@ -1,12 +1,12 @@
 ---
 title: "Nick Johnston — Branding, Squamish, Canada · Just a Design List"
-description: "Nick Johnston: branding practice based in Squamish, Canada. The only studio from Squamish, one of 58 from Canada on Just a Design List, added in May 2026."
+description: "Nick Johnston: branding practice based in Squamish, Canada. The only studio from Squamish, one of 59 from Canada on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/nick-johnston"
 ---
 
 # Nick Johnston
 
-Nick Johnston: branding practice based in Squamish, Canada. The only studio from Squamish, one of 58 from Canada on Just a Design List, added in May 2026.
+Nick Johnston: branding practice based in Squamish, Canada. The only studio from Squamish, one of 59 from Canada on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding
 - **City:** Squamish

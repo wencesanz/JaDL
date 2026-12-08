@@ -5,8 +5,19 @@
     <link>https://justadesignlist.com/discipline/graphic-design</link>
     <description>New additions to Just a Design List: Graphic Design studios.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:14:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:52:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/graphic-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kaer Studio</title>
+      <link>https://justadesignlist.com/studio/kaer-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/kaer-studio</guid>
+      <pubDate>Tue, 08 Dec 2026 10:52:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Interactive/Digital — Paris, France. https://kaer-studio.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Jersey</title>
       <link>https://justadesignlist.com/studio/jersey</link>
@@ -316,17 +327,6 @@
       <category>Illustration</category>
       <category>Interactive/Digital</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Grzegorz Sołowiński</title>
-      <link>https://justadesignlist.com/studio/grzegorz-so-owinski</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/grzegorz-so-owinski</guid>
-      <pubDate>Thu, 12 Nov 2026 08:50:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Typography — Warsaw, Poland. https://solowinski.work</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

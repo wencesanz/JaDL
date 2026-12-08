@@ -1,12 +1,12 @@
 ---
 title: "Luke Robertson Studio — Branding, Paris, France · Just a Design List"
-description: "Luke Robertson Studio: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026."
+description: "Luke Robertson Studio: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/luke-robertson-studio"
 ---
 
 # Luke Robertson Studio
 
-Luke Robertson Studio: branding, graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in October 2026.
+Luke Robertson Studio: branding, graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in October 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Paris

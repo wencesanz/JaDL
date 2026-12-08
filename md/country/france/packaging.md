@@ -1,6 +1,6 @@
 ---
 title: "Packaging design studios in France · Just a Design List"
-description: "16 independent studios working in packaging in France, from the Just a Design List index."
+description: "17 independent studios working in packaging in France, from the Just a Design List index."
 url: "https://justadesignlist.com/country/france/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in France
 
-16 independent studios working in packaging in France, from the Just a Design List index.
+17 independent studios working in packaging in France, from the Just a Design List index.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [Atelier César](https://justadesignlist.com/studio/atelier-cesar) — Paris, France
@@ -20,6 +20,7 @@ Country · Packaging
 - [DoThings](https://justadesignlist.com/studio/dothings) — New York, Los Angeles, Paris, USA, France
 - [Format](https://justadesignlist.com/studio/format) — Vincennes, France
 - [Irradié](https://justadesignlist.com/studio/irradie) — Paris, France
+- [Kaer Studio](https://justadesignlist.com/studio/kaer-studio) — Paris, France
 - [NR2154](https://justadesignlist.com/studio/nr2154) — New York, Copenhagen, Paris, USA, Denmark, France
 - [QUATRIÈME ÉTAGE](https://justadesignlist.com/studio/quatrieme-etage) — Toulouse, France
 - [Saint-Lazare](https://justadesignlist.com/studio/saint-lazare) — Paris, New York, France, USA

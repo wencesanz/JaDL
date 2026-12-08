@@ -1,12 +1,12 @@
 ---
 title: "Bureau Antoine Roux — Graphic Design, London, England · Just a Design List"
-description: "Bureau Antoine Roux: graphic design practice based in London, England. One of 74 studios from Paris on Just a Design List, added in May 2023."
+description: "Bureau Antoine Roux: graphic design practice based in London, England. One of 75 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/bureau-antoine-roux"
 ---
 
 # Bureau Antoine Roux
 
-Bureau Antoine Roux: graphic design practice based in London, England. One of 74 studios from Paris on Just a Design List, added in May 2023.
+Bureau Antoine Roux: graphic design practice based in London, England. One of 75 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Paris, London

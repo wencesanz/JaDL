@@ -1,12 +1,12 @@
 ---
 title: "République Studio — Graphic Design, Paris, France · Just a Design List"
-description: "République Studio: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
+description: "République Studio: graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/republique-studio"
 ---
 
 # République Studio
 
-République Studio: graphic design practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
+République Studio: graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Paris

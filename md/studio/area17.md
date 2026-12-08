@@ -1,12 +1,12 @@
 ---
 title: "AREA17 — Branding, Paris, France · Just a Design List"
-description: "AREA17: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
+description: "AREA17: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/area17"
 ---
 
 # AREA17
 
-AREA17: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
+AREA17: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Paris, New York

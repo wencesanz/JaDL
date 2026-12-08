@@ -1,12 +1,12 @@
 ---
 title: "Irradié — Branding, Paris, France · Just a Design List"
-description: "Irradié: branding, graphic design and advertising/campaigns practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in September 2026."
+description: "Irradié: branding, graphic design and advertising/campaigns practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/irradie"
 ---
 
 # Irradié
 
-Irradié: branding, graphic design and advertising/campaigns practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in September 2026.
+Irradié: branding, graphic design and advertising/campaigns practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Graphic Design, Advertising/Campaigns, Packaging
 - **City:** Paris

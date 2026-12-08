@@ -1,12 +1,12 @@
 ---
 title: "Nothin’ — Branding, Paris, France · Just a Design List"
-description: "Nothin’: branding, advertising/campaigns and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026."
+description: "Nothin’: branding, advertising/campaigns and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/nothin"
 ---
 
 # Nothin’
 
-Nothin’: branding, advertising/campaigns and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026.
+Nothin’: branding, advertising/campaigns and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Advertising/Campaigns, Interactive/Digital
 - **City:** Paris

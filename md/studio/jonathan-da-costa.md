@@ -1,12 +1,12 @@
 ---
 title: "Jonathan Da Costa — Graphic Design, Paris, France · Just a Design List"
-description: "Jonathan Da Costa: graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in June 2023."
+description: "Jonathan Da Costa: graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/jonathan-da-costa"
 ---
 
 # Jonathan Da Costa
 
-Jonathan Da Costa: graphic design and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in June 2023.
+Jonathan Da Costa: graphic design and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design, Interactive/Digital
 - **City:** Paris

@@ -1,6 +1,6 @@
 ---
 title: "Industrial Design studios · Just a Design List"
-description: "18 independent studios and designers working in industrial design, collected in the Just a Design List index. Browse by country and city."
+description: "19 independent studios and designers working in industrial design, collected in the Just a Design List index. Browse by country and city."
 url: "https://justadesignlist.com/discipline/industrial-design"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Industrial Design
 
-18 independent studios and designers working in industrial design, collected in the Just a Design List index. Browse by country and city.
+19 independent studios and designers working in industrial design, collected in the Just a Design List index. Browse by country and city.
 
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Aruliden](https://justadesignlist.com/studio/aruliden) — New York, USA
@@ -23,6 +23,7 @@ Discipline
 - [James Walsh Studio](https://justadesignlist.com/studio/james-walsh-studio) — Melbourne, Australia
 - [Jersey](https://justadesignlist.com/studio/jersey) — Paris, France
 - [Lippert Studios](https://justadesignlist.com/studio/lippert-studios) — Berlin, Germany
+- [Nathan Martell Studio](https://justadesignlist.com/studio/nathan-martell-studio) — Victoria, Canada
 - [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA
 - [Propelland](https://justadesignlist.com/studio/propelland) — Madrid, San Francisco, New York, Spain, USA
 - [PROWL Studio](https://justadesignlist.com/studio/prowl-studio) — Oakland, USA

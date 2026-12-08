@@ -5,8 +5,27 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:33:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:52:30 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nathan Martell Studio</title>
+      <link>https://nathanmartell.com/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/nathan-martell-studio</guid>
+      <pubDate>Tue, 08 Dec 2026 14:41:00 GMT</pubDate>
+      <description>Industrial Design — Victoria, Canada.</description>
+      <category>Industrial Design</category>
+    </item>
+    <item>
+      <title>Kaer Studio</title>
+      <link>https://kaer-studio.com/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/kaer-studio</guid>
+      <pubDate>Tue, 08 Dec 2026 10:52:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Interactive/Digital — Paris, France.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Essesi Design Studio</title>
       <link>https://essesi.com/</link>
@@ -280,28 +299,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Peltan-Brosz Studio</title>
-      <link>https://peltan-brosz.com/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/peltan-brosz-studio</guid>
-      <pubDate>Tue, 17 Nov 2026 16:11:00 GMT</pubDate>
-      <description>Graphic Design · Branding · Packaging · Interactive/Digital · Illustration — Budapest, Hungary.</description>
-      <category>Graphic Design</category>
-      <category>Branding</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-      <category>Illustration</category>
-    </item>
-    <item>
-      <title>Minimalist</title>
-      <link>https://www.minimalist.kr/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/minimalist</guid>
-      <pubDate>Tue, 17 Nov 2026 13:59:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging — Seoul, South Korea.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
       <category>Packaging</category>
     </item>
   </channel>

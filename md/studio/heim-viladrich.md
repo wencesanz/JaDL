@@ -1,12 +1,12 @@
 ---
 title: "Heim+Viladrich — Industrial Design, Fabrègues, France · Just a Design List"
-description: "Heim+Viladrich: industrial design practice based in Fabrègues, France. The only studio from Fabrègues, one of 87 from France on Just a Design List, added in November 2026."
+description: "Heim+Viladrich: industrial design practice based in Fabrègues, France. The only studio from Fabrègues, one of 88 from France on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/heim-viladrich"
 ---
 
 # Heim+Viladrich
 
-Heim+Viladrich: industrial design practice based in Fabrègues, France. The only studio from Fabrègues, one of 87 from France on Just a Design List, added in November 2026.
+Heim+Viladrich: industrial design practice based in Fabrègues, France. The only studio from Fabrègues, one of 88 from France on Just a Design List, added in November 2026.
 
 - **Discipline:** Industrial Design
 - **City:** Fabrègues

@@ -1,6 +1,6 @@
 ---
 title: "Graphic Design studios in France · Just a Design List"
-description: "59 independent studios working in graphic design in France, from the Just a Design List index."
+description: "60 independent studios working in graphic design in France, from the Just a Design List index."
 url: "https://justadesignlist.com/country/france/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in France
 
-59 independent studios working in graphic design in France, from the Just a Design List index.
+60 independent studios working in graphic design in France, from the Just a Design List index.
 
 - [adaaap](https://justadesignlist.com/studio/adaaap) — Bordeaux, France
 - [Akatre](https://justadesignlist.com/studio/akatre) — Paris, France
@@ -34,6 +34,7 @@ Country · Graphic Design
 - [Jersey](https://justadesignlist.com/studio/jersey) — Paris, France
 - [Jonathan Da Costa](https://justadesignlist.com/studio/jonathan-da-costa) — Paris, France
 - [Julien Lelièvre](https://justadesignlist.com/studio/julien-lelievre) — Paris, France
+- [Kaer Studio](https://justadesignlist.com/studio/kaer-studio) — Paris, France
 - [Les Graphiquants](https://justadesignlist.com/studio/les-graphiquants) — Paris, France
 - [Loïc Altaber](https://justadesignlist.com/studio/loic-altaber) — Paris, France
 - [Lome Studio](https://justadesignlist.com/studio/lome-studio) — Paris, France

@@ -5,8 +5,19 @@
     <link>https://justadesignlist.com/country/france</link>
     <description>New additions to Just a Design List: design studios in France.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:14:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:52:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/france.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kaer Studio</title>
+      <link>https://justadesignlist.com/studio/kaer-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/kaer-studio</guid>
+      <pubDate>Tue, 08 Dec 2026 10:52:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Interactive/Digital — Paris, France. https://kaer-studio.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Jersey</title>
       <link>https://justadesignlist.com/studio/jersey</link>
@@ -297,16 +308,6 @@
       <guid isPermaLink="true">https://justadesignlist.com/studio/chris-biron</guid>
       <pubDate>Wed, 22 Jul 2026 09:29:00 GMT</pubDate>
       <description>Interactive/Digital — Bordeaux, France. https://biron.io/</description>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Le Fruit Studio</title>
-      <link>https://justadesignlist.com/studio/le-fruit-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/le-fruit-studio</guid>
-      <pubDate>Tue, 21 Jul 2026 07:57:00 GMT</pubDate>
-      <description>Branding · Advertising/Campaigns · Interactive/Digital — Paris, France. https://lefruitstudio.fr/</description>
-      <category>Branding</category>
-      <category>Advertising/Campaigns</category>
       <category>Interactive/Digital</category>
     </item>
   </channel>

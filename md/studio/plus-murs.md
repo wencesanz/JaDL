@@ -1,12 +1,12 @@
 ---
 title: "Plus Mûrs — Branding, Paris, France · Just a Design List"
-description: "Plus Mûrs: branding and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026."
+description: "Plus Mûrs: branding and motion practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/plus-murs"
 ---
 
 # Plus Mûrs
 
-Plus Mûrs: branding and motion practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in July 2026.
+Plus Mûrs: branding and motion practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Motion
 - **City:** Paris, Bordeaux

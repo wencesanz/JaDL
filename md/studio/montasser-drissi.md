@@ -1,12 +1,12 @@
 ---
 title: "Montasser Drissi — Graphic Design, Paris, France · Just a Design List"
-description: "Montasser Drissi: graphic design and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023."
+description: "Montasser Drissi: graphic design and typography practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/montasser-drissi"
 ---
 
 # Montasser Drissi
 
-Montasser Drissi: graphic design and typography practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2023.
+Montasser Drissi: graphic design and typography practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Typography
 - **City:** Paris

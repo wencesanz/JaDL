@@ -1,12 +1,12 @@
 ---
 title: "Source.paris — Branding, Paris, France · Just a Design List"
-description: "Source.paris: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026."
+description: "Source.paris: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/source-paris"
 ---
 
 # Source.paris
 
-Source.paris: branding and interactive/digital practice based in Paris, France. One of 74 studios from Paris on Just a Design List, added in May 2026.
+Source.paris: branding and interactive/digital practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Paris
