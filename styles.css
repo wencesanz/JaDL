@@ -566,13 +566,12 @@ em { font-style: italic; }
   margin-left: 2px;
   transition: border-color .15s ease, color .15s ease;
 }
-.random-cta-btn:hover .random-kbd,
-.random-btn:hover .random-kbd,
-.random-inline:hover .random-kbd {
+.random-cta-btn:hover .random-kbd {
   border-color: var(--paper);
   color: var(--paper);
   opacity: .75;
 }
+
 
 /* Recently Viewed — homepage section + studio-page footer variant */
 .rv-section { padding-top: 30px; }
@@ -658,9 +657,7 @@ em { font-style: italic; }
   font-family: var(--mono); font-size: 12px; letter-spacing: 0.02em;
   color: var(--ink); transition: border-color .16s ease;
 }
-.random-inline:hover { border-color: var(--ink); }
-.random-inline .random-glyph { font-size: 14px; color: var(--mute); }
-.random-inline:hover .random-glyph { color: var(--ink); }
+.random-inline .random-glyph { font-size: 14px; }
 
 /* homepage CTA band */
 .random-cta {
@@ -709,7 +706,6 @@ em { font-style: italic; }
   padding: 9px 16px;
   transition: background .15s ease, color .15s ease, border-color .15s ease;
 }
-.random-btn:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .random-btn .random-glyph { font-size: 15px; }
 @media (max-width: 560px) {
   .random-cta { flex-direction: column; align-items: flex-start; }
@@ -1864,3 +1860,29 @@ main:focus { outline: none; }
 .st-empty-msg { margin: 0; color: var(--mute); font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; overflow-wrap: anywhere; max-width: 60ch; }
 .st-empty-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .st-empty-actions .back-btn { margin: 0; }
+
+/* Random buttons (home "Open a random studio" + studio page "Random"):
+   solid ink pill; on hover it fades to the accent colour, lifts slightly
+   and the arrow glyph slides forward. */
+.random-inline,
+.random-btn {
+  background: var(--ink); color: var(--paper); border-color: var(--ink);
+  transition: background-color .35s ease, color .35s ease, border-color .35s ease, transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s ease;
+}
+.random-inline:hover,
+.random-btn:hover,
+.random-inline:focus-visible,
+.random-btn:focus-visible {
+  background: var(--accent); color: #0F0F0E; border-color: var(--accent);
+  transform: translateY(-1px); box-shadow: 0 8px 20px -12px var(--accent);
+}
+.random-inline .random-glyph,
+.random-btn .random-glyph { color: inherit; transition: transform .4s cubic-bezier(.2,.7,.2,1); }
+.random-inline:hover .random-glyph:not(.is-spin),
+.random-btn:hover .random-glyph:not(.is-spin) { transform: translateX(4px); }
+.random-inline .random-kbd,
+.random-btn .random-kbd { color: inherit; border-color: color-mix(in srgb, currentColor 40%, transparent); opacity: .85; transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .random-inline, .random-btn, .random-inline .random-glyph, .random-btn .random-glyph { transition: none; }
+  .random-inline:hover, .random-btn:hover { transform: none; }
+}
