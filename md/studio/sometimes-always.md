@@ -1,12 +1,12 @@
 ---
 title: "Sometimes Always — Graphic Design, Berlin, Germany · Just a Design List"
-description: "Sometimes Always: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023."
+description: "Sometimes Always: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/sometimes-always"
 ---
 
 # Sometimes Always
 
-Sometimes Always: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023.
+Sometimes Always: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Berlin

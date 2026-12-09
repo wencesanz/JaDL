@@ -1,12 +1,12 @@
 ---
 title: "Giang Ho — Branding, Berlin, Germany · Just a Design List"
-description: "Giang Ho: branding, graphic design and advertising/campaigns practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2026."
+description: "Giang Ho: branding, graphic design and advertising/campaigns practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/giang-ho"
 ---
 
 # Giang Ho
 
-Giang Ho: branding, graphic design and advertising/campaigns practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2026.
+Giang Ho: branding, graphic design and advertising/campaigns practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Graphic Design, Advertising/Campaigns, Illustration, Interactive/Digital, Packaging
 - **City:** Berlin

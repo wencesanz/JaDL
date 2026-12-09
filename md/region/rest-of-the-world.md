@@ -1,6 +1,6 @@
 ---
 title: "Design studios in the rest of the world · Just a Design List"
-description: "96 independent design studios and designers based in the rest of the world, from the Just a Design List index. Browse by country, city and discipline."
+description: "97 independent design studios and designers based in the rest of the world, from the Just a Design List index. Browse by country, city and discipline."
 url: "https://justadesignlist.com/region/rest-of-the-world"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of the world
 
-96 independent design studios and designers based in the rest of the world, from the Just a Design List index. Browse by country, city and discipline.
+97 independent design studios and designers based in the rest of the world, from the Just a Design List index. Browse by country, city and discipline.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [++hellohello](https://justadesignlist.com/studio/hellohello) — Montevideo, Uruguay
@@ -103,6 +103,7 @@ Region
 - [Ufficio](https://justadesignlist.com/studio/ufficio) — Buenos Aires, Argentina
 - [Vissotto Studio & Co.™](https://justadesignlist.com/studio/vissotto-studio-and-co) — Rio de Janeiro, Brazil
 - [Vivar](https://justadesignlist.com/studio/vivar) — Bahía Blanca, Argentina
+- [VOSK](https://justadesignlist.com/studio/vosk) — Moscow, Russia
 - [W Design Studio](https://justadesignlist.com/studio/w-design-studio) — Istanbul, Turkey
 - [XS](https://justadesignlist.com/studio/xs) — Seoul, South Korea
 - [xyz](https://justadesignlist.com/studio/xyz) — Seoul, South Korea

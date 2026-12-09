@@ -1,12 +1,12 @@
 ---
 title: "Carla Palette — Branding, Berlin, Germany · Just a Design List"
-description: "Carla Palette: branding and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2023."
+description: "Carla Palette: branding and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/carla-palette"
 ---
 
 # Carla Palette
 
-Carla Palette: branding and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2023.
+Carla Palette: branding and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Graphic Design
 - **City:** Berlin

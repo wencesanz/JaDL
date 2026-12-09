@@ -1,12 +1,12 @@
 ---
 title: "Studio Jarvis — Branding, Berlin, Germany · Just a Design List"
-description: "Studio Jarvis: branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2026."
+description: "Studio Jarvis: branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/studio-jarvis"
 ---
 
 # Studio Jarvis
 
-Studio Jarvis: branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2026.
+Studio Jarvis: branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Berlin, Paris

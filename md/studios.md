@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1500 design studios and independent designers, A to Z."
+description: "Browse the full index of 1501 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1500 studios and designers
+# All 1501 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -1456,7 +1456,7 @@ The List
 - [visual dialogue](https://justadesignlist.com/studio/visual-dialogue) — Boston, USA · Graphic Design
 - [Vivar](https://justadesignlist.com/studio/vivar) — Bahía Blanca, Argentina · Branding, Graphic Design, Illustration
 - [Voodoo Voodoo](https://justadesignlist.com/studio/voodoo-voodoo) — London, England · Branding, Graphic Design, Interactive/Digital, Packaging, Advertising/Campaigns
-- [VOSK](https://justadesignlist.com/studio/vosk) — Berlin, Germany · Interactive/Digital, Branding
+- [VOSK](https://justadesignlist.com/studio/vosk) — Moscow, Russia · Interactive/Digital, Branding, Graphic Design
 - [VRANDED Haus](https://justadesignlist.com/studio/vranded-haus) — Madrid, Spain · Branding
 - [Vrints-Kolsteren](https://justadesignlist.com/studio/vrints-kolsteren) — Antwerp, Belgium · Branding, Packaging
 - [VRLN Studio](https://justadesignlist.com/studio/vrln-studio) — Bucharest, Romania · Branding, Graphic Design, Packaging
@@ -1504,6 +1504,7 @@ The List
 - [Yuta Takahashi Design Studio Co.](https://justadesignlist.com/studio/yuta-takahashi-design-studio-co) — Nakamura, Japan · Graphic Design, Branding, Packaging
 - [z creative labs](https://justadesignlist.com/studio/z-creative-labs) — Zurich, Switzerland · Interactive/Digital, Motion, Typography
 - [ZAINA](https://justadesignlist.com/studio/zaina) — Paris, France · Barcelona, Spain · Typography, Interactive/Digital, Packaging, Graphic Design
+- [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA · Interactive/Digital, Branding, Motion
 - [Zak Group](https://justadesignlist.com/studio/zak-group) — London, England · Graphic Design, Branding, Packaging
 - [ZEROZORO](https://justadesignlist.com/studio/zerozoro) — Paris, France · Graphic Design
 - [Zoo Studio](https://justadesignlist.com/studio/zoo-studio) — Vic, Spain · Packaging, Branding

@@ -1,12 +1,12 @@
 ---
 title: "Human Deluxe Design Studio — Branding, Berlin, Germany · Just a Design List"
-description: "Human Deluxe Design Studio: branding practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026."
+description: "Human Deluxe Design Studio: branding practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/human-deluxe-design-studio"
 ---
 
 # Human Deluxe Design Studio
 
-Human Deluxe Design Studio: branding practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026.
+Human Deluxe Design Studio: branding practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding
 - **City:** Berlin

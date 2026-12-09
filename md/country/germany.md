@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Germany · Just a Design List"
-description: "101 independent design studios and practices based in Germany. A curated index — browse by city and discipline."
+description: "100 independent design studios and practices based in Germany. A curated index — browse by city and discipline."
 url: "https://justadesignlist.com/country/germany"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Germany
 
-101 independent design studios and practices based in Germany. A curated index — browse by city and discipline.
+100 independent design studios and practices based in Germany. A curated index — browse by city and discipline.
 
-By discipline: [Branding design studios in Germany](https://justadesignlist.com/country/germany/branding) (71), [Graphic Design studios in Germany](https://justadesignlist.com/country/germany/graphic-design) (65), [Interactive/Digital design studios in Germany](https://justadesignlist.com/country/germany/interactive-digital) (53), [Packaging design studios in Germany](https://justadesignlist.com/country/germany/packaging) (22), [Typography design studios in Germany](https://justadesignlist.com/country/germany/typography) (22), [Motion design studios in Germany](https://justadesignlist.com/country/germany/motion) (14), [Advertising/Campaigns design studios in Germany](https://justadesignlist.com/country/germany/advertising-campaigns) (12), [Illustration design studios in Germany](https://justadesignlist.com/country/germany/illustration) (8)
+By discipline: [Branding design studios in Germany](https://justadesignlist.com/country/germany/branding) (70), [Graphic Design studios in Germany](https://justadesignlist.com/country/germany/graphic-design) (65), [Interactive/Digital design studios in Germany](https://justadesignlist.com/country/germany/interactive-digital) (52), [Packaging design studios in Germany](https://justadesignlist.com/country/germany/packaging) (22), [Typography design studios in Germany](https://justadesignlist.com/country/germany/typography) (22), [Motion design studios in Germany](https://justadesignlist.com/country/germany/motion) (14), [Advertising/Campaigns design studios in Germany](https://justadesignlist.com/country/germany/advertising-campaigns) (12), [Illustration design studios in Germany](https://justadesignlist.com/country/germany/illustration) (8)
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
@@ -112,7 +112,6 @@ By discipline: [Branding design studios in Germany](https://justadesignlist.com/
 - [Turbo™](https://justadesignlist.com/studio/turbo) — Poznan, Berlin, Poland, Germany
 - [TwoPoints.Net](https://justadesignlist.com/studio/twopoints-net) — Barcelona, Hamburg, Spain, Germany
 - [unfun](https://justadesignlist.com/studio/unfun) — Berlin, New York, Germany, USA
-- [VOSK](https://justadesignlist.com/studio/vosk) — Berlin, Germany
 - [XXIX](https://justadesignlist.com/studio/xxix) — New York, Chicago, Berlin, USA, Germany
 - [YENCE Studio](https://justadesignlist.com/studio/yence-studio) — Tübingen, Los Angeles, Germany, USA
 

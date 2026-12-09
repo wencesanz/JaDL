@@ -1,12 +1,12 @@
 ---
 title: "Stan Hema — Branding, Berlin, Germany · Just a Design List"
-description: "Stan Hema: branding, packaging and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in August 2026."
+description: "Stan Hema: branding, packaging and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/stan-hema"
 ---
 
 # Stan Hema
 
-Stan Hema: branding, packaging and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in August 2026.
+Stan Hema: branding, packaging and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in August 2026.
 
 - **Discipline:** Branding, Packaging, Interactive/Digital
 - **City:** Berlin

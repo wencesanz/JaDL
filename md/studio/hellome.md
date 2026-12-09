@@ -1,12 +1,12 @@
 ---
 title: "HelloMe — Graphic Design, Berlin, Germany · Just a Design List"
-description: "HelloMe: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2023."
+description: "HelloMe: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/hellome"
 ---
 
 # HelloMe
 
-HelloMe: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2023.
+HelloMe: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Berlin

@@ -1,12 +1,12 @@
 ---
 title: "Lippert Studios — Industrial Design, Berlin, Germany · Just a Design List"
-description: "Lippert Studios: industrial design, branding and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in November 2026."
+description: "Lippert Studios: industrial design, branding and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/lippert-studios"
 ---
 
 # Lippert Studios
 
-Lippert Studios: industrial design, branding and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in November 2026.
+Lippert Studios: industrial design, branding and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in November 2026.
 
 - **Discipline:** Industrial Design, Branding, Graphic Design, Illustration
 - **City:** Berlin

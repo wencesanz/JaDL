@@ -1,12 +1,12 @@
 ---
 title: "Charlotte Rohde — Graphic Design, Berlin, Germany · Just a Design List"
-description: "Charlotte Rohde: graphic design and typography practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in August 2026."
+description: "Charlotte Rohde: graphic design and typography practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/charlotte-rohde"
 ---
 
 # Charlotte Rohde
 
-Charlotte Rohde: graphic design and typography practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in August 2026.
+Charlotte Rohde: graphic design and typography practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in August 2026.
 
 - **Discipline:** Graphic Design, Typography
 - **City:** Berlin

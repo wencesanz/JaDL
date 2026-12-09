@@ -1,12 +1,12 @@
 ---
 title: "Studio Gruhl — Branding, Berlin, Germany · Just a Design List"
-description: "Studio Gruhl: branding and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2023."
+description: "Studio Gruhl: branding and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/studio-gruhl"
 ---
 
 # Studio Gruhl
 
-Studio Gruhl: branding and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2023.
+Studio Gruhl: branding and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Graphic Design
 - **City:** Berlin

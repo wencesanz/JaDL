@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:26:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:13:36 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zajno</title>
+      <link>https://zajno.com/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/zajno</guid>
+      <pubDate>Wed, 09 Dec 2026 16:15:00 GMT</pubDate>
+      <description>Interactive/Digital · Branding · Motion — Los Angeles, USA.</description>
+      <category>Interactive/Digital</category>
+      <category>Branding</category>
+      <category>Motion</category>
+    </item>
     <item>
       <title>Nathan Martell Studio</title>
       <link>https://nathanmartell.com/</link>
@@ -288,17 +298,6 @@
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
       <category>Typography</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Roots</title>
-      <link>https://www.whererootsare.com/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/roots</guid>
-      <pubDate>Wed, 18 Nov 2026 08:24:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Packaging — Singapore, Singapore.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
       <category>Packaging</category>
     </item>
   </channel>

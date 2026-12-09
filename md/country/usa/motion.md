@@ -1,6 +1,6 @@
 ---
 title: "Motion design studios in USA · Just a Design List"
-description: "51 independent studios working in motion in USA, from the Just a Design List index."
+description: "52 independent studios working in motion in USA, from the Just a Design List index."
 url: "https://justadesignlist.com/country/usa/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in USA
 
-51 independent studios working in motion in USA, from the Just a Design List index.
+52 independent studios working in motion in USA, from the Just a Design List index.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
@@ -63,6 +63,7 @@ Country · Motion
 - [Violet Office](https://justadesignlist.com/studio/violet-office) — Los Angeles, New York, USA
 - [YENCE Studio](https://justadesignlist.com/studio/yence-studio) — Tübingen, Los Angeles, Germany, USA
 - [YummyColours](https://justadesignlist.com/studio/yummycolours) — New York, Copenhagen, USA, Denmark
+- [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA
 
 ---
 

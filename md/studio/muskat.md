@@ -1,12 +1,12 @@
 ---
 title: "muskat — Branding, Berlin, Germany · Just a Design List"
-description: "muskat: branding, graphic design and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2026."
+description: "muskat: branding, graphic design and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/muskat"
 ---
 
 # muskat
 
-muskat: branding, graphic design and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2026.
+muskat: branding, graphic design and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Berlin

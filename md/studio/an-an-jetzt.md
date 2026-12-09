@@ -1,12 +1,12 @@
 ---
 title: "AN® an.jetzt — Branding, Berlin, Germany · Just a Design List"
-description: "AN® an.jetzt: branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026."
+description: "AN® an.jetzt: branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/an-an-jetzt"
 ---
 
 # AN® an.jetzt
 
-AN® an.jetzt: branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026.
+AN® an.jetzt: branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Berlin

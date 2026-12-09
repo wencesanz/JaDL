@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/city/los-angeles</link>
     <description>New additions to Just a Design List: design studios in Los Angeles.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:15:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/los-angeles.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zajno</title>
+      <link>https://justadesignlist.com/studio/zajno</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/zajno</guid>
+      <pubDate>Wed, 09 Dec 2026 16:15:00 GMT</pubDate>
+      <description>Interactive/Digital · Branding · Motion — Los Angeles, USA. https://zajno.com/</description>
+      <category>Interactive/Digital</category>
+      <category>Branding</category>
+      <category>Motion</category>
+    </item>
     <item>
       <title>Essesi Design Studio</title>
       <link>https://justadesignlist.com/studio/essesi-design-studio</link>
@@ -304,14 +314,6 @@
       <category>Branding</category>
       <category>Packaging</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>CO OP</title>
-      <link>https://justadesignlist.com/studio/co-op</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/co-op</guid>
-      <pubDate>Tue, 15 Oct 2024 10:49:00 GMT</pubDate>
-      <description>Branding — New York, USA. https://coopbrand.co/</description>
-      <category>Branding</category>
     </item>
   </channel>
 </rss>

@@ -1,12 +1,12 @@
 ---
 title: "Lamm & Kirch — Graphic Design, Berlin, Germany · Just a Design List"
-description: "Lamm & Kirch: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023."
+description: "Lamm & Kirch: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/lamm-and-kirch"
 ---
 
 # Lamm & Kirch
 
-Lamm & Kirch: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023.
+Lamm & Kirch: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Berlin, Leipzig

@@ -1,12 +1,12 @@
 ---
 title: "Essesi Design Studio — Interactive/Digital, Los Angeles, USA · Just a Design List"
-description: "Essesi Design Studio: interactive/digital and industrial design practice based in Los Angeles, USA. One of 58 studios from Los Angeles on Just a Design List, added in December 2026."
+description: "Essesi Design Studio: interactive/digital and industrial design practice based in Los Angeles, USA. One of 59 studios from Los Angeles on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/essesi-design-studio"
 ---
 
 # Essesi Design Studio
 
-Essesi Design Studio: interactive/digital and industrial design practice based in Los Angeles, USA. One of 58 studios from Los Angeles on Just a Design List, added in December 2026.
+Essesi Design Studio: interactive/digital and industrial design practice based in Los Angeles, USA. One of 59 studios from Los Angeles on Just a Design List, added in December 2026.
 
 - **Discipline:** Interactive/Digital, Industrial Design
 - **City:** Los Angeles, Milan, Mexico City

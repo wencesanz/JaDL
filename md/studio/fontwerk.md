@@ -1,12 +1,12 @@
 ---
 title: "Fontwerk — Typography, Berlin, Germany · Just a Design List"
-description: "Fontwerk: typography practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in August 2026."
+description: "Fontwerk: typography practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/fontwerk"
 ---
 
 # Fontwerk
 
-Fontwerk: typography practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in August 2026.
+Fontwerk: typography practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in August 2026.
 
 - **Discipline:** Typography
 - **City:** Berlin

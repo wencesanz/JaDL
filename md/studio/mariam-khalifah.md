@@ -1,12 +1,12 @@
 ---
 title: "Mariam Khalifah — Branding, Berlin, Germany · Just a Design List"
-description: "Mariam Khalifah: branding, graphic design and packaging practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in October 2026."
+description: "Mariam Khalifah: branding, graphic design and packaging practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/mariam-khalifah"
 ---
 
 # Mariam Khalifah
 
-Mariam Khalifah: branding, graphic design and packaging practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in October 2026.
+Mariam Khalifah: branding, graphic design and packaging practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in October 2026.
 
 - **Discipline:** Branding, Graphic Design, Packaging, Interactive/Digital
 - **City:** Berlin

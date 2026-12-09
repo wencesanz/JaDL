@@ -1,12 +1,12 @@
 ---
 title: "MAD — Interactive/Digital, Berlin, Germany · Just a Design List"
-description: "MAD: interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026."
+description: "MAD: interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/mad"
 ---
 
 # MAD
 
-MAD: interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026.
+MAD: interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026.
 
 - **Discipline:** Interactive/Digital
 - **City:** Berlin

@@ -1,12 +1,12 @@
 ---
 title: "Cee Cee Creative — Branding, Berlin, Germany · Just a Design List"
-description: "Cee Cee Creative: branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026."
+description: "Cee Cee Creative: branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/cee-cee-creative"
 ---
 
 # Cee Cee Creative
 
-Cee Cee Creative: branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026.
+Cee Cee Creative: branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Berlin

@@ -1,32 +1,27 @@
 ---
-title: "VOSK — Interactive/Digital, Berlin, Germany · Just a Design List"
-description: "VOSK: interactive/digital and branding practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2024."
+title: "VOSK — Interactive/Digital, Moscow, Russia · Just a Design List"
+description: "VOSK: interactive/digital, branding and graphic design practice based in Moscow, Russia. One of 2 studios from Moscow on Just a Design List, added in September 2024."
 url: "https://justadesignlist.com/studio/vosk"
 ---
 
 # VOSK
 
-VOSK: interactive/digital and branding practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2024.
+VOSK: interactive/digital, branding and graphic design practice based in Moscow, Russia. One of 2 studios from Moscow on Just a Design List, added in September 2024.
 
-- **Discipline:** Interactive/Digital, Branding
-- **City:** Berlin
-- **Country:** Germany
+- **Discipline:** Interactive/Digital, Branding, Graphic Design
+- **City:** Moscow
+- **Country:** Russia
 
 [Visit VOSK ↗](https://vosk.design/)
 
 - [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital)
-- [Berlin](https://justadesignlist.com/city/berlin)
-- [Germany](https://justadesignlist.com/country/germany)
-- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe)
+- [Moscow](https://justadesignlist.com/city/moscow)
+- [Russia](https://justadesignlist.com/country/russia)
+- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world)
 
-## More from Berlin
+## More from Moscow
 
-- [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt)
-- [Autostrada Studios](https://justadesignlist.com/studio/autostrada-studios)
-- [Bureau for Visual Affairs](https://justadesignlist.com/studio/bureau-for-visual-affairs)
-- [Carla Palette](https://justadesignlist.com/studio/carla-palette)
-- [CATK](https://justadesignlist.com/studio/catk)
-- [Cee Cee Creative](https://justadesignlist.com/studio/cee-cee-creative)
+- [Overline](https://justadesignlist.com/studio/overline)
 
 ---
 

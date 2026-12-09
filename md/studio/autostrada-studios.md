@@ -1,12 +1,12 @@
 ---
 title: "Autostrada Studios — Graphic Design, Berlin, Germany · Just a Design List"
-description: "Autostrada Studios: graphic design and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023."
+description: "Autostrada Studios: graphic design and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/autostrada-studios"
 ---
 
 # Autostrada Studios
 
-Autostrada Studios: graphic design and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023.
+Autostrada Studios: graphic design and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Interactive/Digital
 - **City:** Berlin

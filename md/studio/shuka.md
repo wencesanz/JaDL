@@ -1,12 +1,12 @@
 ---
 title: "Shuka — Branding, Berlin, Germany · Just a Design List"
-description: "Shuka: branding, graphic design and motion practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2024."
+description: "Shuka: branding, graphic design and motion practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2024."
 url: "https://justadesignlist.com/studio/shuka"
 ---
 
 # Shuka
 
-Shuka: branding, graphic design and motion practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2024.
+Shuka: branding, graphic design and motion practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2024.
 
 - **Discipline:** Branding, Graphic Design, Motion, Interactive/Digital
 - **City:** Berlin, Sydney, Almaty

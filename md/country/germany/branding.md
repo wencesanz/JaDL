@@ -1,6 +1,6 @@
 ---
 title: "Branding design studios in Germany · Just a Design List"
-description: "71 independent studios working in branding in Germany, from the Just a Design List index."
+description: "70 independent studios working in branding in Germany, from the Just a Design List index."
 url: "https://justadesignlist.com/country/germany/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Germany
 
-71 independent studios working in branding in Germany, from the Just a Design List index.
+70 independent studios working in branding in Germany, from the Just a Design List index.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
@@ -81,7 +81,6 @@ Country · Branding
 - [Tonsett](https://justadesignlist.com/studio/tonsett) — Berlin, Germany
 - [Turbo™](https://justadesignlist.com/studio/turbo) — Poznan, Berlin, Poland, Germany
 - [TwoPoints.Net](https://justadesignlist.com/studio/twopoints-net) — Barcelona, Hamburg, Spain, Germany
-- [VOSK](https://justadesignlist.com/studio/vosk) — Berlin, Germany
 - [XXIX](https://justadesignlist.com/studio/xxix) — New York, Chicago, Berlin, USA, Germany
 
 ---

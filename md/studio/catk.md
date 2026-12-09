@@ -1,12 +1,12 @@
 ---
 title: "CATK — Branding, Berlin, Germany · Just a Design List"
-description: "CATK: branding, advertising/campaigns and motion practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in August 2026."
+description: "CATK: branding, advertising/campaigns and motion practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/catk"
 ---
 
 # CATK
 
-CATK: branding, advertising/campaigns and motion practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in August 2026.
+CATK: branding, advertising/campaigns and motion practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in August 2026.
 
 - **Discipline:** Branding, Advertising/Campaigns, Motion, Interactive/Digital
 - **City:** Berlin

@@ -1,6 +1,6 @@
 ---
 title: "Motion design studios in Los Angeles · Just a Design List"
-description: "17 independent studios working in motion in Los Angeles, from the Just a Design List index."
+description: "18 independent studios working in motion in Los Angeles, from the Just a Design List index."
 url: "https://justadesignlist.com/city/los-angeles/motion"
 ---
 
@@ -10,7 +10,7 @@ City · Motion
 
 # Motion in Los Angeles
 
-17 independent studios working in motion in Los Angeles, from the Just a Design List index.
+18 independent studios working in motion in Los Angeles, from the Just a Design List index.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Brand New School](https://justadesignlist.com/studio/brand-new-school) — New York, Los Angeles, USA
@@ -29,6 +29,7 @@ City · Motion
 - [Object-Matter](https://justadesignlist.com/studio/object-matter) — Los Angeles, USA
 - [Violet Office](https://justadesignlist.com/studio/violet-office) — Los Angeles, New York, USA
 - [YENCE Studio](https://justadesignlist.com/studio/yence-studio) — Tübingen, Los Angeles, Germany, USA
+- [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA
 
 ---
 

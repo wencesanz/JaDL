@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/region/north-america</link>
     <description>New additions to Just a Design List: design studios in North America.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:15:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/north-america.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zajno</title>
+      <link>https://justadesignlist.com/studio/zajno</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/zajno</guid>
+      <pubDate>Wed, 09 Dec 2026 16:15:00 GMT</pubDate>
+      <description>Interactive/Digital · Branding · Motion — Los Angeles, USA. https://zajno.com/</description>
+      <category>Interactive/Digital</category>
+      <category>Branding</category>
+      <category>Motion</category>
+    </item>
     <item>
       <title>Nathan Martell Studio</title>
       <link>https://justadesignlist.com/studio/nathan-martell-studio</link>
@@ -301,16 +311,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Feel For</title>
-      <link>https://justadesignlist.com/studio/feel-for</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/feel-for</guid>
-      <pubDate>Fri, 02 Oct 2026 20:56:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging — San Diego, USA. https://www.feelfor.co/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
       <category>Packaging</category>
     </item>
   </channel>

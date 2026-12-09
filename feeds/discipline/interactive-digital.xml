@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/discipline/interactive-digital</link>
     <description>New additions to Just a Design List: Interactive/Digital studios.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:15:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/interactive-digital.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zajno</title>
+      <link>https://justadesignlist.com/studio/zajno</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/zajno</guid>
+      <pubDate>Wed, 09 Dec 2026 16:15:00 GMT</pubDate>
+      <description>Interactive/Digital · Branding · Motion — Los Angeles, USA. https://zajno.com/</description>
+      <category>Interactive/Digital</category>
+      <category>Branding</category>
+      <category>Motion</category>
+    </item>
     <item>
       <title>Kaer Studio</title>
       <link>https://justadesignlist.com/studio/kaer-studio</link>
@@ -319,17 +329,6 @@
       <category>Branding</category>
       <category>Interactive/Digital</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>XS</title>
-      <link>https://justadesignlist.com/studio/xs</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/xs</guid>
-      <pubDate>Thu, 12 Nov 2026 08:44:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Packaging — Seoul, South Korea. https://extrasmall.kr/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

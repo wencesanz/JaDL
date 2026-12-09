@@ -1,12 +1,12 @@
 ---
 title: "Studio, Lisa Fessl — Branding, Berlin, Germany · Just a Design List"
-description: "Studio, Lisa Fessl: branding, graphic design and advertising/campaigns practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in November 2026."
+description: "Studio, Lisa Fessl: branding, graphic design and advertising/campaigns practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/studio-lisa-fessl"
 ---
 
 # Studio, Lisa Fessl
 
-Studio, Lisa Fessl: branding, graphic design and advertising/campaigns practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in November 2026.
+Studio, Lisa Fessl: branding, graphic design and advertising/campaigns practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in November 2026.
 
 - **Discipline:** Branding, Graphic Design, Advertising/Campaigns, Interactive/Digital, Packaging
 - **City:** Berlin

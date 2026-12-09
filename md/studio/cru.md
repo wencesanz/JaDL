@@ -1,12 +1,12 @@
 ---
 title: "CRU — Branding, Berlin, Germany · Just a Design List"
-description: "CRU: branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026."
+description: "CRU: branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/cru"
 ---
 
 # CRU
 
-CRU: branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2026.
+CRU: branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Berlin

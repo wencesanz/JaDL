@@ -1,12 +1,12 @@
 ---
 title: "N-A-G-E-L — Graphic Design, Berlin, Germany · Just a Design List"
-description: "N-A-G-E-L: graphic design, branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023."
+description: "N-A-G-E-L: graphic design, branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/n-a-g-e-l"
 ---
 
 # N-A-G-E-L
 
-N-A-G-E-L: graphic design, branding and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023.
+N-A-G-E-L: graphic design, branding and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Branding, Interactive/Digital
 - **City:** Berlin

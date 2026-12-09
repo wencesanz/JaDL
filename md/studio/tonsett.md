@@ -1,12 +1,12 @@
 ---
 title: "Tonsett — Interactive/Digital, Berlin, Germany · Just a Design List"
-description: "Tonsett: interactive/digital and branding practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in July 2026."
+description: "Tonsett: interactive/digital and branding practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/tonsett"
 ---
 
 # Tonsett
 
-Tonsett: interactive/digital and branding practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in July 2026.
+Tonsett: interactive/digital and branding practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in July 2026.
 
 - **Discipline:** Interactive/Digital, Branding
 - **City:** Berlin

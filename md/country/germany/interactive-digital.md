@@ -1,6 +1,6 @@
 ---
 title: "Interactive/Digital design studios in Germany · Just a Design List"
-description: "53 independent studios working in interactive/digital in Germany, from the Just a Design List index."
+description: "52 independent studios working in interactive/digital in Germany, from the Just a Design List index."
 url: "https://justadesignlist.com/country/germany/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Germany
 
-53 independent studios working in interactive/digital in Germany, from the Just a Design List index.
+52 independent studios working in interactive/digital in Germany, from the Just a Design List index.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
@@ -63,7 +63,6 @@ Country · Interactive/Digital
 - [Studio, Lisa Fessl](https://justadesignlist.com/studio/studio-lisa-fessl) — Berlin, Germany
 - [Tinloof](https://justadesignlist.com/studio/tinloof) — Berlin, Germany
 - [Tonsett](https://justadesignlist.com/studio/tonsett) — Berlin, Germany
-- [VOSK](https://justadesignlist.com/studio/vosk) — Berlin, Germany
 - [XXIX](https://justadesignlist.com/studio/xxix) — New York, Chicago, Berlin, USA, Germany
 
 ---

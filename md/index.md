@@ -1,10 +1,10 @@
 ---
 title: "Just a Design List — A curated directory of design practices"
-description: "A slow, curated index of design studios and independent designers. 1500 entries across 177 countries."
+description: "A slow, curated index of design studios and independent designers. 1501 entries across 177 countries."
 url: "https://justadesignlist.com/"
 ---
 
-# 1500 design studios and independent designers, collected without ranking.
+# 1501 design studios and independent designers, collected without ranking.
 
 A working index of studios and independent designers whose practice the editor finds worth returning to. Entries are collected slowly, without ranking, and each is kept short on purpose — a pointer, not a review. Navigate by discipline, geography, or simply read it as a list.
 
@@ -12,6 +12,7 @@ A working index of studios and independent designers whose practice the editor f
 
 ## Recent additions
 
+- [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA
 - [Nathan Martell Studio](https://justadesignlist.com/studio/nathan-martell-studio) — Victoria, Canada
 - [Kaer Studio](https://justadesignlist.com/studio/kaer-studio) — Paris, France
 - [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, USA · Milan, Italy · Mexico City, Mexico
@@ -31,15 +32,14 @@ A working index of studios and independent designers whose practice the editor f
 - [Jeremy Matthews design](https://justadesignlist.com/studio/jeremy-matthews-design) — Sydney, Australia
 - [Cyphr](https://justadesignlist.com/studio/cyphr) — London, England
 - [Herendi Artemisio](https://justadesignlist.com/studio/herendi-artemisio) — Zurich, Switzerland
-- [North](https://justadesignlist.com/studio/north) — London, England
 
 ## By discipline
 
-- [Branding](https://justadesignlist.com/discipline/branding) (1192)
-- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (922)
-- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (742)
+- [Branding](https://justadesignlist.com/discipline/branding) (1193)
+- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (923)
+- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (743)
 - [Packaging](https://justadesignlist.com/discipline/packaging) (473)
-- [Motion](https://justadesignlist.com/discipline/motion) (234)
+- [Motion](https://justadesignlist.com/discipline/motion) (235)
 - [Typography](https://justadesignlist.com/discipline/typography) (197)
 - [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (144)
 - [Illustration](https://justadesignlist.com/discipline/illustration) (115)
@@ -49,18 +49,18 @@ A working index of studios and independent designers whose practice the editor f
 
 - [Iberia](https://justadesignlist.com/region/iberia) (205)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (245)
-- [North America](https://justadesignlist.com/region/north-america) (353)
+- [North America](https://justadesignlist.com/region/north-america) (354)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Oceania](https://justadesignlist.com/region/oceania) (96)
-- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (393)
-- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (96)
+- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (392)
+- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (97)
 
 ## Most represented countries
 
-- [USA](https://justadesignlist.com/country/usa) (340)
+- [USA](https://justadesignlist.com/country/usa) (341)
 - [England](https://justadesignlist.com/country/england) (248)
 - [Spain](https://justadesignlist.com/country/spain) (203)
-- [Germany](https://justadesignlist.com/country/germany) (101)
+- [Germany](https://justadesignlist.com/country/germany) (100)
 - [Australia](https://justadesignlist.com/country/australia) (94)
 - [France](https://justadesignlist.com/country/france) (88)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)

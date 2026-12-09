@@ -1,12 +1,12 @@
 ---
 title: "Tinloof — Branding, Berlin, Germany · Just a Design List"
-description: "Tinloof: branding, graphic design and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in October 2026."
+description: "Tinloof: branding, graphic design and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/tinloof"
 ---
 
 # Tinloof
 
-Tinloof: branding, graphic design and interactive/digital practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in October 2026.
+Tinloof: branding, graphic design and interactive/digital practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in October 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Berlin

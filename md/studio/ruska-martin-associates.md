@@ -1,12 +1,12 @@
 ---
 title: "Ruska Martín Associates — Packaging, Berlin, Germany · Just a Design List"
-description: "Ruska Martín Associates: packaging, branding and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2024."
+description: "Ruska Martín Associates: packaging, branding and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2024."
 url: "https://justadesignlist.com/studio/ruska-martin-associates"
 ---
 
 # Ruska Martín Associates
 
-Ruska Martín Associates: packaging, branding and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in June 2024.
+Ruska Martín Associates: packaging, branding and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in June 2024.
 
 - **Discipline:** Packaging, Branding, Graphic Design
 - **City:** Berlin, Valencia

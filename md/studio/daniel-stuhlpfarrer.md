@@ -1,12 +1,12 @@
 ---
 title: "Daniel Stuhlpfarrer — Graphic Design, Berlin, Germany · Just a Design List"
-description: "Daniel Stuhlpfarrer: graphic design and typography practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in December 2024."
+description: "Daniel Stuhlpfarrer: graphic design and typography practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in December 2024."
 url: "https://justadesignlist.com/studio/daniel-stuhlpfarrer"
 ---
 
 # Daniel Stuhlpfarrer
 
-Daniel Stuhlpfarrer: graphic design and typography practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in December 2024.
+Daniel Stuhlpfarrer: graphic design and typography practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in December 2024.
 
 - **Discipline:** Graphic Design, Typography
 - **City:** Berlin

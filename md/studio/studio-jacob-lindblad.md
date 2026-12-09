@@ -1,12 +1,12 @@
 ---
 title: "Studio Jacob Lindblad — Branding, Berlin, Germany · Just a Design List"
-description: "Studio Jacob Lindblad: branding, graphic design and packaging practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in July 2026."
+description: "Studio Jacob Lindblad: branding, graphic design and packaging practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/studio-jacob-lindblad"
 ---
 
 # Studio Jacob Lindblad
 
-Studio Jacob Lindblad: branding, graphic design and packaging practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in July 2026.
+Studio Jacob Lindblad: branding, graphic design and packaging practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Graphic Design, Packaging, Interactive/Digital
 - **City:** Berlin

@@ -1,12 +1,12 @@
 ---
 title: "Ondřej Báchor — Typography, Berlin, Germany · Just a Design List"
-description: "Ondřej Báchor: typography and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023."
+description: "Ondřej Báchor: typography and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/ondrej-bachor"
 ---
 
 # Ondřej Báchor
 
-Ondřej Báchor: typography and graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023.
+Ondřej Báchor: typography and graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023.
 
 - **Discipline:** Typography, Graphic Design
 - **City:** Berlin

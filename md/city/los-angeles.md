@@ -1,6 +1,6 @@
 ---
 title: "Design studios in Los Angeles · Just a Design List"
-description: "58 independent design studios based in Los Angeles, from the Just a Design List index. Browse by discipline."
+description: "59 independent design studios based in Los Angeles, from the Just a Design List index. Browse by discipline."
 url: "https://justadesignlist.com/city/los-angeles"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Los Angeles
 
-58 independent design studios based in Los Angeles, from the Just a Design List index. Browse by discipline.
+59 independent design studios based in Los Angeles, from the Just a Design List index. Browse by discipline.
 
-By discipline: [Branding design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/branding) (45), [Graphic Design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/graphic-design) (32), [Interactive/Digital design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/interactive-digital) (24), [Packaging design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/packaging) (20), [Motion design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/motion) (17), [Advertising/Campaigns design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/advertising-campaigns) (7)
+By discipline: [Branding design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/branding) (46), [Graphic Design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/graphic-design) (32), [Interactive/Digital design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/interactive-digital) (25), [Packaging design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/packaging) (20), [Motion design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/motion) (18), [Advertising/Campaigns design studios in Los Angeles](https://justadesignlist.com/city/los-angeles/advertising-campaigns) (7)
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Andre do Amaral](https://justadesignlist.com/studio/andre-do-amaral) — Los Angeles, USA
@@ -72,6 +72,7 @@ By discipline: [Branding design studios in Los Angeles](https://justadesignlist.
 - [Will Tuddenham](https://justadesignlist.com/studio/will-tuddenham) — Los Angeles, USA
 - [William Hall](https://justadesignlist.com/studio/william-hall) — London, Los Angeles, New York, Istanbul, England, USA, Turkey
 - [YENCE Studio](https://justadesignlist.com/studio/yence-studio) — Tübingen, Los Angeles, Germany, USA
+- [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA
 
 ---
 

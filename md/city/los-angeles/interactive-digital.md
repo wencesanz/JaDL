@@ -1,6 +1,6 @@
 ---
 title: "Interactive/Digital design studios in Los Angeles · Just a Design List"
-description: "24 independent studios working in interactive/digital in Los Angeles, from the Just a Design List index."
+description: "25 independent studios working in interactive/digital in Los Angeles, from the Just a Design List index."
 url: "https://justadesignlist.com/city/los-angeles/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Los Angeles
 
-24 independent studios working in interactive/digital in Los Angeles, from the Just a Design List index.
+25 independent studios working in interactive/digital in Los Angeles, from the Just a Design List index.
 
 - [Andre do Amaral](https://justadesignlist.com/studio/andre-do-amaral) — Los Angeles, USA
 - [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA
@@ -36,6 +36,7 @@ City · Interactive/Digital
 - [Violet Office](https://justadesignlist.com/studio/violet-office) — Los Angeles, New York, USA
 - [WAS](https://justadesignlist.com/studio/was) — Los Angeles, USA
 - [Will Tuddenham](https://justadesignlist.com/studio/will-tuddenham) — Los Angeles, USA
+- [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "The Royal Studio — Graphic Design, Berlin, Germany · Just a Design List"
-description: "The Royal Studio: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023."
+description: "The Royal Studio: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/the-royal-studio"
 ---
 
 # The Royal Studio
 
-The Royal Studio: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023.
+The Royal Studio: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Berlin, Porto

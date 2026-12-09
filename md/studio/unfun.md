@@ -1,12 +1,12 @@
 ---
 title: "unfun — Graphic Design, Berlin, Germany · Just a Design List"
-description: "unfun: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023."
+description: "unfun: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/unfun"
 ---
 
 # unfun
 
-unfun: graphic design practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in May 2023.
+unfun: graphic design practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Berlin, New York

@@ -1,12 +1,12 @@
 ---
 title: "Overline — Branding, Moscow, USA · Just a Design List"
-description: "Overline: branding and interactive/digital practice based in Moscow, USA. The only studio from Moscow, one of 340 from USA on Just a Design List, added in November 2024."
+description: "Overline: branding and interactive/digital practice based in Moscow, USA. One of 2 studios from Moscow on Just a Design List, added in November 2024."
 url: "https://justadesignlist.com/studio/overline"
 ---
 
 # Overline
 
-Overline: branding and interactive/digital practice based in Moscow, USA. The only studio from Moscow, one of 340 from USA on Just a Design List, added in November 2024.
+Overline: branding and interactive/digital practice based in Moscow, USA. One of 2 studios from Moscow on Just a Design List, added in November 2024.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Moscow
@@ -18,6 +18,10 @@ Overline: branding and interactive/digital practice based in Moscow, USA. The on
 - [Moscow](https://justadesignlist.com/city/moscow)
 - [USA](https://justadesignlist.com/country/usa)
 - [North America](https://justadesignlist.com/region/north-america)
+
+## More from Moscow
+
+- [VOSK](https://justadesignlist.com/studio/vosk)
 
 ---
 

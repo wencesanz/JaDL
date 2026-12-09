@@ -1,12 +1,12 @@
 ---
 title: "LIT Create — Branding, Berlin, Germany · Just a Design List"
-description: "LIT Create: branding, graphic design and typography practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2026."
+description: "LIT Create: branding, graphic design and typography practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/lit-create"
 ---
 
 # LIT Create
 
-LIT Create: branding, graphic design and typography practice based in Berlin, Germany. One of 46 studios from Berlin on Just a Design List, added in September 2026.
+LIT Create: branding, graphic design and typography practice based in Berlin, Germany. One of 45 studios from Berlin on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Graphic Design, Typography, Illustration, Motion, Interactive/Digital, Packaging, Advertising/Campaigns
 - **City:** Berlin
