@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Glasgow · Just a Design List"
-description: "11 independent studios working in branding in Glasgow, from the Just a Design List index."
+title: "11 branding design studios in Glasgow"
+description: "11 independent branding studios in Glasgow, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/glasgow/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Glasgow
 
-11 independent studios working in branding in Glasgow, from the Just a Design List index.
+11 independent branding studios in Glasgow, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Classmate Studio](https://justadesignlist.com/studio/classmate-studio) — Helsinki, Budapest, Glasgow, Finland, Hungary, Scotland
 - [Freytag Anderson](https://justadesignlist.com/studio/freytag-anderson) — Glasgow, Oban, Scotland

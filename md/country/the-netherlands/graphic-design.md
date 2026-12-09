@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in The Netherlands · Just a Design List"
-description: "26 independent studios working in graphic design in The Netherlands, from the Just a Design List index."
+title: "26 graphic design studios in The Netherlands"
+description: "26 independent graphic design studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/the-netherlands/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in The Netherlands
 
-26 independent studios working in graphic design in The Netherlands, from the Just a Design List index.
+26 independent graphic design studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [Another Day](https://justadesignlist.com/studio/another-day) — Nijmegen, The Netherlands

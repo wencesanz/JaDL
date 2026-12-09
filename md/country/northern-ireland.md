@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Northern Ireland · Just a Design List"
-description: "5 independent design studios and practices based in Northern Ireland. A curated index — browse by city and discipline."
+title: "5 design studios in Northern Ireland: Branding, Interactive/Digital & more"
+description: "5 independent design studios in Northern Ireland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/northern-ireland"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Northern Ireland
 
-5 independent design studios and practices based in Northern Ireland. A curated index — browse by city and discipline.
+5 independent design studios in Northern Ireland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Northern Ireland](https://justadesignlist.com/country/northern-ireland/branding) (5)
+By discipline: [5 branding design studios in Northern Ireland](https://justadesignlist.com/country/northern-ireland/branding) (5)
 
 - [Allies](https://justadesignlist.com/studio/allies) — Belfast, Northern Ireland
 - [Angel & Anchor](https://justadesignlist.com/studio/angel-and-anchor) — Belfast, Northern Ireland

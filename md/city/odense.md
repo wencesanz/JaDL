@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Odense · Just a Design List"
-description: "1 independent design studio based in Odense, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Odense: Branding, Interactive/Digital"
+description: "1 independent design studio in Odense, hand-picked: branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/odense"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Odense
 
-1 independent design studio based in Odense, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Odense, hand-picked: branding and interactive/digital. Each with a link to its website and work.
 
 - [stupid studio](https://justadesignlist.com/studio/stupid-studio) — Copenhagen, Odense, Denmark
 

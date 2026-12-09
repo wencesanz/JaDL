@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Denmark · Just a Design List"
-description: "30 independent studios working in branding in Denmark, from the Just a Design List index."
+title: "30 branding design studios in Denmark"
+description: "30 independent branding studios in Denmark, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/denmark/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Denmark
 
-30 independent studios working in branding in Denmark, from the Just a Design List index.
+30 independent branding studios in Denmark, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Astrae Studio](https://justadesignlist.com/studio/astrae-studio) — Copenhagen, Denmark
 - [B14](https://justadesignlist.com/studio/b14) — Copenhagen, Denmark

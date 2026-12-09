@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Canada · Just a Design List"
-description: "21 independent studios working in packaging in Canada, from the Just a Design List index."
+title: "21 packaging design studios in Canada"
+description: "21 independent packaging studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Canada
 
-21 independent studios working in packaging in Canada, from the Just a Design List index.
+21 independent packaging studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AWP](https://justadesignlist.com/studio/awp) — Montreal, Canada
 - [Believe In](https://justadesignlist.com/studio/believe-in) — Exeter, Mono, England, Canada

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Argentina · Just a Design List"
-description: "13 independent design studios and practices based in Argentina. A curated index — browse by city and discipline."
+title: "13 design studios in Argentina: Branding, Packaging & more"
+description: "13 independent design studios in Argentina, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/argentina"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Argentina
 
-13 independent design studios and practices based in Argentina. A curated index — browse by city and discipline.
+13 independent design studios in Argentina, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Argentina](https://justadesignlist.com/country/argentina/branding) (9), [Packaging design studios in Argentina](https://justadesignlist.com/country/argentina/packaging) (6), [Graphic Design studios in Argentina](https://justadesignlist.com/country/argentina/graphic-design) (5), [Interactive/Digital design studios in Argentina](https://justadesignlist.com/country/argentina/interactive-digital) (5)
+By discipline: [9 branding design studios in Argentina](https://justadesignlist.com/country/argentina/branding) (9), [6 packaging design studios in Argentina](https://justadesignlist.com/country/argentina/packaging) (6), [5 graphic design studios in Argentina](https://justadesignlist.com/country/argentina/graphic-design) (5), [5 interactive/digital design studios in Argentina](https://justadesignlist.com/country/argentina/interactive-digital) (5)
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Asís](https://justadesignlist.com/studio/asis) — Buenos Aires, Argentina

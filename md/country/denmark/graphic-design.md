@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Denmark · Just a Design List"
-description: "16 independent studios working in graphic design in Denmark, from the Just a Design List index."
+title: "16 graphic design studios in Denmark"
+description: "16 independent graphic design studios in Denmark, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/denmark/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Denmark
 
-16 independent studios working in graphic design in Denmark, from the Just a Design List index.
+16 independent graphic design studios in Denmark, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [All the Way to Paris](https://justadesignlist.com/studio/all-the-way-to-paris) — Copenhagen, Denmark
 - [Astrae Studio](https://justadesignlist.com/studio/astrae-studio) — Copenhagen, Denmark

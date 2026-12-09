@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Norwich · Just a Design List"
-description: "3 independent design studios based in Norwich, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Norwich: Graphic Design, Branding & more"
+description: "3 independent design studios in Norwich, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/norwich"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Norwich
 
-3 independent design studios based in Norwich, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Norwich, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
 - [Brad Mead](https://justadesignlist.com/studio/brad-mead) — Norwich, England
 - [Maddison Graphic](https://justadesignlist.com/studio/maddison-graphic) — Norwich, England

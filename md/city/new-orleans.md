@@ -1,6 +1,6 @@
 ---
-title: "Design studios in New Orleans · Just a Design List"
-description: "3 independent design studios based in New Orleans, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in New Orleans: Branding, Graphic Design & more"
+description: "3 independent design studios in New Orleans, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-orleans"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # New Orleans
 
-3 independent design studios based in New Orleans, from the Just a Design List index. Browse by discipline.
+3 independent design studios in New Orleans, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Patrick Johnson](https://justadesignlist.com/studio/patrick-johnson) — New Orleans, USA
 - [The Collected Works](https://justadesignlist.com/studio/the-collected-works) — New York, New Orleans, USA

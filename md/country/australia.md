@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Australia · Just a Design List"
-description: "94 independent design studios and practices based in Australia. A curated index — browse by city and discipline."
+title: "94 design studios in Australia: Branding, Interactive/Digital & more"
+description: "94 independent design studios in Australia, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/australia"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Australia
 
-94 independent design studios and practices based in Australia. A curated index — browse by city and discipline.
+94 independent design studios in Australia, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Australia](https://justadesignlist.com/country/australia/branding) (83), [Interactive/Digital design studios in Australia](https://justadesignlist.com/country/australia/interactive-digital) (52), [Graphic Design studios in Australia](https://justadesignlist.com/country/australia/graphic-design) (48), [Packaging design studios in Australia](https://justadesignlist.com/country/australia/packaging) (27), [Motion design studios in Australia](https://justadesignlist.com/country/australia/motion) (24), [Advertising/Campaigns design studios in Australia](https://justadesignlist.com/country/australia/advertising-campaigns) (15), [Illustration design studios in Australia](https://justadesignlist.com/country/australia/illustration) (9), [Typography design studios in Australia](https://justadesignlist.com/country/australia/typography) (6)
+By discipline: [83 branding design studios in Australia](https://justadesignlist.com/country/australia/branding) (83), [52 interactive/digital design studios in Australia](https://justadesignlist.com/country/australia/interactive-digital) (52), [48 graphic design studios in Australia](https://justadesignlist.com/country/australia/graphic-design) (48), [27 packaging design studios in Australia](https://justadesignlist.com/country/australia/packaging) (27), [24 motion design studios in Australia](https://justadesignlist.com/country/australia/motion) (24), [15 advertising/campaigns design studios in Australia](https://justadesignlist.com/country/australia/advertising-campaigns) (15), [9 illustration design studios in Australia](https://justadesignlist.com/country/australia/illustration) (9), [6 typography design studios in Australia](https://justadesignlist.com/country/australia/typography) (6)
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia

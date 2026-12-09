@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Greece · Just a Design List"
-description: "16 independent design studios and practices based in Greece. A curated index — browse by city and discipline."
+title: "16 design studios in Greece: Branding, Graphic Design & more"
+description: "16 independent design studios in Greece, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/greece"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Greece
 
-16 independent design studios and practices based in Greece. A curated index — browse by city and discipline.
+16 independent design studios in Greece, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Greece](https://justadesignlist.com/country/greece/branding) (15), [Graphic Design studios in Greece](https://justadesignlist.com/country/greece/graphic-design) (12), [Interactive/Digital design studios in Greece](https://justadesignlist.com/country/greece/interactive-digital) (12), [Packaging design studios in Greece](https://justadesignlist.com/country/greece/packaging) (7)
+By discipline: [15 branding design studios in Greece](https://justadesignlist.com/country/greece/branding) (15), [12 graphic design studios in Greece](https://justadesignlist.com/country/greece/graphic-design) (12), [12 interactive/digital design studios in Greece](https://justadesignlist.com/country/greece/interactive-digital) (12), [7 packaging design studios in Greece](https://justadesignlist.com/country/greece/packaging) (7)
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [AG Design Agency](https://justadesignlist.com/studio/ag-design-agency) — Athens, Greece

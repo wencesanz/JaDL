@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Porto · Just a Design List"
-description: "9 independent design studios based in Porto, from the Just a Design List index. Browse by discipline."
+title: "9 design studios in Porto: Graphic Design, Branding & more"
+description: "9 independent design studios in Porto, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/porto"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Porto
 
-9 independent design studios based in Porto, from the Just a Design List index. Browse by discipline.
+9 independent design studios in Porto, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in Porto](https://justadesignlist.com/city/porto/graphic-design) (6), [Branding design studios in Porto](https://justadesignlist.com/city/porto/branding) (5), [Interactive/Digital design studios in Porto](https://justadesignlist.com/city/porto/interactive-digital) (5)
+By discipline: [6 graphic design studios in Porto](https://justadesignlist.com/city/porto/graphic-design) (6), [5 branding design studios in Porto](https://justadesignlist.com/city/porto/branding) (5), [5 interactive/digital design studios in Porto](https://justadesignlist.com/city/porto/interactive-digital) (5)
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [and atelier](https://justadesignlist.com/studio/and-atelier) — Porto, Portugal

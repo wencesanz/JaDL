@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Melbourne · Just a Design List"
-description: "47 independent studios working in branding in Melbourne, from the Just a Design List index."
+title: "47 branding design studios in Melbourne"
+description: "47 independent branding studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/melbourne/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Melbourne
 
-47 independent studios working in branding in Melbourne, from the Just a Design List index.
+47 independent branding studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia

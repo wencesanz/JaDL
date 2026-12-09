@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Vancouver · Just a Design List"
-description: "9 independent studios working in interactive/digital in Vancouver, from the Just a Design List index."
+title: "9 interactive/digital design studios in Vancouver"
+description: "9 independent interactive/digital studios in Vancouver, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/vancouver/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Vancouver
 
-9 independent studios working in interactive/digital in Vancouver, from the Just a Design List index.
+9 independent interactive/digital studios in Vancouver, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Cossette](https://justadesignlist.com/studio/cossette) — Montreal, Québec, Toronto, Halifax, Vancouver, Canada
 - [Faculty](https://justadesignlist.com/studio/faculty) — Vancouver, Canada

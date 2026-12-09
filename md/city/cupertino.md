@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Cupertino · Just a Design List"
-description: "1 independent design studio based in Cupertino, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Cupertino: Branding"
+description: "1 independent design studio in Cupertino, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/cupertino"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Cupertino
 
-1 independent design studio based in Cupertino, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Cupertino, hand-picked: branding. Each with a link to its website and work.
 
 - [Champions Design](https://justadesignlist.com/studio/champions-design) — New York, Cupertino, USA
 

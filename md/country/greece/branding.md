@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Greece · Just a Design List"
-description: "15 independent studios working in branding in Greece, from the Just a Design List index."
+title: "15 branding design studios in Greece"
+description: "15 independent branding studios in Greece, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/greece/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Greece
 
-15 independent studios working in branding in Greece, from the Just a Design List index.
+15 independent branding studios in Greece, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [AG Design Agency](https://justadesignlist.com/studio/ag-design-agency) — Athens, Greece

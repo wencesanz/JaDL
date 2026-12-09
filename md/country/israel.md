@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Israel · Just a Design List"
-description: "1 independent design studio and practices based in Israel. A curated index — browse by city and discipline."
+title: "1 design studio in Israel: Branding"
+description: "1 independent design studio in Israel, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/israel"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ Country
 
 # Israel
 
-1 independent design studio and practices based in Israel. A curated index — browse by city and discipline.
+1 independent design studio in Israel, hand-picked: branding. Each with a link to its website and work.
 
 - [CO OP](https://justadesignlist.com/studio/co-op) — New York, Los Angeles, Miami, Tel Aviv, USA, Israel
 

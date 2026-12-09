@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Hamburg · Just a Design List"
-description: "9 independent studios working in interactive/digital in Hamburg, from the Just a Design List index."
+title: "9 interactive/digital design studios in Hamburg"
+description: "9 independent interactive/digital studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hamburg/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Hamburg
 
-9 independent studios working in interactive/digital in Hamburg, from the Just a Design List index.
+9 independent interactive/digital studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany
 - [EIGA](https://justadesignlist.com/studio/eiga) — Hamburg, Germany

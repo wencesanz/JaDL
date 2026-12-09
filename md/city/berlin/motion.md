@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Berlin · Just a Design List"
-description: "5 independent studios working in motion in Berlin, from the Just a Design List index."
+title: "5 motion design studios in Berlin"
+description: "5 independent motion studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/motion"
 ---
 
@@ -10,7 +10,7 @@ City · Motion
 
 # Motion in Berlin
 
-5 independent studios working in motion in Berlin, from the Just a Design List index.
+5 independent motion studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [CATK](https://justadesignlist.com/studio/catk) — Berlin, Germany
 - [FIELD](https://justadesignlist.com/studio/field) — London, Berlin, England, Germany

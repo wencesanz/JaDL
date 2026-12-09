@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Glasgow · Just a Design List"
-description: "7 independent studios working in graphic design in Glasgow, from the Just a Design List index."
+title: "7 graphic design studios in Glasgow"
+description: "7 independent graphic design studios in Glasgow, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/glasgow/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Glasgow
 
-7 independent studios working in graphic design in Glasgow, from the Just a Design List index.
+7 independent graphic design studios in Glasgow, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [O Street](https://justadesignlist.com/studio/o-street) — Glasgow, Scotland
 - [Page](https://justadesignlist.com/studio/page) — Glasgow, Scotland

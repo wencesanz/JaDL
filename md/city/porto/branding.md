@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Porto · Just a Design List"
-description: "5 independent studios working in branding in Porto, from the Just a Design List index."
+title: "5 branding design studios in Porto"
+description: "5 independent branding studios in Porto, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/porto/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Porto
 
-5 independent studios working in branding in Porto, from the Just a Design List index.
+5 independent branding studios in Porto, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [Another Collective](https://justadesignlist.com/studio/another-collective) — Porto, Portugal

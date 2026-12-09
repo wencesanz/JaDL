@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Sydney · Just a Design List"
-description: "15 independent studios working in graphic design in Sydney, from the Just a Design List index."
+title: "15 graphic design studios in Sydney"
+description: "15 independent graphic design studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/sydney/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Sydney
 
-15 independent studios working in graphic design in Sydney, from the Just a Design List index.
+15 independent graphic design studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [Field of Play](https://justadesignlist.com/studio/field-of-play) — Sydney, Whangārei, Australia, New Zealand

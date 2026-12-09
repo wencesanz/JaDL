@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Chicago · Just a Design List"
-description: "11 independent studios working in branding in Chicago, from the Just a Design List index."
+title: "11 branding design studios in Chicago"
+description: "11 independent branding studios in Chicago, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/chicago/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Chicago
 
-11 independent studios working in branding in Chicago, from the Just a Design List index.
+11 independent branding studios in Chicago, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [50,000feet](https://justadesignlist.com/studio/50-000feet) — Chicago, New York, USA
 - [Aperitif](https://justadesignlist.com/studio/aperitif) — Chicago, USA

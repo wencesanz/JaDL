@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Guatemala · Just a Design List"
-description: "1 independent design studio based in Guatemala, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Guatemala: Branding, Interactive/Digital & more"
+description: "1 independent design studio in Guatemala, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/guatemala"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Guatemala
 
-1 independent design studio based in Guatemala, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Guatemala, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work.
 
 - [Morillas](https://justadesignlist.com/studio/morillas) — Barcelona, Madrid, Guatemala, Spain, Guatemala
 

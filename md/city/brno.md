@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Brno · Just a Design List"
-description: "1 independent design studio based in Brno, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Brno: Graphic Design, Typography"
+description: "1 independent design studio in Brno, hand-picked: graphic design and typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/brno"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Brno
 
-1 independent design studio based in Brno, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Brno, hand-picked: graphic design and typography. Each with a link to its website and work.
 
 - [Jozef Ondrik](https://justadesignlist.com/studio/jozef-ondrik) — Brno, Prague, Czech Republic
 

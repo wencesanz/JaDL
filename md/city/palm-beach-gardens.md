@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Palm Beach Gardens · Just a Design List"
-description: "1 independent design studio based in Palm Beach Gardens, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Palm Beach Gardens: Branding, Graphic Design"
+description: "1 independent design studio in Palm Beach Gardens, hand-picked: branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/palm-beach-gardens"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Palm Beach Gardens
 
-1 independent design studio based in Palm Beach Gardens, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Palm Beach Gardens, hand-picked: branding and graphic design. Each with a link to its website and work.
 
 - [Lower Westside Design Company](https://justadesignlist.com/studio/lower-westside-design-company) — Palm Beach Gardens, USA
 

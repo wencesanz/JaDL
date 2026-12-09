@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bergen · Just a Design List"
-description: "2 independent design studios based in Bergen, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Bergen: Branding, Graphic Design & more"
+description: "2 independent design studios in Bergen, hand-picked: branding, graphic design and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bergen"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Bergen
 
-2 independent design studios based in Bergen, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Bergen, hand-picked: branding, graphic design and illustration. Each with a link to its website and work.
 
 - [Nonspace](https://justadesignlist.com/studio/nonspace) — Bergen, Trondheim, Norway
 - [Overhaus](https://justadesignlist.com/studio/overhaus) — Bergen, Norway

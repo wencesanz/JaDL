@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Malaga · Just a Design List"
-description: "7 independent studios working in graphic design in Malaga, from the Just a Design List index."
+title: "7 graphic design studios in Malaga"
+description: "7 independent graphic design studios in Malaga, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/malaga/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Malaga
 
-7 independent studios working in graphic design in Malaga, from the Just a Design List index.
+7 independent graphic design studios in Malaga, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [creanet](https://justadesignlist.com/studio/creanet) — Malaga, Spain
 - [Emele Collab](https://justadesignlist.com/studio/emele-collab) — Malaga, Spain

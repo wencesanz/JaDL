@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Munich · Just a Design List"
-description: "15 independent design studios based in Munich, from the Just a Design List index. Browse by discipline."
+title: "15 design studios in Munich: Branding, Interactive/Digital & more"
+description: "15 independent design studios in Munich, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/munich"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Munich
 
-15 independent design studios based in Munich, from the Just a Design List index. Browse by discipline.
+15 independent design studios in Munich, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Munich](https://justadesignlist.com/city/munich/branding) (9), [Interactive/Digital design studios in Munich](https://justadesignlist.com/city/munich/interactive-digital) (9), [Graphic Design studios in Munich](https://justadesignlist.com/city/munich/graphic-design) (8)
+By discipline: [9 branding design studios in Munich](https://justadesignlist.com/city/munich/branding) (9), [9 interactive/digital design studios in Munich](https://justadesignlist.com/city/munich/interactive-digital) (9), [8 graphic design studios in Munich](https://justadesignlist.com/city/munich/graphic-design) (8)
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Bureau Borsche](https://justadesignlist.com/studio/bureau-borsche) — Munich, Germany

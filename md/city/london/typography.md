@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in London · Just a Design List"
-description: "27 independent studios working in typography in London, from the Just a Design List index."
+title: "27 typography design studios in London"
+description: "27 independent typography studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/typography"
 ---
 
@@ -10,7 +10,7 @@ City · Typography
 
 # Typography in London
 
-27 independent studios working in typography in London, from the Just a Design List index.
+27 independent typography studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England

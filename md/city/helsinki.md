@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Helsinki · Just a Design List"
-description: "20 independent design studios based in Helsinki, from the Just a Design List index. Browse by discipline."
+title: "20 design studios in Helsinki: Branding, Graphic Design & more"
+description: "20 independent design studios in Helsinki, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/helsinki"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Helsinki
 
-20 independent design studios based in Helsinki, from the Just a Design List index. Browse by discipline.
+20 independent design studios in Helsinki, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Helsinki](https://justadesignlist.com/city/helsinki/branding) (19), [Graphic Design studios in Helsinki](https://justadesignlist.com/city/helsinki/graphic-design) (11), [Interactive/Digital design studios in Helsinki](https://justadesignlist.com/city/helsinki/interactive-digital) (11), [Packaging design studios in Helsinki](https://justadesignlist.com/city/helsinki/packaging) (8), [Motion design studios in Helsinki](https://justadesignlist.com/city/helsinki/motion) (6)
+By discipline: [19 branding design studios in Helsinki](https://justadesignlist.com/city/helsinki/branding) (19), [11 graphic design studios in Helsinki](https://justadesignlist.com/city/helsinki/graphic-design) (11), [11 interactive/digital design studios in Helsinki](https://justadesignlist.com/city/helsinki/interactive-digital) (11), [8 packaging design studios in Helsinki](https://justadesignlist.com/city/helsinki/packaging) (8), [6 motion design studios in Helsinki](https://justadesignlist.com/city/helsinki/motion) (6)
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [20/20](https://justadesignlist.com/studio/20-20) — Helsinki, Finland

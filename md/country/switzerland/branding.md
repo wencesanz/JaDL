@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Switzerland · Just a Design List"
-description: "30 independent studios working in branding in Switzerland, from the Just a Design List index."
+title: "30 branding design studios in Switzerland"
+description: "30 independent branding studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/switzerland/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Switzerland
 
-30 independent studios working in branding in Switzerland, from the Just a Design List index.
+30 independent branding studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
 - [Aris Zenone](https://justadesignlist.com/studio/aris-zenone) — Lausanne, Switzerland

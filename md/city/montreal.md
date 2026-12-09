@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Montreal · Just a Design List"
-description: "28 independent design studios based in Montreal, from the Just a Design List index. Browse by discipline."
+title: "28 design studios in Montreal: Branding, Graphic Design & more"
+description: "28 independent design studios in Montreal, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/montreal"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Montreal
 
-28 independent design studios based in Montreal, from the Just a Design List index. Browse by discipline.
+28 independent design studios in Montreal, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Montreal](https://justadesignlist.com/city/montreal/branding) (22), [Graphic Design studios in Montreal](https://justadesignlist.com/city/montreal/graphic-design) (17), [Interactive/Digital design studios in Montreal](https://justadesignlist.com/city/montreal/interactive-digital) (12), [Packaging design studios in Montreal](https://justadesignlist.com/city/montreal/packaging) (9), [Advertising/Campaigns design studios in Montreal](https://justadesignlist.com/city/montreal/advertising-campaigns) (6)
+By discipline: [22 branding design studios in Montreal](https://justadesignlist.com/city/montreal/branding) (22), [17 graphic design studios in Montreal](https://justadesignlist.com/city/montreal/graphic-design) (17), [12 interactive/digital design studios in Montreal](https://justadesignlist.com/city/montreal/interactive-digital) (12), [9 packaging design studios in Montreal](https://justadesignlist.com/city/montreal/packaging) (9), [6 advertising/campaigns design studios in Montreal](https://justadesignlist.com/city/montreal/advertising-campaigns) (6)
 
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
 - [AWP](https://justadesignlist.com/studio/awp) — Montreal, Canada

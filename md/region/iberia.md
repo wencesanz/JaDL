@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Iberia · Just a Design List"
-description: "205 independent design studios and designers based in Iberia, from the Just a Design List index. Browse by country, city and discipline."
+title: "205 design studios in Iberia: Branding, Graphic Design & more"
+description: "205 independent design studios in Iberia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/iberia"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Iberia
 
-205 independent design studios and designers based in Iberia, from the Just a Design List index. Browse by country, city and discipline.
+205 independent design studios in Iberia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain

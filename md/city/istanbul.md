@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Istanbul · Just a Design List"
-description: "5 independent design studios based in Istanbul, from the Just a Design List index. Browse by discipline."
+title: "5 design studios in Istanbul: Branding, Graphic Design & more"
+description: "5 independent design studios in Istanbul, hand-picked: branding, graphic design and industrial design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/istanbul"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Istanbul
 
-5 independent design studios based in Istanbul, from the Just a Design List index. Browse by discipline.
+5 independent design studios in Istanbul, hand-picked: branding, graphic design and industrial design. Each with a link to its website and work.
 
 - [Fol](https://justadesignlist.com/studio/fol) — Istanbul, Turkey
 - [Formeta Design](https://justadesignlist.com/studio/formeta-design) — Istanbul, Turkey

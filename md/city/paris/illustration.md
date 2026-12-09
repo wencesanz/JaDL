@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in Paris · Just a Design List"
-description: "6 independent studios working in illustration in Paris, from the Just a Design List index."
+title: "6 illustration design studios in Paris"
+description: "6 independent illustration studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/paris/illustration"
 ---
 
@@ -10,7 +10,7 @@ City · Illustration
 
 # Illustration in Paris
 
-6 independent studios working in illustration in Paris, from the Just a Design List index.
+6 independent illustration studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Atelier César](https://justadesignlist.com/studio/atelier-cesar) — Paris, France
 - [Boris Gautier](https://justadesignlist.com/studio/boris-gautier) — Paris, France

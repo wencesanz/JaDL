@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Gold Coast · Just a Design List"
-description: "2 independent design studios based in Gold Coast, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Gold Coast: Branding"
+description: "2 independent design studios in Gold Coast, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/gold-coast"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Gold Coast
 
-2 independent design studios based in Gold Coast, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Gold Coast, hand-picked: branding. Each with a link to its website and work.
 
 - [Arrae Studio](https://justadesignlist.com/studio/arrae-studio) — Gold Coast, Australia
 - [Studio Henka](https://justadesignlist.com/studio/studio-henka) — Gold Coast, Australia

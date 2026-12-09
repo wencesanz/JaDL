@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Finland · Just a Design List"
-description: "20 independent design studios and practices based in Finland. A curated index — browse by city and discipline."
+title: "20 design studios in Finland: Branding, Graphic Design & more"
+description: "20 independent design studios in Finland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/finland"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Finland
 
-20 independent design studios and practices based in Finland. A curated index — browse by city and discipline.
+20 independent design studios in Finland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Finland](https://justadesignlist.com/country/finland/branding) (19), [Graphic Design studios in Finland](https://justadesignlist.com/country/finland/graphic-design) (11), [Interactive/Digital design studios in Finland](https://justadesignlist.com/country/finland/interactive-digital) (11), [Packaging design studios in Finland](https://justadesignlist.com/country/finland/packaging) (8), [Motion design studios in Finland](https://justadesignlist.com/country/finland/motion) (6)
+By discipline: [19 branding design studios in Finland](https://justadesignlist.com/country/finland/branding) (19), [11 graphic design studios in Finland](https://justadesignlist.com/country/finland/graphic-design) (11), [11 interactive/digital design studios in Finland](https://justadesignlist.com/country/finland/interactive-digital) (11), [8 packaging design studios in Finland](https://justadesignlist.com/country/finland/packaging) (8), [6 motion design studios in Finland](https://justadesignlist.com/country/finland/motion) (6)
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [20/20](https://justadesignlist.com/studio/20-20) — Helsinki, Finland

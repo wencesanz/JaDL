@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Mexico · Just a Design List"
-description: "14 independent studios working in branding in Mexico, from the Just a Design List index."
+title: "14 branding design studios in Mexico"
+description: "14 independent branding studios in Mexico, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/mexico/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Mexico
 
-14 independent studios working in branding in Mexico, from the Just a Design List index.
+14 independent branding studios in Mexico, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru

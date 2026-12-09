@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Mexico City · Just a Design List"
-description: "5 independent studios working in packaging in Mexico City, from the Just a Design List index."
+title: "5 packaging design studios in Mexico City"
+description: "5 independent packaging studios in Mexico City, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/mexico-city/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Mexico City
 
-5 independent studios working in packaging in Mexico City, from the Just a Design List index.
+5 independent packaging studios in Mexico City, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Faena Studio](https://justadesignlist.com/studio/faena-studio) — Mexico City, Mexico

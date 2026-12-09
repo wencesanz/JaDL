@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Brazil · Just a Design List"
-description: "6 independent studios working in interactive/digital in Brazil, from the Just a Design List index."
+title: "6 interactive/digital design studios in Brazil"
+description: "6 independent interactive/digital studios in Brazil, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/brazil/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Brazil
 
-6 independent studios working in interactive/digital in Brazil, from the Just a Design List index.
+6 independent interactive/digital studios in Brazil, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Essentis](https://justadesignlist.com/studio/essentis) — Porto Alegre, Brazil
 - [ESTUDIO CRU](https://justadesignlist.com/studio/estudio-cru) — Rio de Janeiro, Brazil

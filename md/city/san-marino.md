@@ -1,6 +1,6 @@
 ---
-title: "Design studios in San Marino · Just a Design List"
-description: "1 independent design studio based in San Marino, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in San Marino: Branding, Graphic Design & more"
+description: "1 independent design studio in San Marino, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/san-marino"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # San Marino
 
-1 independent design studio based in San Marino, from the Just a Design List index. Browse by discipline.
+1 independent design studio in San Marino, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Studio JAM](https://justadesignlist.com/studio/studio-jam) — San Marino, San Marino
 

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Perugia · Just a Design List"
-description: "1 independent design studio based in Perugia, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Perugia: Graphic Design, Typography"
+description: "1 independent design studio in Perugia, hand-picked: graphic design and typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/perugia"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Perugia
 
-1 independent design studio based in Perugia, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Perugia, hand-picked: graphic design and typography. Each with a link to its website and work.
 
 - [Due Studio](https://justadesignlist.com/studio/due-studio) — Perugia, Italy
 

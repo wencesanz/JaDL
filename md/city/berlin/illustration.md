@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in Berlin · Just a Design List"
-description: "5 independent studios working in illustration in Berlin, from the Just a Design List index."
+title: "5 illustration design studios in Berlin"
+description: "5 independent illustration studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/illustration"
 ---
 
@@ -10,7 +10,7 @@ City · Illustration
 
 # Illustration in Berlin
 
-5 independent studios working in illustration in Berlin, from the Just a Design List index.
+5 independent illustration studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Giang Ho](https://justadesignlist.com/studio/giang-ho) — Berlin, Germany
 - [Joan Creative](https://justadesignlist.com/studio/joan-creative) — New York, Berlin, London, USA, Germany, England

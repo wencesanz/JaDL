@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Amsterdam · Just a Design List"
-description: "8 independent studios working in packaging in Amsterdam, from the Just a Design List index."
+title: "8 packaging design studios in Amsterdam"
+description: "8 independent packaging studios in Amsterdam, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/amsterdam/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Amsterdam
 
-8 independent studios working in packaging in Amsterdam, from the Just a Design List index.
+8 independent packaging studios in Amsterdam, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [Control Studio](https://justadesignlist.com/studio/control-studio) — Amsterdam, The Netherlands

@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Milan · Just a Design List"
-description: "11 independent studios working in interactive/digital in Milan, from the Just a Design List index."
+title: "11 interactive/digital design studios in Milan"
+description: "11 independent interactive/digital studios in Milan, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/milan/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Milan
 
-11 independent studios working in interactive/digital in Milan, from the Just a Design List index.
+11 independent interactive/digital studios in Milan, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Calibro](https://justadesignlist.com/studio/calibro) — Milan, Italy

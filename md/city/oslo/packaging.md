@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Oslo · Just a Design List"
-description: "6 independent studios working in packaging in Oslo, from the Just a Design List index."
+title: "6 packaging design studios in Oslo"
+description: "6 independent packaging studios in Oslo, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/oslo/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Oslo
 
-6 independent studios working in packaging in Oslo, from the Just a Design List index.
+6 independent packaging studios in Oslo, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Everland](https://justadesignlist.com/studio/everland) — Copenhagen, Oslo, Denmark, Norway
 - [Halvor Nordrum](https://justadesignlist.com/studio/halvor-nordrum) — Oslo, Norway

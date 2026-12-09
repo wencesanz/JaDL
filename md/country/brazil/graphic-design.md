@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Brazil · Just a Design List"
-description: "6 independent studios working in graphic design in Brazil, from the Just a Design List index."
+title: "6 graphic design studios in Brazil"
+description: "6 independent graphic design studios in Brazil, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/brazil/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Brazil
 
-6 independent studios working in graphic design in Brazil, from the Just a Design List index.
+6 independent graphic design studios in Brazil, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Essentis](https://justadesignlist.com/studio/essentis) — Porto Alegre, Brazil
 - [ESTUDIO CRU](https://justadesignlist.com/studio/estudio-cru) — Rio de Janeiro, Brazil

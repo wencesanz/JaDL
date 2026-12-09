@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Vancouver · Just a Design List"
-description: "12 independent studios working in branding in Vancouver, from the Just a Design List index."
+title: "12 branding design studios in Vancouver"
+description: "12 independent branding studios in Vancouver, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/vancouver/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Vancouver
 
-12 independent studios working in branding in Vancouver, from the Just a Design List index.
+12 independent branding studios in Vancouver, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Cossette](https://justadesignlist.com/studio/cossette) — Montreal, Québec, Toronto, Halifax, Vancouver, Canada
 - [Faculty](https://justadesignlist.com/studio/faculty) — Vancouver, Canada

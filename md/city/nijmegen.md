@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Nijmegen · Just a Design List"
-description: "1 independent design studio based in Nijmegen, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Nijmegen: Graphic Design"
+description: "1 independent design studio in Nijmegen, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/nijmegen"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Nijmegen
 
-1 independent design studio based in Nijmegen, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Nijmegen, hand-picked: graphic design. Each with a link to its website and work.
 
 - [Another Day](https://justadesignlist.com/studio/another-day) — Nijmegen, The Netherlands
 

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Little Rock · Just a Design List"
-description: "1 independent design studio based in Little Rock, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Little Rock: Branding, Illustration & more"
+description: "1 independent design studio in Little Rock, hand-picked: branding, illustration and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/little-rock"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Little Rock
 
-1 independent design studio based in Little Rock, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Little Rock, hand-picked: branding, illustration and interactive/digital. Each with a link to its website and work.
 
 - [Few — Digital Product Agency](https://justadesignlist.com/studio/few-digital-product-agency) — Little Rock, USA
 

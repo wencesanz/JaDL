@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Utrecht · Just a Design List"
-description: "3 independent design studios based in Utrecht, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Utrecht: Graphic Design, Branding & more"
+description: "3 independent design studios in Utrecht, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/utrecht"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Utrecht
 
-3 independent design studios based in Utrecht, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Utrecht, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
 - [Nica Nel](https://justadesignlist.com/studio/nica-nel) — Utrecht, The Netherlands
 - [Paseo](https://justadesignlist.com/studio/paseo) — Madrid, Utrecht, Spain, The Netherlands

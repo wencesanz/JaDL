@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Seattle · Just a Design List"
-description: "6 independent design studios based in Seattle, from the Just a Design List index. Browse by discipline."
+title: "6 design studios in Seattle: Branding, Interactive/Digital & more"
+description: "6 independent design studios in Seattle, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/seattle"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Seattle
 
-6 independent design studios based in Seattle, from the Just a Design List index. Browse by discipline.
+6 independent design studios in Seattle, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Seattle](https://justadesignlist.com/city/seattle/branding) (5)
+By discipline: [5 branding design studios in Seattle](https://justadesignlist.com/city/seattle/branding) (5)
 
 - [Big Spaceship](https://justadesignlist.com/studio/big-spaceship) — New York, Seattle, USA
 - [Chloe Scheffe](https://justadesignlist.com/studio/chloe-scheffe) — Seattle, USA

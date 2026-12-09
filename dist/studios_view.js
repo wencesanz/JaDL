@@ -129,6 +129,9 @@ function StudiosView({
     rs = [...rs].sort((a, b) => coll.compare(a[sort] || "", b[sort] || ""));
     return rs;
   }, [all, cat, country, city, type, q, sort]);
+  React.useEffect(() => {
+    if (q && window.jadlTrackSearch) window.jadlTrackSearch(q, filtered.length, "studios");
+  }, [q, filtered.length]);
   const grouped = useMm(() => {
     if (sort !== "name") return null;
     const out = {};

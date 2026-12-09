@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Riga · Just a Design List"
-description: "3 independent design studios based in Riga, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Riga: Branding, Graphic Design & more"
+description: "3 independent design studios in Riga, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/riga"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Riga
 
-3 independent design studios based in Riga, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Riga, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Asketic](https://justadesignlist.com/studio/asketic) — Riga, Latvia
 - [Gramática](https://justadesignlist.com/studio/gramatica) — London, Riga, England, Latvia

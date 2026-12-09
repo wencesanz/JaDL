@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Barcelona · Just a Design List"
-description: "16 independent studios working in typography in Barcelona, from the Just a Design List index."
+title: "16 typography design studios in Barcelona"
+description: "16 independent typography studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/barcelona/typography"
 ---
 
@@ -10,7 +10,7 @@ City · Typography
 
 # Typography in Barcelona
 
-16 independent studios working in typography in Barcelona, from the Just a Design List index.
+16 independent typography studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain
 - [Casamira](https://justadesignlist.com/studio/casamira) — Barcelona, Spain

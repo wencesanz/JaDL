@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Ramsgate · Just a Design List"
-description: "1 independent design studio based in Ramsgate, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Ramsgate: Branding, Graphic Design & more"
+description: "1 independent design studio in Ramsgate, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/ramsgate"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Ramsgate
 
-1 independent design studio based in Ramsgate, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Ramsgate, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Myles Lucas Studio](https://justadesignlist.com/studio/myles-lucas-studio) — Ramsgate, England
 

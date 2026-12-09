@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in France · Just a Design List"
-description: "6 independent studios working in illustration in France, from the Just a Design List index."
+title: "6 illustration design studios in France"
+description: "6 independent illustration studios in France, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/france/illustration"
 ---
 
@@ -10,7 +10,7 @@ Country · Illustration
 
 # Illustration in France
 
-6 independent studios working in illustration in France, from the Just a Design List index.
+6 independent illustration studios in France, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Atelier César](https://justadesignlist.com/studio/atelier-cesar) — Paris, France
 - [Boris Gautier](https://justadesignlist.com/studio/boris-gautier) — Paris, France

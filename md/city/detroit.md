@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Detroit · Just a Design List"
-description: "3 independent design studios based in Detroit, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Detroit: Interactive/Digital, Branding & more"
+description: "3 independent design studios in Detroit, hand-picked: interactive/digital, branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/detroit"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Detroit
 
-3 independent design studios based in Detroit, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Detroit, hand-picked: interactive/digital, branding and packaging. Each with a link to its website and work.
 
 - [RemoteCTRL](https://justadesignlist.com/studio/remotectrl) — Detroit, USA
 - [Scorpion Rose Studio](https://justadesignlist.com/studio/scorpion-rose-studio) — Detroit, USA

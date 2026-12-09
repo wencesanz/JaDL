@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Australia · Just a Design List"
-description: "48 independent studios working in graphic design in Australia, from the Just a Design List index."
+title: "48 graphic design studios in Australia"
+description: "48 independent graphic design studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/australia/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Australia
 
-48 independent studios working in graphic design in Australia, from the Just a Design List index.
+48 independent graphic design studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia

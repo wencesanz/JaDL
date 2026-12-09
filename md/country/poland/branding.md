@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Poland · Just a Design List"
-description: "13 independent studios working in branding in Poland, from the Just a Design List index."
+title: "13 branding design studios in Poland"
+description: "13 independent branding studios in Poland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/poland/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Poland
 
-13 independent studios working in branding in Poland, from the Just a Design List index.
+13 independent branding studios in Poland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
 - [For brands](https://justadesignlist.com/studio/for-brands) — Poznan, Genève, Poland, Switzerland

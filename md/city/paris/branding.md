@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Paris · Just a Design List"
-description: "49 independent studios working in branding in Paris, from the Just a Design List index."
+title: "49 branding design studios in Paris"
+description: "49 independent branding studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/paris/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Paris
 
-49 independent studios working in branding in Paris, from the Just a Design List index.
+49 independent branding studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [Antoine Peltier](https://justadesignlist.com/studio/antoine-peltier) — Paris, France

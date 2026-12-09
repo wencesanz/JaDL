@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Fabrègues · Just a Design List"
-description: "1 independent design studio based in Fabrègues, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Fabrègues: Industrial Design"
+description: "1 independent design studio in Fabrègues, hand-picked: industrial design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/fabregues"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Fabrègues
 
-1 independent design studio based in Fabrègues, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Fabrègues, hand-picked: industrial design. Each with a link to its website and work.
 
 - [Heim+Viladrich](https://justadesignlist.com/studio/heim-viladrich) — Fabrègues, France
 

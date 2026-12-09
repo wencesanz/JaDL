@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Chicago · Just a Design List"
-description: "5 independent studios working in packaging in Chicago, from the Just a Design List index."
+title: "5 packaging design studios in Chicago"
+description: "5 independent packaging studios in Chicago, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/chicago/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Chicago
 
-5 independent studios working in packaging in Chicago, from the Just a Design List index.
+5 independent packaging studios in Chicago, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [50,000feet](https://justadesignlist.com/studio/50-000feet) — Chicago, New York, USA
 - [Aperitif](https://justadesignlist.com/studio/aperitif) — Chicago, USA

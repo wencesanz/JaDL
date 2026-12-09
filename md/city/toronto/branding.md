@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Toronto · Just a Design List"
-description: "14 independent studios working in branding in Toronto, from the Just a Design List index."
+title: "14 branding design studios in Toronto"
+description: "14 independent branding studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/toronto/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Toronto
 
-14 independent studios working in branding in Toronto, from the Just a Design List index.
+14 independent branding studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Bruce Mau Design](https://justadesignlist.com/studio/bruce-mau-design) — Toronto, Canada

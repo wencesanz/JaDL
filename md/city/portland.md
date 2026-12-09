@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Portland · Just a Design List"
-description: "13 independent design studios based in Portland, from the Just a Design List index. Browse by discipline."
+title: "13 design studios in Portland: Branding, Graphic Design & more"
+description: "13 independent design studios in Portland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/portland"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Portland
 
-13 independent design studios based in Portland, from the Just a Design List index. Browse by discipline.
+13 independent design studios in Portland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Portland](https://justadesignlist.com/city/portland/branding) (11), [Graphic Design studios in Portland](https://justadesignlist.com/city/portland/graphic-design) (7), [Interactive/Digital design studios in Portland](https://justadesignlist.com/city/portland/interactive-digital) (6)
+By discipline: [11 branding design studios in Portland](https://justadesignlist.com/city/portland/branding) (11), [7 graphic design studios in Portland](https://justadesignlist.com/city/portland/graphic-design) (7), [6 interactive/digital design studios in Portland](https://justadesignlist.com/city/portland/interactive-digital) (6)
 
 - [Cinco](https://justadesignlist.com/studio/cinco) — Portland, USA
 - [Emily Klaebe](https://justadesignlist.com/studio/emily-klaebe) — Portland, USA

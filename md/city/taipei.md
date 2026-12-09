@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Taipei · Just a Design List"
-description: "1 independent design studio based in Taipei, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Taipei: Branding, Graphic Design & more"
+description: "1 independent design studio in Taipei, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/taipei"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Taipei
 
-1 independent design studio based in Taipei, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Taipei, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Bito](https://justadesignlist.com/studio/bito) — Taipei, Taiwan
 

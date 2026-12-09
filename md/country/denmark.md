@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Denmark · Just a Design List"
-description: "34 independent design studios and practices based in Denmark. A curated index — browse by city and discipline."
+title: "34 design studios in Denmark: Branding, Interactive/Digital & more"
+description: "34 independent design studios in Denmark, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/denmark"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Denmark
 
-34 independent design studios and practices based in Denmark. A curated index — browse by city and discipline.
+34 independent design studios in Denmark, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Denmark](https://justadesignlist.com/country/denmark/branding) (30), [Interactive/Digital design studios in Denmark](https://justadesignlist.com/country/denmark/interactive-digital) (19), [Graphic Design studios in Denmark](https://justadesignlist.com/country/denmark/graphic-design) (16), [Motion design studios in Denmark](https://justadesignlist.com/country/denmark/motion) (8), [Packaging design studios in Denmark](https://justadesignlist.com/country/denmark/packaging) (7)
+By discipline: [30 branding design studios in Denmark](https://justadesignlist.com/country/denmark/branding) (30), [19 interactive/digital design studios in Denmark](https://justadesignlist.com/country/denmark/interactive-digital) (19), [16 graphic design studios in Denmark](https://justadesignlist.com/country/denmark/graphic-design) (16), [8 motion design studios in Denmark](https://justadesignlist.com/country/denmark/motion) (8), [7 packaging design studios in Denmark](https://justadesignlist.com/country/denmark/packaging) (7)
 
 - [28K Studio](https://justadesignlist.com/studio/28k-studio) — Copenhagen, Denmark
 - [All the Way to Paris](https://justadesignlist.com/studio/all-the-way-to-paris) — Copenhagen, Denmark

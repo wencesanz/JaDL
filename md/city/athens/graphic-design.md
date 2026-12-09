@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Athens · Just a Design List"
-description: "9 independent studios working in graphic design in Athens, from the Just a Design List index."
+title: "9 graphic design studios in Athens"
+description: "9 independent graphic design studios in Athens, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/athens/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Athens
 
-9 independent studios working in graphic design in Athens, from the Just a Design List index.
+9 independent graphic design studios in Athens, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Another Practice](https://justadesignlist.com/studio/another-practice) — Athens, Greece

@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Germany · Just a Design List"
-description: "14 independent studios working in motion in Germany, from the Just a Design List index."
+title: "14 motion design studios in Germany"
+description: "14 independent motion studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in Germany
 
-14 independent studios working in motion in Germany, from the Just a Design List index.
+14 independent motion studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [CATK](https://justadesignlist.com/studio/catk) — Berlin, Germany
 - [EIGA](https://justadesignlist.com/studio/eiga) — Hamburg, Germany

@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Valencia · Just a Design List"
-description: "5 independent studios working in packaging in Valencia, from the Just a Design List index."
+title: "5 packaging design studios in Valencia"
+description: "5 independent packaging studios in Valencia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/valencia/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Valencia
 
-5 independent studios working in packaging in Valencia, from the Just a Design List index.
+5 independent packaging studios in Valencia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ciprian Bădălan](https://justadesignlist.com/studio/ciprian-badalan) — Valencia, Spain
 - [CuldeSac](https://justadesignlist.com/studio/culdesac) — Valencia, Spain

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Provo · Just a Design List"
-description: "1 independent design studio based in Provo, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Provo: Graphic Design"
+description: "1 independent design studio in Provo, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/provo"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Provo
 
-1 independent design studio based in Provo, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Provo, hand-picked: graphic design. Each with a link to its website and work.
 
 - [Actual Source](https://justadesignlist.com/studio/actual-source) — Provo, USA
 

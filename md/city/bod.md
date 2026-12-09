@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bodø · Just a Design List"
-description: "1 independent design studio based in Bodø, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Bodø: Branding, Graphic Design & more"
+description: "1 independent design studio in Bodø, hand-picked: branding, graphic design and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bod"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Bodø
 
-1 independent design studio based in Bodø, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Bodø, hand-picked: branding, graphic design and motion. Each with a link to its website and work.
 
 - [BY NORTH™](https://justadesignlist.com/studio/by-north) — Bodø, Norway
 

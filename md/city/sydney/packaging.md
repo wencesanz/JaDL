@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Sydney · Just a Design List"
-description: "9 independent studios working in packaging in Sydney, from the Just a Design List index."
+title: "9 packaging design studios in Sydney"
+description: "9 independent packaging studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/sydney/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Sydney
 
-9 independent studios working in packaging in Sydney, from the Just a Design List index.
+9 independent packaging studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Denomination](https://justadesignlist.com/studio/denomination) — London, New York, Sydney, San Francisco, England, USA, Australia
 - [Field of Play](https://justadesignlist.com/studio/field-of-play) — Sydney, Whangārei, Australia, New Zealand

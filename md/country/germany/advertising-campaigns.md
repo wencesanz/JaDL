@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in Germany · Just a Design List"
-description: "12 independent studios working in advertising/campaigns in Germany, from the Just a Design List index."
+title: "12 advertising/campaigns design studios in Germany"
+description: "12 independent advertising/campaigns studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in Germany
 
-12 independent studios working in advertising/campaigns in Germany, from the Just a Design List index.
+12 independent advertising/campaigns studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [CATK](https://justadesignlist.com/studio/catk) — Berlin, Germany

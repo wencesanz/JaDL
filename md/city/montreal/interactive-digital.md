@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Montreal · Just a Design List"
-description: "12 independent studios working in interactive/digital in Montreal, from the Just a Design List index."
+title: "12 interactive/digital design studios in Montreal"
+description: "12 independent interactive/digital studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/montreal/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Montreal
 
-12 independent studios working in interactive/digital in Montreal, from the Just a Design List index.
+12 independent interactive/digital studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
 - [Caserne](https://justadesignlist.com/studio/caserne) — Montreal, Canada

@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Helsinki · Just a Design List"
-description: "11 independent studios working in graphic design in Helsinki, from the Just a Design List index."
+title: "11 graphic design studios in Helsinki"
+description: "11 independent graphic design studios in Helsinki, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/helsinki/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Helsinki
 
-11 independent studios working in graphic design in Helsinki, from the Just a Design List index.
+11 independent graphic design studios in Helsinki, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [20/20](https://justadesignlist.com/studio/20-20) — Helsinki, Finland

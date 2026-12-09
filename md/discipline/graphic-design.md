@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios · Just a Design List"
-description: "923 independent studios and designers working in graphic design, collected in the Just a Design List index. Browse by country and city."
+title: "923 graphic design studios worldwide, by city and country"
+description: "923 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Graphic Design
 
-923 independent studios and designers working in graphic design, collected in the Just a Design List index. Browse by country and city.
+923 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA

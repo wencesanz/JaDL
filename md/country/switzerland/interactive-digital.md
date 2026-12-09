@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Switzerland · Just a Design List"
-description: "24 independent studios working in interactive/digital in Switzerland, from the Just a Design List index."
+title: "24 interactive/digital design studios in Switzerland"
+description: "24 independent interactive/digital studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/switzerland/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Switzerland
 
-24 independent studios working in interactive/digital in Switzerland, from the Just a Design List index.
+24 independent interactive/digital studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Aris Zenone](https://justadesignlist.com/studio/aris-zenone) — Lausanne, Switzerland
 - [Atelier Pol](https://justadesignlist.com/studio/atelier-pol) — Bern, Switzerland

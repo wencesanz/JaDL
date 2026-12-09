@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Ireland · Just a Design List"
-description: "3 independent design studios and practices based in Ireland. A curated index — browse by city and discipline."
+title: "3 design studios in Ireland: Branding, Graphic Design & more"
+description: "3 independent design studios in Ireland, hand-picked: branding, graphic design and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/ireland"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Ireland
 
-3 independent design studios and practices based in Ireland. A curated index — browse by city and discipline.
+3 independent design studios in Ireland, hand-picked: branding, graphic design and motion. Each with a link to its website and work.
 
 - [aad](https://justadesignlist.com/studio/aad) — Dublin, Ireland
 - [David Wall](https://justadesignlist.com/studio/david-wall) — Dublin, Ireland

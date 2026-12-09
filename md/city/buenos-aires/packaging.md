@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Buenos Aires · Just a Design List"
-description: "5 independent studios working in packaging in Buenos Aires, from the Just a Design List index."
+title: "5 packaging design studios in Buenos Aires"
+description: "5 independent packaging studios in Buenos Aires, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/buenos-aires/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Buenos Aires
 
-5 independent studios working in packaging in Buenos Aires, from the Just a Design List index.
+5 independent packaging studios in Buenos Aires, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Kinoto Studio](https://justadesignlist.com/studio/kinoto-studio) — Buenos Aires, Argentina
 - [Redo Bureau](https://justadesignlist.com/studio/redo-bureau) — Buenos Aires, Argentina

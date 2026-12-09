@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Toronto · Just a Design List"
-description: "8 independent studios working in interactive/digital in Toronto, from the Just a Design List index."
+title: "8 interactive/digital design studios in Toronto"
+description: "8 independent interactive/digital studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/toronto/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Toronto
 
-8 independent studios working in interactive/digital in Toronto, from the Just a Design List index.
+8 independent interactive/digital studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Bruce Mau Design](https://justadesignlist.com/studio/bruce-mau-design) — Toronto, Canada

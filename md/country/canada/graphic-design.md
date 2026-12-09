@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Canada · Just a Design List"
-description: "34 independent studios working in graphic design in Canada, from the Just a Design List index."
+title: "34 graphic design studios in Canada"
+description: "34 independent graphic design studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Canada
 
-34 independent studios working in graphic design in Canada, from the Just a Design List index.
+34 independent graphic design studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada

@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Portugal · Just a Design List"
-description: "14 independent studios working in interactive/digital in Portugal, from the Just a Design List index."
+title: "14 interactive/digital design studios in Portugal"
+description: "14 independent interactive/digital studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/portugal/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Portugal
 
-14 independent studios working in interactive/digital in Portugal, from the Just a Design List index.
+14 independent interactive/digital studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [Bürocratik](https://justadesignlist.com/studio/burocratik) — Porto, Portugal

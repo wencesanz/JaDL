@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Yerevan · Just a Design List"
-description: "2 independent design studios based in Yerevan, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Yerevan: Interactive/Digital, Branding"
+description: "2 independent design studios in Yerevan, hand-picked: interactive/digital and branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/yerevan"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Yerevan
 
-2 independent design studios based in Yerevan, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Yerevan, hand-picked: interactive/digital and branding. Each with a link to its website and work.
 
 - [Fill Design](https://justadesignlist.com/studio/fill-design) — Yerevan, Armenia
 - [ZOOM GRAPHICS](https://justadesignlist.com/studio/zoom-graphics) — Yerevan, Armenia

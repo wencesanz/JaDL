@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Backnang · Just a Design List"
-description: "1 independent design studio based in Backnang, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Backnang: Advertising/Campaigns, Branding & more"
+description: "1 independent design studio in Backnang, hand-picked: advertising/campaigns, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/backnang"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Backnang
 
-1 independent design studio based in Backnang, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Backnang, hand-picked: advertising/campaigns, branding and interactive/digital. Each with a link to its website and work.
 
 - [PAPA TOM® Identity Studio](https://justadesignlist.com/studio/papa-tom-identity-studio) — Backnang, Germany
 

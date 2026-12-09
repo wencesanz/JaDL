@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Vancouver · Just a Design List"
-description: "6 independent studios working in packaging in Vancouver, from the Just a Design List index."
+title: "6 packaging design studios in Vancouver"
+description: "6 independent packaging studios in Vancouver, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/vancouver/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Vancouver
 
-6 independent studios working in packaging in Vancouver, from the Just a Design List index.
+6 independent packaging studios in Vancouver, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Faculty](https://justadesignlist.com/studio/faculty) — Vancouver, Canada
 - [Memory](https://justadesignlist.com/studio/memory) — Vancouver, Canada

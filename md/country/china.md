@@ -1,6 +1,6 @@
 ---
-title: "Design studios in China · Just a Design List"
-description: "18 independent design studios and practices based in China. A curated index — browse by city and discipline."
+title: "18 design studios in China: Branding, Packaging & more"
+description: "18 independent design studios in China, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/china"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # China
 
-18 independent design studios and practices based in China. A curated index — browse by city and discipline.
+18 independent design studios in China, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in China](https://justadesignlist.com/country/china/branding) (16), [Packaging design studios in China](https://justadesignlist.com/country/china/packaging) (12), [Graphic Design studios in China](https://justadesignlist.com/country/china/graphic-design) (10), [Interactive/Digital design studios in China](https://justadesignlist.com/country/china/interactive-digital) (6)
+By discipline: [16 branding design studios in China](https://justadesignlist.com/country/china/branding) (16), [12 packaging design studios in China](https://justadesignlist.com/country/china/packaging) (12), [10 graphic design studios in China](https://justadesignlist.com/country/china/graphic-design) (10), [6 interactive/digital design studios in China](https://justadesignlist.com/country/china/interactive-digital) (6)
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China

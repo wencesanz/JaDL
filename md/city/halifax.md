@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Halifax · Just a Design List"
-description: "1 independent design studio based in Halifax, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Halifax: Advertising/Campaigns, Branding & more"
+description: "1 independent design studio in Halifax, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/halifax"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Halifax
 
-1 independent design studio based in Halifax, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Halifax, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work.
 
 - [Cossette](https://justadesignlist.com/studio/cossette) — Montreal, Québec, Toronto, Halifax, Vancouver, Canada
 

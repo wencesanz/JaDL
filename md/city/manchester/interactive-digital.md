@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Manchester · Just a Design List"
-description: "6 independent studios working in interactive/digital in Manchester, from the Just a Design List index."
+title: "6 interactive/digital design studios in Manchester"
+description: "6 independent interactive/digital studios in Manchester, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/manchester/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Manchester
 
-6 independent studios working in interactive/digital in Manchester, from the Just a Design List index.
+6 independent interactive/digital studios in Manchester, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alphabet](https://justadesignlist.com/studio/alphabet) — Manchester, England
 - [Anti Average®](https://justadesignlist.com/studio/anti-average) — Manchester, England

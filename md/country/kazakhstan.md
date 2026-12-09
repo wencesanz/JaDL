@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Kazakhstan · Just a Design List"
-description: "1 independent design studio and practices based in Kazakhstan. A curated index — browse by city and discipline."
+title: "1 design studio in Kazakhstan: Branding, Graphic Design & more"
+description: "1 independent design studio in Kazakhstan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/kazakhstan"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ Country
 
 # Kazakhstan
 
-1 independent design studio and practices based in Kazakhstan. A curated index — browse by city and discipline.
+1 independent design studio in Kazakhstan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Sydney, Almaty, Germany, Australia, Kazakhstan
 

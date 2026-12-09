@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Lisbon · Just a Design List"
-description: "13 independent design studios based in Lisbon, from the Just a Design List index. Browse by discipline."
+title: "13 design studios in Lisbon: Branding, Graphic Design & more"
+description: "13 independent design studios in Lisbon, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/lisbon"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Lisbon
 
-13 independent design studios based in Lisbon, from the Just a Design List index. Browse by discipline.
+13 independent design studios in Lisbon, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Lisbon](https://justadesignlist.com/city/lisbon/branding) (13), [Interactive/Digital design studios in Lisbon](https://justadesignlist.com/city/lisbon/interactive-digital) (8), [Graphic Design studios in Lisbon](https://justadesignlist.com/city/lisbon/graphic-design) (8)
+By discipline: [13 branding design studios in Lisbon](https://justadesignlist.com/city/lisbon/branding) (13), [8 interactive/digital design studios in Lisbon](https://justadesignlist.com/city/lisbon/interactive-digital) (8), [8 graphic design studios in Lisbon](https://justadesignlist.com/city/lisbon/graphic-design) (8)
 
 - [Clay](https://justadesignlist.com/studio/clay) — San Francisco, New York, Austin, Denver, Lisbon, Belgrade, USA, Portugal, Serbia
 - [Desisto](https://justadesignlist.com/studio/desisto) — Lisbon, Portugal

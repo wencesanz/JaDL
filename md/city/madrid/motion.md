@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Madrid · Just a Design List"
-description: "9 independent studios working in motion in Madrid, from the Just a Design List index."
+title: "9 motion design studios in Madrid"
+description: "9 independent motion studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/madrid/motion"
 ---
 
@@ -10,7 +10,7 @@ City · Motion
 
 # Motion in Madrid
 
-9 independent studios working in motion in Madrid, from the Just a Design List index.
+9 independent motion studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [FAAADE](https://justadesignlist.com/studio/faaade) — Madrid, Spain

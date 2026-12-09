@@ -219,6 +219,8 @@
     var results = React.useMemo(function () { return searchStudios(q); }, [q]);
     var shown = results.slice(0, 8);
     React.useEffect(function () { setActive(0); }, [q]);
+    // Analytics: header searches, and the ones that find nothing.
+    React.useEffect(function () { if (q && window.jadlTrackSearch) window.jadlTrackSearch(q, results.length, "header"); }, [q, results.length]);
     if (!open) return null;
     var close = function () { setOpen(false); setQ(""); if (back.current && back.current.focus) back.current.focus(); };
     var goStudio = function (s) { close(); window.jadlNavigate("/studio/" + (window.studioSlug ? window.studioSlug(s) : slugify(s.name))); };

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Macau · Just a Design List"
-description: "1 independent design studio based in Macau, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Macau: Branding, Graphic Design & more"
+description: "1 independent design studio in Macau, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/macau"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Macau
 
-1 independent design studio based in Macau, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Macau, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Indego design](https://justadesignlist.com/studio/indego-design) — Macau, China
 

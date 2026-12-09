@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in New York · Just a Design List"
-description: "97 independent studios working in graphic design in New York, from the Just a Design List index."
+title: "97 graphic design studios in New York"
+description: "97 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in New York
 
-97 independent studios working in graphic design in New York, from the Just a Design List index.
+97 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA

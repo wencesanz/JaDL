@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Offenbach am Main · Just a Design List"
-description: "1 independent design studio based in Offenbach am Main, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Offenbach am Main: Graphic Design"
+description: "1 independent design studio in Offenbach am Main, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/offenbach-am-main"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Offenbach am Main
 
-1 independent design studio based in Offenbach am Main, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Offenbach am Main, hand-picked: graphic design. Each with a link to its website and work.
 
 - [Laucke Siebein](https://justadesignlist.com/studio/laucke-siebein) — Amsterdam, Offenbach am Main, The Netherlands, Germany
 

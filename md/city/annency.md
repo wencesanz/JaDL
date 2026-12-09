@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Annency · Just a Design List"
-description: "1 independent design studio based in Annency, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Annency: Branding, Packaging"
+description: "1 independent design studio in Annency, hand-picked: branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/annency"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Annency
 
-1 independent design studio based in Annency, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Annency, hand-picked: branding and packaging. Each with a link to its website and work.
 
 - [bleucoeur studio](https://justadesignlist.com/studio/bleucoeur-studio) — Annency, France
 

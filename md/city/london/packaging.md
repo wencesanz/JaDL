@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in London · Just a Design List"
-description: "51 independent studios working in packaging in London, from the Just a Design List index."
+title: "51 packaging design studios in London"
+description: "51 independent packaging studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in London
 
-51 independent studios working in packaging in London, from the Just a Design List index.
+51 independent packaging studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England

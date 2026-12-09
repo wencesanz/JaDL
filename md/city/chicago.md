@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Chicago · Just a Design List"
-description: "13 independent design studios based in Chicago, from the Just a Design List index. Browse by discipline."
+title: "13 design studios in Chicago: Branding, Packaging & more"
+description: "13 independent design studios in Chicago, hand-picked: branding, packaging and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/chicago"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Chicago
 
-13 independent design studios based in Chicago, from the Just a Design List index. Browse by discipline.
+13 independent design studios in Chicago, hand-picked: branding, packaging and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Chicago](https://justadesignlist.com/city/chicago/branding) (11), [Packaging design studios in Chicago](https://justadesignlist.com/city/chicago/packaging) (5)
+By discipline: [11 branding design studios in Chicago](https://justadesignlist.com/city/chicago/branding) (11), [5 packaging design studios in Chicago](https://justadesignlist.com/city/chicago/packaging) (5)
 
 - [50,000feet](https://justadesignlist.com/studio/50-000feet) — Chicago, New York, USA
 - [Aperitif](https://justadesignlist.com/studio/aperitif) — Chicago, USA

@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Belgium · Just a Design List"
-description: "5 independent studios working in typography in Belgium, from the Just a Design List index."
+title: "5 typography design studios in Belgium"
+description: "5 independent typography studios in Belgium, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/belgium/typography"
 ---
 
@@ -10,7 +10,7 @@ Country · Typography
 
 # Typography in Belgium
 
-5 independent studios working in typography in Belgium, from the Just a Design List index.
+5 independent typography studios in Belgium, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Coast](https://justadesignlist.com/studio/coast) — Brussels, Belgium

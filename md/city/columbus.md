@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Columbus · Just a Design List"
-description: "2 independent design studios based in Columbus, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Columbus: Branding, Interactive/Digital & more"
+description: "2 independent design studios in Columbus, hand-picked: branding, interactive/digital and advertising/campaigns. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/columbus"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Columbus
 
-2 independent design studios based in Columbus, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Columbus, hand-picked: branding, interactive/digital and advertising/campaigns. Each with a link to its website and work.
 
 - [Nihilo](https://justadesignlist.com/studio/nihilo) — Columbus, USA
 - [Studio Freight](https://justadesignlist.com/studio/studio-freight) — Columbus, USA

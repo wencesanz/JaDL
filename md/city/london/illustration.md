@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in London · Just a Design List"
-description: "14 independent studios working in illustration in London, from the Just a Design List index."
+title: "14 illustration design studios in London"
+description: "14 independent illustration studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/illustration"
 ---
 
@@ -10,7 +10,7 @@ City · Illustration
 
 # Illustration in London
 
-14 independent studios working in illustration in London, from the Just a Design List index.
+14 independent illustration studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Crown Creative](https://justadesignlist.com/studio/crown-creative) — New York, London, Belfast, USA, England, Northern Ireland
 - [Duzi Studio](https://justadesignlist.com/studio/duzi-studio) — London, England

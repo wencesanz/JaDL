@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Montreuil · Just a Design List"
-description: "1 independent design studio based in Montreuil, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Montreuil: Graphic Design, Interactive/Digital"
+description: "1 independent design studio in Montreuil, hand-picked: graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/montreuil"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Montreuil
 
-1 independent design studio based in Montreuil, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Montreuil, hand-picked: graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Studio Fables](https://justadesignlist.com/studio/studio-fables) — Montreuil, France
 

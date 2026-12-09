@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Canada · Just a Design List"
-description: "7 independent studios working in typography in Canada, from the Just a Design List index."
+title: "7 typography design studios in Canada"
+description: "7 independent typography studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/typography"
 ---
 
@@ -10,7 +10,7 @@ Country · Typography
 
 # Typography in Canada
 
-7 independent studios working in typography in Canada, from the Just a Design List index.
+7 independent typography studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Emi Takahashi](https://justadesignlist.com/studio/emi-takahashi) — Montreal, Canada

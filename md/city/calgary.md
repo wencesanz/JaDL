@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Calgary · Just a Design List"
-description: "1 independent design studio based in Calgary, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Calgary: Branding"
+description: "1 independent design studio in Calgary, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/calgary"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Calgary
 
-1 independent design studio based in Calgary, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Calgary, hand-picked: branding. Each with a link to its website and work.
 
 - [Daughter](https://justadesignlist.com/studio/daughter) — Calgary, Canada
 

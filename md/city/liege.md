@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Liege · Just a Design List"
-description: "1 independent design studio based in Liege, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Liege: Branding, Interactive/Digital"
+description: "1 independent design studio in Liege, hand-picked: branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/liege"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Liege
 
-1 independent design studio based in Liege, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Liege, hand-picked: branding and interactive/digital. Each with a link to its website and work.
 
 - [F/SPEE](https://justadesignlist.com/studio/f-spee) — Liege, Belgium
 

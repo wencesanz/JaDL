@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Finland · Just a Design List"
-description: "6 independent studios working in motion in Finland, from the Just a Design List index."
+title: "6 motion design studios in Finland"
+description: "6 independent motion studios in Finland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/finland/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in Finland
 
-6 independent studios working in motion in Finland, from the Just a Design List index.
+6 independent motion studios in Finland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [20/20](https://justadesignlist.com/studio/20-20) — Helsinki, Finland
 - [Alvan](https://justadesignlist.com/studio/alvan) — Helsinki, Finland

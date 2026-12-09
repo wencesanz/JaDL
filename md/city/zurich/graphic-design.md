@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Zurich · Just a Design List"
-description: "18 independent studios working in graphic design in Zurich, from the Just a Design List index."
+title: "18 graphic design studios in Zurich"
+description: "18 independent graphic design studios in Zurich, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/zurich/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Zurich
 
-18 independent studios working in graphic design in Zurich, from the Just a Design List index.
+18 independent graphic design studios in Zurich, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
 - [Atelier Maève](https://justadesignlist.com/studio/atelier-maeve) — Zurich, Switzerland

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Firenze · Just a Design List"
-description: "2 independent design studios based in Firenze, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Firenze: Branding, Interactive/Digital & more"
+description: "2 independent design studios in Firenze, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/firenze"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Firenze
 
-2 independent design studios based in Firenze, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Firenze, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [Auge Design](https://justadesignlist.com/studio/auge-design) — Firenze, Italy
 - [Weird Studio](https://justadesignlist.com/studio/weird-studio) — Firenze, Italy

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Springfield · Just a Design List"
-description: "1 independent design studio based in Springfield, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Springfield: Branding, Graphic Design & more"
+description: "1 independent design studio in Springfield, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/springfield"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Springfield
 
-1 independent design studio based in Springfield, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Springfield, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [All True](https://justadesignlist.com/studio/all-true) — Springfield, USA
 

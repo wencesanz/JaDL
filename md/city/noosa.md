@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Noosa · Just a Design List"
-description: "1 independent design studio based in Noosa, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Noosa: Branding, Interactive/Digital & more"
+description: "1 independent design studio in Noosa, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/noosa"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Noosa
 
-1 independent design studio based in Noosa, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Noosa, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work.
 
 - [SouthSouthWest](https://justadesignlist.com/studio/southsouthwest) — Melbourne, Noosa, Australia
 

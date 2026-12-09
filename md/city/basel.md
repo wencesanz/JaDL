@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Basel · Just a Design List"
-description: "5 independent design studios based in Basel, from the Just a Design List index. Browse by discipline."
+title: "5 design studios in Basel: Graphic Design, Branding & more"
+description: "5 independent design studios in Basel, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/basel"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Basel
 
-5 independent design studios based in Basel, from the Just a Design List index. Browse by discipline.
+5 independent design studios in Basel, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in Basel](https://justadesignlist.com/city/basel/graphic-design) (5)
+By discipline: [5 graphic design studios in Basel](https://justadesignlist.com/city/basel/graphic-design) (5)
 
 - [Claudiabasel](https://justadesignlist.com/studio/claudiabasel) — Basel, Switzerland
 - [Début Début](https://justadesignlist.com/studio/debut-debut) — Basel, Switzerland

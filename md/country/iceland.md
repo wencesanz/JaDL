@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Iceland · Just a Design List"
-description: "2 independent design studios and practices based in Iceland. A curated index — browse by city and discipline."
+title: "2 design studios in Iceland: Branding, Interactive/Digital & more"
+description: "2 independent design studios in Iceland, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/iceland"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Iceland
 
-2 independent design studios and practices based in Iceland. A curated index — browse by city and discipline.
+2 independent design studios in Iceland, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work.
 
 - [Studio Studio](https://justadesignlist.com/studio/studio-studio) — Reykjavik, Iceland
 - [Thank You](https://justadesignlist.com/studio/thank-you) — Reykjavik, Copenhagen, San Francisco, Iceland, Denmark, USA

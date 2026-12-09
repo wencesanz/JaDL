@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bordeaux · Just a Design List"
-description: "4 independent design studios based in Bordeaux, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Bordeaux: Branding, Interactive/Digital & more"
+description: "4 independent design studios in Bordeaux, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bordeaux"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Bordeaux
 
-4 independent design studios based in Bordeaux, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Bordeaux, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [adaaap](https://justadesignlist.com/studio/adaaap) — Bordeaux, France
 - [Chris Biron](https://justadesignlist.com/studio/chris-biron) — Bordeaux, France

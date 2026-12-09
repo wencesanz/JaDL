@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Valencia · Just a Design List"
-description: "10 independent studios working in graphic design in Valencia, from the Just a Design List index."
+title: "10 graphic design studios in Valencia"
+description: "10 independent graphic design studios in Valencia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/valencia/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Valencia
 
-10 independent studios working in graphic design in Valencia, from the Just a Design List index.
+10 independent graphic design studios in Valencia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Carles Rodrigo](https://justadesignlist.com/studio/carles-rodrigo) — Valencia, Spain
 - [Ciprian Bădălan](https://justadesignlist.com/studio/ciprian-badalan) — Valencia, Spain

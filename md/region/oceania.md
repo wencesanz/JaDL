@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Oceania · Just a Design List"
-description: "96 independent design studios and designers based in Oceania, from the Just a Design List index. Browse by country, city and discipline."
+title: "96 design studios in Oceania: Branding, Interactive/Digital & more"
+description: "96 independent design studios in Oceania, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/oceania"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Oceania
 
-96 independent design studios and designers based in Oceania, from the Just a Design List index. Browse by country, city and discipline.
+96 independent design studios in Oceania, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia

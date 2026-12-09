@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Milan · Just a Design List"
-description: "8 independent studios working in packaging in Milan, from the Just a Design List index."
+title: "8 packaging design studios in Milan"
+description: "8 independent packaging studios in Milan, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/milan/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Milan
 
-8 independent studios working in packaging in Milan, from the Just a Design List index.
+8 independent packaging studios in Milan, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Eremo](https://justadesignlist.com/studio/eremo) — Milan, Italy

@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Stockholm · Just a Design List"
-description: "5 independent studios working in typography in Stockholm, from the Just a Design List index."
+title: "5 typography design studios in Stockholm"
+description: "5 independent typography studios in Stockholm, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/stockholm/typography"
 ---
 
@@ -10,7 +10,7 @@ City · Typography
 
 # Typography in Stockholm
 
-5 independent studios working in typography in Stockholm, from the Just a Design List index.
+5 independent typography studios in Stockholm, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bloom Type](https://justadesignlist.com/studio/bloom-type) — Stockholm, Sweden
 - [Gärde Design](https://justadesignlist.com/studio/garde-design) — Stockholm, Sweden

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in the Nordic countries · Just a Design List"
-description: "111 independent design studios and designers based in the Nordic countries, from the Just a Design List index. Browse by country, city and discipline."
+title: "111 design studios in the Nordic countries: Branding, Interactive/Digital & more"
+description: "111 independent design studios in the Nordic countries, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/nordics"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Nordics
 
-111 independent design studios and designers based in the Nordic countries, from the Just a Design List index. Browse by country, city and discipline.
+111 independent design studios in the Nordic countries, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [20/20](https://justadesignlist.com/studio/20-20) — Helsinki, Finland

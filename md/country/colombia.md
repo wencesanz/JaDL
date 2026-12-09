@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Colombia · Just a Design List"
-description: "2 independent design studios and practices based in Colombia. A curated index — browse by city and discipline."
+title: "2 design studios in Colombia: Branding, Packaging & more"
+description: "2 independent design studios in Colombia, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/colombia"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Colombia
 
-2 independent design studios and practices based in Colombia. A curated index — browse by city and discipline.
+2 independent design studios in Colombia, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
 - [781studio](https://justadesignlist.com/studio/781studio) — Medellin, Colombia
 - [Siegenthaler & Co.](https://justadesignlist.com/studio/siegenthaler-and-co) — Bogotá, Colombia

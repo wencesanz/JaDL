@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Exeter · Just a Design List"
-description: "2 independent design studios based in Exeter, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Exeter: Branding, Advertising/Campaigns & more"
+description: "2 independent design studios in Exeter, hand-picked: branding, advertising/campaigns and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/exeter"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Exeter
 
-2 independent design studios based in Exeter, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Exeter, hand-picked: branding, advertising/campaigns and illustration. Each with a link to its website and work.
 
 - [Believe In](https://justadesignlist.com/studio/believe-in) — Exeter, Mono, England, Canada
 - [Hambly/Freeman](https://justadesignlist.com/studio/hambly-freeman) — Exeter, England

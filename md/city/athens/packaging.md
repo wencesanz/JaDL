@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Athens · Just a Design List"
-description: "6 independent studios working in packaging in Athens, from the Just a Design List index."
+title: "6 packaging design studios in Athens"
+description: "6 independent packaging studios in Athens, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/athens/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Athens
 
-6 independent studios working in packaging in Athens, from the Just a Design List index.
+6 independent packaging studios in Athens, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Another Practice](https://justadesignlist.com/studio/another-practice) — Athens, Greece

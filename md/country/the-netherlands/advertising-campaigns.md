@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in The Netherlands · Just a Design List"
-description: "5 independent studios working in advertising/campaigns in The Netherlands, from the Just a Design List index."
+title: "5 advertising/campaigns design studios in The Netherlands"
+description: "5 independent advertising/campaigns studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/the-netherlands/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in The Netherlands
 
-5 independent studios working in advertising/campaigns in The Netherlands, from the Just a Design List index.
+5 independent advertising/campaigns studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Adoratorio Studio](https://justadesignlist.com/studio/adoratorio-studio) — Brescia, Amsterdam, Italy, The Netherlands
 - [From Form](https://justadesignlist.com/studio/from-form) — Rotterdam, The Netherlands

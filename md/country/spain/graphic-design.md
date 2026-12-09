@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Spain · Just a Design List"
-description: "145 independent studios working in graphic design in Spain, from the Just a Design List index."
+title: "145 graphic design studios in Spain"
+description: "145 independent graphic design studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/spain/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Spain
 
-145 independent studios working in graphic design in Spain, from the Just a Design List index.
+145 independent graphic design studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain

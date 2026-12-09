@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Cádiz · Just a Design List"
-description: "2 independent design studios based in Cádiz, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Cádiz: Graphic Design, Branding & more"
+description: "2 independent design studios in Cádiz, hand-picked: graphic design, branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/cadiz"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Cádiz
 
-2 independent design studios based in Cádiz, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Cádiz, hand-picked: graphic design, branding and packaging. Each with a link to its website and work.
 
 - [Errea](https://justadesignlist.com/studio/errea) — Pamplona, Cádiz, Madrid, Spain
 - [Ideólogo](https://justadesignlist.com/studio/ideologo) — Cádiz, Spain

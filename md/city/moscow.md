@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Moscow · Just a Design List"
-description: "2 independent design studios based in Moscow, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Moscow: Branding, Interactive/Digital & more"
+description: "2 independent design studios in Moscow, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/moscow"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Moscow
 
-2 independent design studios based in Moscow, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Moscow, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [Overline](https://justadesignlist.com/studio/overline) — Moscow, USA
 - [VOSK](https://justadesignlist.com/studio/vosk) — Moscow, Russia

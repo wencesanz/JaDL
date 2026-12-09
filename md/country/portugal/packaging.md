@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Portugal · Just a Design List"
-description: "5 independent studios working in packaging in Portugal, from the Just a Design List index."
+title: "5 packaging design studios in Portugal"
+description: "5 independent packaging studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/portugal/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Portugal
 
-5 independent studios working in packaging in Portugal, from the Just a Design List index.
+5 independent packaging studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [Elisabeth Kiviorg](https://justadesignlist.com/studio/elisabeth-kiviorg) — Lisbon, Portugal

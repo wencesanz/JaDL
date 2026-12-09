@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Stockholm · Just a Design List"
-description: "18 independent studios working in graphic design in Stockholm, from the Just a Design List index."
+title: "18 graphic design studios in Stockholm"
+description: "18 independent graphic design studios in Stockholm, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/stockholm/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Stockholm
 
-18 independent studios working in graphic design in Stockholm, from the Just a Design List index.
+18 independent graphic design studios in Stockholm, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [25AH](https://justadesignlist.com/studio/25ah) — Stockholm, Sweden
 - [Ateljé Altmann](https://justadesignlist.com/studio/atelje-altmann) — Stockholm, Sweden

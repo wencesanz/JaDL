@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Italy · Just a Design List"
-description: "6 independent studios working in typography in Italy, from the Just a Design List index."
+title: "6 typography design studios in Italy"
+description: "6 independent typography studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/italy/typography"
 ---
 
@@ -10,7 +10,7 @@ Country · Typography
 
 # Typography in Italy
 
-6 independent studios working in typography in Italy, from the Just a Design List index.
+6 independent typography studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Brando Corradini](https://justadesignlist.com/studio/brando-corradini) — Rome, Italy
 - [Due Studio](https://justadesignlist.com/studio/due-studio) — Perugia, Italy

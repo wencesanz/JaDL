@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Australia · Just a Design List"
-description: "83 independent studios working in branding in Australia, from the Just a Design List index."
+title: "83 branding design studios in Australia"
+description: "83 independent branding studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/australia/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Australia
 
-83 independent studios working in branding in Australia, from the Just a Design List index.
+83 independent branding studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia

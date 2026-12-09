@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Dallas · Just a Design List"
-description: "1 independent design studio based in Dallas, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Dallas: Advertising/Campaigns, Branding & more"
+description: "1 independent design studio in Dallas, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/dallas"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Dallas
 
-1 independent design studio based in Dallas, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Dallas, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work.
 
 - [Tractorbeam](https://justadesignlist.com/studio/tractorbeam) — Dallas, USA
 

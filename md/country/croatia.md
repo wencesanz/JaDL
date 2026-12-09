@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Croatia · Just a Design List"
-description: "3 independent design studios and practices based in Croatia. A curated index — browse by city and discipline."
+title: "3 design studios in Croatia: Branding, Graphic Design & more"
+description: "3 independent design studios in Croatia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/croatia"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Croatia
 
-3 independent design studios and practices based in Croatia. A curated index — browse by city and discipline.
+3 independent design studios in Croatia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Beton](https://justadesignlist.com/studio/beton) — Zagreb, Croatia
 - [Studio Size](https://justadesignlist.com/studio/studio-size) — Zagreb, Croatia

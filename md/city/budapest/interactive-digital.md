@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Budapest · Just a Design List"
-description: "5 independent studios working in interactive/digital in Budapest, from the Just a Design List index."
+title: "5 interactive/digital design studios in Budapest"
+description: "5 independent interactive/digital studios in Budapest, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/budapest/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Budapest
 
-5 independent studios working in interactive/digital in Budapest, from the Just a Design List index.
+5 independent interactive/digital studios in Budapest, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Classmate Studio](https://justadesignlist.com/studio/classmate-studio) — Helsinki, Budapest, Glasgow, Finland, Hungary, Scotland
 - [Comet](https://justadesignlist.com/studio/comet) — Budapest, Hungary

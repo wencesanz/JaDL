@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Scotland · Just a Design List"
-description: "9 independent studios working in graphic design in Scotland, from the Just a Design List index."
+title: "9 graphic design studios in Scotland"
+description: "9 independent graphic design studios in Scotland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/scotland/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Scotland
 
-9 independent studios working in graphic design in Scotland, from the Just a Design List index.
+9 independent graphic design studios in Scotland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Covers](https://justadesignlist.com/studio/covers) — Edinburgh, Scotland
 - [O Street](https://justadesignlist.com/studio/o-street) — Glasgow, Scotland

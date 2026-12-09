@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in Melbourne · Just a Design List"
-description: "11 independent studios working in advertising/campaigns in Melbourne, from the Just a Design List index."
+title: "11 advertising/campaigns design studios in Melbourne"
+description: "11 independent advertising/campaigns studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/melbourne/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ City · Advertising/Campaigns
 
 # Advertising/Campaigns in Melbourne
 
-11 independent studios working in advertising/campaigns in Melbourne, from the Just a Design List index.
+11 independent advertising/campaigns studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [Atollon](https://justadesignlist.com/studio/atollon) — Melbourne, Australia

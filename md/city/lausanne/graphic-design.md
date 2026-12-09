@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Lausanne · Just a Design List"
-description: "5 independent studios working in graphic design in Lausanne, from the Just a Design List index."
+title: "5 graphic design studios in Lausanne"
+description: "5 independent graphic design studios in Lausanne, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/lausanne/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Lausanne
 
-5 independent studios working in graphic design in Lausanne, from the Just a Design List index.
+5 independent graphic design studios in Lausanne, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Aris Zenone](https://justadesignlist.com/studio/aris-zenone) — Lausanne, Switzerland
 - [Balmer Hählen](https://justadesignlist.com/studio/balmer-hahlen) — Lausanne, Switzerland

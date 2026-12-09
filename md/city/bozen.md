@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bozen · Just a Design List"
-description: "1 independent design studio based in Bozen, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Bozen: Branding, Graphic Design & more"
+description: "1 independent design studio in Bozen, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bozen"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Bozen
 
-1 independent design studio based in Bozen, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Bozen, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Studio Mut](https://justadesignlist.com/studio/studio-mut) — Bozen, Italy
 

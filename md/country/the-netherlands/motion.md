@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in The Netherlands · Just a Design List"
-description: "12 independent studios working in motion in The Netherlands, from the Just a Design List index."
+title: "12 motion design studios in The Netherlands"
+description: "12 independent motion studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/the-netherlands/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in The Netherlands
 
-12 independent studios working in motion in The Netherlands, from the Just a Design List index.
+12 independent motion studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [Bruno Arizio](https://justadesignlist.com/studio/bruno-arizio) — Amsterdam, The Netherlands

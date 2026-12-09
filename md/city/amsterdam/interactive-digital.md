@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Amsterdam · Just a Design List"
-description: "27 independent studios working in interactive/digital in Amsterdam, from the Just a Design List index."
+title: "27 interactive/digital design studios in Amsterdam"
+description: "27 independent interactive/digital studios in Amsterdam, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/amsterdam/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Amsterdam
 
-27 independent studios working in interactive/digital in Amsterdam, from the Just a Design List index.
+27 independent interactive/digital studios in Amsterdam, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [Adoratorio Studio](https://justadesignlist.com/studio/adoratorio-studio) — Brescia, Amsterdam, Italy, The Netherlands

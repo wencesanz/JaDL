@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Barcelona · Just a Design List"
-description: "95 independent design studios based in Barcelona, from the Just a Design List index. Browse by discipline."
+title: "95 design studios in Barcelona: Branding, Graphic Design & more"
+description: "95 independent design studios in Barcelona, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/barcelona"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Barcelona
 
-95 independent design studios based in Barcelona, from the Just a Design List index. Browse by discipline.
+95 independent design studios in Barcelona, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Barcelona](https://justadesignlist.com/city/barcelona/branding) (74), [Graphic Design studios in Barcelona](https://justadesignlist.com/city/barcelona/graphic-design) (68), [Packaging design studios in Barcelona](https://justadesignlist.com/city/barcelona/packaging) (38), [Interactive/Digital design studios in Barcelona](https://justadesignlist.com/city/barcelona/interactive-digital) (32), [Typography design studios in Barcelona](https://justadesignlist.com/city/barcelona/typography) (16), [Motion design studios in Barcelona](https://justadesignlist.com/city/barcelona/motion) (12), [Advertising/Campaigns design studios in Barcelona](https://justadesignlist.com/city/barcelona/advertising-campaigns) (8), [Illustration design studios in Barcelona](https://justadesignlist.com/city/barcelona/illustration) (5)
+By discipline: [74 branding design studios in Barcelona](https://justadesignlist.com/city/barcelona/branding) (74), [68 graphic design studios in Barcelona](https://justadesignlist.com/city/barcelona/graphic-design) (68), [38 packaging design studios in Barcelona](https://justadesignlist.com/city/barcelona/packaging) (38), [32 interactive/digital design studios in Barcelona](https://justadesignlist.com/city/barcelona/interactive-digital) (32), [16 typography design studios in Barcelona](https://justadesignlist.com/city/barcelona/typography) (16), [12 motion design studios in Barcelona](https://justadesignlist.com/city/barcelona/motion) (12), [8 advertising/campaigns design studios in Barcelona](https://justadesignlist.com/city/barcelona/advertising-campaigns) (8), [5 illustration design studios in Barcelona](https://justadesignlist.com/city/barcelona/illustration) (5)
 
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain
 - [Arnau Pi](https://justadesignlist.com/studio/arnau-pi) — Barcelona, Spain

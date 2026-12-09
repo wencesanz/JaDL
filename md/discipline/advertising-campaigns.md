@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios · Just a Design List"
-description: "144 independent studios and designers working in advertising/campaigns, collected in the Just a Design List index. Browse by country and city."
+title: "144 advertising/campaigns design studios worldwide, by city and country"
+description: "144 independent advertising/campaigns studios and designers from 27 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Advertising/Campaigns
 
-144 independent studios and designers working in advertising/campaigns, collected in the Just a Design List index. Browse by country and city.
+144 independent advertising/campaigns studios and designers from 27 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England

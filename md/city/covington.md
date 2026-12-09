@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Covington · Just a Design List"
-description: "1 independent design studio based in Covington, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Covington: Branding, Graphic Design & more"
+description: "1 independent design studio in Covington, hand-picked: branding, graphic design and typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/covington"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Covington
 
-1 independent design studio based in Covington, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Covington, hand-picked: branding, graphic design and typography. Each with a link to its website and work.
 
 - [Christopher A. Ritter](https://justadesignlist.com/studio/christopher-a-ritter) — Covington, USA
 

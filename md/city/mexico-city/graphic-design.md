@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Mexico City · Just a Design List"
-description: "7 independent studios working in graphic design in Mexico City, from the Just a Design List index."
+title: "7 graphic design studios in Mexico City"
+description: "7 independent graphic design studios in Mexico City, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/mexico-city/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Mexico City
 
-7 independent studios working in graphic design in Mexico City, from the Just a Design List index.
+7 independent graphic design studios in Mexico City, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 - [BonTemps](https://justadesignlist.com/studio/bontemps) — Mexico City, Mexico

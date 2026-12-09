@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Oslo · Just a Design List"
-description: "20 independent studios working in branding in Oslo, from the Just a Design List index."
+title: "20 branding design studios in Oslo"
+description: "20 independent branding studios in Oslo, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/oslo/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Oslo
 
-20 independent studios working in branding in Oslo, from the Just a Design List index.
+20 independent branding studios in Oslo, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Aino](https://justadesignlist.com/studio/aino) — Gothenburg, Oslo, Sweden, Norway
 - [Bakken & Baeck](https://justadesignlist.com/studio/bakken-and-baeck) — Oslo, Amsterdam, Bonn, London, Barcelona, Norway, The Netherlands, Germany, England, Spain

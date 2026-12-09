@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Copenhagen · Just a Design List"
-description: "34 independent design studios based in Copenhagen, from the Just a Design List index. Browse by discipline."
+title: "34 design studios in Copenhagen: Branding, Interactive/Digital & more"
+description: "34 independent design studios in Copenhagen, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/copenhagen"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Copenhagen
 
-34 independent design studios based in Copenhagen, from the Just a Design List index. Browse by discipline.
+34 independent design studios in Copenhagen, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/branding) (30), [Interactive/Digital design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/interactive-digital) (19), [Graphic Design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/graphic-design) (17), [Packaging design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/packaging) (7), [Motion design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/motion) (7)
+By discipline: [30 branding design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/branding) (30), [19 interactive/digital design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/interactive-digital) (19), [17 graphic design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/graphic-design) (17), [7 packaging design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/packaging) (7), [7 motion design studios in Copenhagen](https://justadesignlist.com/city/copenhagen/motion) (7)
 
 - [28K Studio](https://justadesignlist.com/studio/28k-studio) — Copenhagen, Denmark
 - [All the Way to Paris](https://justadesignlist.com/studio/all-the-way-to-paris) — Copenhagen, Denmark

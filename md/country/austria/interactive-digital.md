@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Austria · Just a Design List"
-description: "12 independent studios working in interactive/digital in Austria, from the Just a Design List index."
+title: "12 interactive/digital design studios in Austria"
+description: "12 independent interactive/digital studios in Austria, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/austria/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Austria
 
-12 independent studios working in interactive/digital in Austria, from the Just a Design List index.
+12 independent interactive/digital studios in Austria, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Acute](https://justadesignlist.com/studio/acute) — Vienna, Austria
 - [Diemling](https://justadesignlist.com/studio/diemling) — Graz, Austria

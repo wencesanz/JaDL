@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Denmark · Just a Design List"
-description: "8 independent studios working in motion in Denmark, from the Just a Design List index."
+title: "8 motion design studios in Denmark"
+description: "8 independent motion studios in Denmark, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/denmark/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in Denmark
 
-8 independent studios working in motion in Denmark, from the Just a Design List index.
+8 independent motion studios in Denmark, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Astrae Studio](https://justadesignlist.com/studio/astrae-studio) — Copenhagen, Denmark
 - [Bold](https://justadesignlist.com/studio/bold) — Stockholm, Copenhagen, Oslo, Sweden, Denmark, Norway

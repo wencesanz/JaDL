@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Albuquerque · Just a Design List"
-description: "1 independent design studio based in Albuquerque, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Albuquerque: Branding, Packaging"
+description: "1 independent design studio in Albuquerque, hand-picked: branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/albuquerque"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Albuquerque
 
-1 independent design studio based in Albuquerque, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Albuquerque, hand-picked: branding and packaging. Each with a link to its website and work.
 
 - [Qué Cálido](https://justadesignlist.com/studio/que-calido) — Colegiales, Albuquerque, Argentina, USA
 

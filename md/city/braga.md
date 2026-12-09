@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Braga · Just a Design List"
-description: "1 independent design studio based in Braga, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Braga: Branding, Graphic Design & more"
+description: "1 independent design studio in Braga, hand-picked: branding, graphic design and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/braga"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Braga
 
-1 independent design studio based in Braga, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Braga, hand-picked: branding, graphic design and illustration. Each with a link to its website and work.
 
 - [Onda Studio](https://justadesignlist.com/studio/onda-studio) — Braga, Portugal
 

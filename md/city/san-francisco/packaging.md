@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in San Francisco · Just a Design List"
-description: "14 independent studios working in packaging in San Francisco, from the Just a Design List index."
+title: "14 packaging design studios in San Francisco"
+description: "14 independent packaging studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/san-francisco/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in San Francisco
 
-14 independent studios working in packaging in San Francisco, from the Just a Design List index.
+14 independent packaging studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA

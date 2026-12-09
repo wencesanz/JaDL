@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Prague · Just a Design List"
-description: "6 independent design studios based in Prague, from the Just a Design List index. Browse by discipline."
+title: "6 design studios in Prague: Graphic Design, Branding & more"
+description: "6 independent design studios in Prague, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/prague"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Prague
 
-6 independent design studios based in Prague, from the Just a Design List index. Browse by discipline.
+6 independent design studios in Prague, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in Prague](https://justadesignlist.com/city/prague/graphic-design) (5)
+By discipline: [5 graphic design studios in Prague](https://justadesignlist.com/city/prague/graphic-design) (5)
 
 - [Ashfall Studio](https://justadesignlist.com/studio/ashfall-studio) — Prague, Czech Republic
 - [Humbleteam](https://justadesignlist.com/studio/humbleteam) — Prague, Czech Republic

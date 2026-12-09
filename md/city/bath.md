@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bath · Just a Design List"
-description: "2 independent design studios based in Bath, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Bath: Interactive/Digital, Branding & more"
+description: "2 independent design studios in Bath, hand-picked: interactive/digital, branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bath"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Bath
 
-2 independent design studios based in Bath, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Bath, hand-picked: interactive/digital, branding and graphic design. Each with a link to its website and work.
 
 - [Construct London](https://justadesignlist.com/studio/construct-london) — London, Bath, England
 - [International Magic](https://justadesignlist.com/studio/international-magic) — Bath, Munich, England, Germany

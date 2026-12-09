@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Nottingham · Just a Design List"
-description: "1 independent design studio based in Nottingham, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Nottingham: Branding, Graphic Design & more"
+description: "1 independent design studio in Nottingham, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/nottingham"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Nottingham
 
-1 independent design studio based in Nottingham, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Nottingham, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Isaac Powell](https://justadesignlist.com/studio/isaac-powell) — Nottingham, England
 

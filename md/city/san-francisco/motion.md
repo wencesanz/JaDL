@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in San Francisco · Just a Design List"
-description: "8 independent studios working in motion in San Francisco, from the Just a Design List index."
+title: "8 motion design studios in San Francisco"
+description: "8 independent motion studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/san-francisco/motion"
 ---
 
@@ -10,7 +10,7 @@ City · Motion
 
 # Motion in San Francisco
 
-8 independent studios working in motion in San Francisco, from the Just a Design List index.
+8 independent motion studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA
 - [Filter](https://justadesignlist.com/studio/filter) — San Francisco, New York, USA

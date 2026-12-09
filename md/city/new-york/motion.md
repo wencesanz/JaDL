@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in New York · Just a Design List"
-description: "29 independent studios working in motion in New York, from the Just a Design List index."
+title: "29 motion design studios in New York"
+description: "29 independent motion studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/motion"
 ---
 
@@ -10,7 +10,7 @@ City · Motion
 
 # Motion in New York
 
-29 independent studios working in motion in New York, from the Just a Design List index.
+29 independent motion studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA

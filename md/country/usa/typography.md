@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in USA · Just a Design List"
-description: "50 independent studios working in typography in USA, from the Just a Design List index."
+title: "50 typography design studios in USA"
+description: "50 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/typography"
 ---
 
@@ -10,7 +10,7 @@ Country · Typography
 
 # Typography in USA
 
-50 independent studios working in typography in USA, from the Just a Design List index.
+50 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA

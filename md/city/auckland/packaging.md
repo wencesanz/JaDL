@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Auckland · Just a Design List"
-description: "6 independent studios working in packaging in Auckland, from the Just a Design List index."
+title: "6 packaging design studios in Auckland"
+description: "6 independent packaging studios in Auckland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/auckland/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Auckland
 
-6 independent studios working in packaging in Auckland, from the Just a Design List index.
+6 independent packaging studios in Auckland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [Heart](https://justadesignlist.com/studio/heart) — Auckland, New Zealand

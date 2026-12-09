@@ -353,7 +353,7 @@ function setMeta(route) {
     jsonld = [breadcrumbLd([["Home", SITE_BASE + "/"], [lp, url]])];
   } else if (route.view === "collection") {
     const studios = route.sub && window.collComboStudios ? window.collComboStudios(route.kind, route.value, route.sub) : window.collStudiosFor ? window.collStudiosFor(route.kind, route.value) : [];
-    const c = route.sub && window.collComboCopy ? window.collComboCopy(route.kind, route.value, route.sub, studios.length) : window.collCopy ? window.collCopy(route.kind, route.value, studios.length) : {
+    const c = route.sub && window.collComboCopy ? window.collComboCopy(route.kind, route.value, route.sub, studios.length) : window.collCopy ? window.collCopy(route.kind, route.value, studios.length, studios) : {
       title,
       desc
     };
@@ -458,6 +458,7 @@ function App() {
       if (!window.pickRandomStudio) return;
       const currentName = route.view === "studio" ? route.name : null;
       const s = window.pickRandomStudio(currentName);
+      if (s && window.jadlTrack) window.jadlTrack("random_studio", { random_location: "keyboard" });
       if (s) go("studio", {
         name: s.name
       });

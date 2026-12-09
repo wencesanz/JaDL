@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Castellon · Just a Design List"
-description: "1 independent design studio based in Castellon, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Castellon: Branding, Graphic Design"
+description: "1 independent design studio in Castellon, hand-picked: branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/castellon"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Castellon
 
-1 independent design studio based in Castellon, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Castellon, hand-picked: branding and graphic design. Each with a link to its website and work.
 
 - [VXLAB](https://justadesignlist.com/studio/vxlab) — Castellon, Spain
 

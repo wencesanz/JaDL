@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Toronto · Just a Design List"
-description: "6 independent studios working in packaging in Toronto, from the Just a Design List index."
+title: "6 packaging design studios in Toronto"
+description: "6 independent packaging studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/toronto/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Toronto
 
-6 independent studios working in packaging in Toronto, from the Just a Design List index.
+6 independent packaging studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Concrete](https://justadesignlist.com/studio/concrete) — Toronto, Canada
 - [Fook](https://justadesignlist.com/studio/fook) — Toronto, Canada

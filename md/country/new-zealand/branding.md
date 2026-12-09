@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in New Zealand · Just a Design List"
-description: "16 independent studios working in branding in New Zealand, from the Just a Design List index."
+title: "16 branding design studios in New Zealand"
+description: "16 independent branding studios in New Zealand, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/new-zealand/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in New Zealand
 
-16 independent studios working in branding in New Zealand, from the Just a Design List index.
+16 independent branding studios in New Zealand, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [Field of Play](https://justadesignlist.com/studio/field-of-play) — Sydney, Whangārei, Australia, New Zealand

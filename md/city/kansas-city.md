@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Kansas City · Just a Design List"
-description: "2 independent design studios based in Kansas City, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Kansas City: Branding, Graphic Design & more"
+description: "2 independent design studios in Kansas City, hand-picked: branding, graphic design and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/kansas-city"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Kansas City
 
-2 independent design studios based in Kansas City, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Kansas City, hand-picked: branding, graphic design and illustration. Each with a link to its website and work.
 
 - [Carpenter Collective](https://justadesignlist.com/studio/carpenter-collective) — Kansas City, USA
 - [Jekyll](https://justadesignlist.com/studio/jekyll) — Kansas City, USA

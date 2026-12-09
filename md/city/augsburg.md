@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Augsburg · Just a Design List"
-description: "1 independent design studio based in Augsburg, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Augsburg: Graphic Design, Illustration & more"
+description: "1 independent design studio in Augsburg, hand-picked: graphic design, illustration and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/augsburg"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Augsburg
 
-1 independent design studio based in Augsburg, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Augsburg, hand-picked: graphic design, illustration and motion. Each with a link to its website and work.
 
 - [Sebastian Onufszak](https://justadesignlist.com/studio/sebastian-onufszak) — Augsburg, Germany
 

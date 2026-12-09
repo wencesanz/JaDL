@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Hamburg · Just a Design List"
-description: "11 independent studios working in graphic design in Hamburg, from the Just a Design List index."
+title: "11 graphic design studios in Hamburg"
+description: "11 independent graphic design studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hamburg/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Hamburg
 
-11 independent studios working in graphic design in Hamburg, from the Just a Design List index.
+11 independent graphic design studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany
 - [EIGA](https://justadesignlist.com/studio/eiga) — Hamburg, Germany

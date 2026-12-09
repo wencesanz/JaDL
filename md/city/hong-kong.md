@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Hong Kong · Just a Design List"
-description: "7 independent design studios based in Hong Kong, from the Just a Design List index. Browse by discipline."
+title: "7 design studios in Hong Kong: Branding, Packaging & more"
+description: "7 independent design studios in Hong Kong, hand-picked: branding, packaging and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hong-kong"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Hong Kong
 
-7 independent design studios based in Hong Kong, from the Just a Design List index. Browse by discipline.
+7 independent design studios in Hong Kong, hand-picked: branding, packaging and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Hong Kong](https://justadesignlist.com/city/hong-kong/branding) (7), [Packaging design studios in Hong Kong](https://justadesignlist.com/city/hong-kong/packaging) (5)
+By discipline: [7 branding design studios in Hong Kong](https://justadesignlist.com/city/hong-kong/branding) (7), [5 packaging design studios in Hong Kong](https://justadesignlist.com/city/hong-kong/packaging) (5)
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [alonglongtime](https://justadesignlist.com/studio/alonglongtime) — Hong Kong, China

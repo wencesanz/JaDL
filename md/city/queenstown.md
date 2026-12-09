@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Queenstown · Just a Design List"
-description: "2 independent design studios based in Queenstown, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Queenstown: Branding, Packaging"
+description: "2 independent design studios in Queenstown, hand-picked: branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/queenstown"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Queenstown
 
-2 independent design studios based in Queenstown, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Queenstown, hand-picked: branding and packaging. Each with a link to its website and work.
 
 - [For The People](https://justadesignlist.com/studio/for-the-people) — Sydney, Los Angeles, Queenstown, Fremantle, Australia, USA, New Zealand
 - [MAKEBARDO](https://justadesignlist.com/studio/makebardo) — Queenstown, New Zealand

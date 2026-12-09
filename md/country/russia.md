@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Russia · Just a Design List"
-description: "3 independent design studios and practices based in Russia. A curated index — browse by city and discipline."
+title: "3 design studios in Russia: Graphic Design, Branding & more"
+description: "3 independent design studios in Russia, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/russia"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Russia
 
-3 independent design studios and practices based in Russia. A curated index — browse by city and discipline.
+3 independent design studios in Russia, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
 - [Comence](https://justadesignlist.com/studio/comence) — St. Petersburg, Russia
 - [Facultative Works](https://justadesignlist.com/studio/facultative-works) — St. Petersburg, Russia

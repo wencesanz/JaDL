@@ -1,6 +1,6 @@
 ---
-title: "Design studios in St. Louis · Just a Design List"
-description: "1 independent design studio based in St. Louis, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in St. Louis: Advertising/Campaigns, Branding & more"
+description: "1 independent design studio in St. Louis, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/st-louis"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # St. Louis
 
-1 independent design studio based in St. Louis, from the Just a Design List index. Browse by discipline.
+1 independent design studio in St. Louis, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work.
 
 - [Kiku Obata & Company](https://justadesignlist.com/studio/kiku-obata-and-company) — St. Louis, London, USA, England
 

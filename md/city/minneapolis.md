@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Minneapolis · Just a Design List"
-description: "4 independent design studios based in Minneapolis, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Minneapolis: Branding, Packaging & more"
+description: "4 independent design studios in Minneapolis, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/minneapolis"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Minneapolis
 
-4 independent design studios based in Minneapolis, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Minneapolis, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
 - [Buddy-Buddy](https://justadesignlist.com/studio/buddy-buddy) — Minneapolis, USA
 - [Cina Associates](https://justadesignlist.com/studio/cina-associates) — Minneapolis, USA

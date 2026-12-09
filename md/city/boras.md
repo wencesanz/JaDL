@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Borås · Just a Design List"
-description: "1 independent design studio based in Borås, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Borås: Branding"
+description: "1 independent design studio in Borås, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/boras"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Borås
 
-1 independent design studio based in Borås, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Borås, hand-picked: branding. Each with a link to its website and work.
 
 - [superstudio](https://justadesignlist.com/studio/superstudio) — Borås, Stockholm, Gothenburg, Varberg, Sweden
 

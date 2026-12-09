@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Montreal · Just a Design List"
-description: "9 independent studios working in packaging in Montreal, from the Just a Design List index."
+title: "9 packaging design studios in Montreal"
+description: "9 independent packaging studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/montreal/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Montreal
 
-9 independent studios working in packaging in Montreal, from the Just a Design List index.
+9 independent packaging studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AWP](https://justadesignlist.com/studio/awp) — Montreal, Canada
 - [Caserne](https://justadesignlist.com/studio/caserne) — Montreal, Canada

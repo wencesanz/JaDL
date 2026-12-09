@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Czech Republic · Just a Design List"
-description: "6 independent design studios and practices based in Czech Republic. A curated index — browse by city and discipline."
+title: "6 design studios in Czech Republic: Graphic Design, Branding & more"
+description: "6 independent design studios in Czech Republic, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/czech-republic"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Czech Republic
 
-6 independent design studios and practices based in Czech Republic. A curated index — browse by city and discipline.
+6 independent design studios in Czech Republic, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in Czech Republic](https://justadesignlist.com/country/czech-republic/graphic-design) (5)
+By discipline: [5 graphic design studios in Czech Republic](https://justadesignlist.com/country/czech-republic/graphic-design) (5)
 
 - [Ashfall Studio](https://justadesignlist.com/studio/ashfall-studio) — Prague, Czech Republic
 - [Humbleteam](https://justadesignlist.com/studio/humbleteam) — Prague, Czech Republic

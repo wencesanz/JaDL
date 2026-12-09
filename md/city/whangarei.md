@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Whangārei · Just a Design List"
-description: "1 independent design studio based in Whangārei, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Whangārei: Branding, Graphic Design & more"
+description: "1 independent design studio in Whangārei, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/whangarei"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Whangārei
 
-1 independent design studio based in Whangārei, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Whangārei, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Field of Play](https://justadesignlist.com/studio/field-of-play) — Sydney, Whangārei, Australia, New Zealand
 

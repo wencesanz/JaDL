@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Lithuania · Just a Design List"
-description: "2 independent design studios and practices based in Lithuania. A curated index — browse by city and discipline."
+title: "2 design studios in Lithuania: Branding, Interactive/Digital & more"
+description: "2 independent design studios in Lithuania, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/lithuania"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Lithuania
 
-2 independent design studios and practices based in Lithuania. A curated index — browse by city and discipline.
+2 independent design studios in Lithuania, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [andstudio](https://justadesignlist.com/studio/andstudio) — Vilnius, Lithuania
 - [Praktika](https://justadesignlist.com/studio/praktika) — Kaunas, Lithuania

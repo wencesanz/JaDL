@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Pensacola · Just a Design List"
-description: "1 independent design studio based in Pensacola, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Pensacola: Branding, Interactive/Digital & more"
+description: "1 independent design studio in Pensacola, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/pensacola"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Pensacola
 
-1 independent design studio based in Pensacola, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Pensacola, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work.
 
 - [Jared Granger](https://justadesignlist.com/studio/jared-granger) — Pensacola, USA
 

@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in France · Just a Design List"
-description: "9 independent studios working in motion in France, from the Just a Design List index."
+title: "9 motion design studios in France"
+description: "9 independent motion studios in France, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/france/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in France
 
-9 independent studios working in motion in France, from the Just a Design List index.
+9 independent motion studios in France, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [Atelier César](https://justadesignlist.com/studio/atelier-cesar) — Paris, France

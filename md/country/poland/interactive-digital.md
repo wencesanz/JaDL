@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Poland · Just a Design List"
-description: "9 independent studios working in interactive/digital in Poland, from the Just a Design List index."
+title: "9 interactive/digital design studios in Poland"
+description: "9 independent interactive/digital studios in Poland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/poland/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Poland
 
-9 independent studios working in interactive/digital in Poland, from the Just a Design List index.
+9 independent interactive/digital studios in Poland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
 - [Huncwot](https://justadesignlist.com/studio/huncwot) — Warsaw, Poland

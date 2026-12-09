@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in Melbourne · Just a Design List"
-description: "5 independent studios working in illustration in Melbourne, from the Just a Design List index."
+title: "5 illustration design studios in Melbourne"
+description: "5 independent illustration studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/melbourne/illustration"
 ---
 
@@ -10,7 +10,7 @@ City · Illustration
 
 # Illustration in Melbourne
 
-5 independent studios working in illustration in Melbourne, from the Just a Design List index.
+5 independent illustration studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia

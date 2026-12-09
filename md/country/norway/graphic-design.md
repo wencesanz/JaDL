@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Norway · Just a Design List"
-description: "9 independent studios working in graphic design in Norway, from the Just a Design List index."
+title: "9 graphic design studios in Norway"
+description: "9 independent graphic design studios in Norway, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/norway/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Norway
 
-9 independent studios working in graphic design in Norway, from the Just a Design List index.
+9 independent graphic design studios in Norway, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ben K. Wallace](https://justadesignlist.com/studio/ben-k-wallace) — Oslo, Norway
 - [BY NORTH™](https://justadesignlist.com/studio/by-north) — Bodø, Norway

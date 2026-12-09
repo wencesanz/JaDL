@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Montreal · Just a Design List"
-description: "22 independent studios working in branding in Montreal, from the Just a Design List index."
+title: "22 branding design studios in Montreal"
+description: "22 independent branding studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/montreal/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Montreal
 
-22 independent studios working in branding in Montreal, from the Just a Design List index.
+22 independent branding studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
 - [AWP](https://justadesignlist.com/studio/awp) — Montreal, Canada

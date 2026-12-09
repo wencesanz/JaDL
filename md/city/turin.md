@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Turin · Just a Design List"
-description: "1 independent design studio based in Turin, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Turin: Branding, Graphic Design & more"
+description: "1 independent design studio in Turin, hand-picked: branding, graphic design and typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/turin"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Turin
 
-1 independent design studio based in Turin, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Turin, hand-picked: branding, graphic design and typography. Each with a link to its website and work.
 
 - [Walter Santomauro](https://justadesignlist.com/studio/walter-santomauro) — Turin, Italy
 

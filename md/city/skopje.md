@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Skopje · Just a Design List"
-description: "1 independent design studio based in Skopje, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Skopje: Branding, Interactive/Digital"
+description: "1 independent design studio in Skopje, hand-picked: branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/skopje"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Skopje
 
-1 independent design studio based in Skopje, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Skopje, hand-picked: branding and interactive/digital. Each with a link to its website and work.
 
 - [Alphamark™](https://justadesignlist.com/studio/alphamark) — Skopje, North Macedonia
 

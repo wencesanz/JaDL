@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Genève · Just a Design List"
-description: "5 independent studios working in branding in Genève, from the Just a Design List index."
+title: "5 branding design studios in Genève"
+description: "5 independent branding studios in Genève, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/geneve/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Genève
 
-5 independent studios working in branding in Genève, from the Just a Design List index.
+5 independent branding studios in Genève, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [DIA](https://justadesignlist.com/studio/dia) — New York, Genève, USA, Switzerland

@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Argentina · Just a Design List"
-description: "6 independent studios working in packaging in Argentina, from the Just a Design List index."
+title: "6 packaging design studios in Argentina"
+description: "6 independent packaging studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/argentina/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Argentina
 
-6 independent studios working in packaging in Argentina, from the Just a Design List index.
+6 independent packaging studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Kinoto Studio](https://justadesignlist.com/studio/kinoto-studio) — Buenos Aires, Argentina
 - [Qué Cálido](https://justadesignlist.com/studio/que-calido) — Colegiales, Albuquerque, Argentina, USA

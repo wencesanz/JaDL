@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Treviso · Just a Design List"
-description: "1 independent design studio based in Treviso, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Treviso: Branding, Graphic Design & more"
+description: "1 independent design studio in Treviso, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/treviso"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Treviso
 
-1 independent design studio based in Treviso, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Treviso, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Nicolas Zanella](https://justadesignlist.com/studio/nicolas-zanella) — Treviso, Italy
 

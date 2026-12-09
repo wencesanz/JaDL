@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Brescia · Just a Design List"
-description: "3 independent design studios based in Brescia, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Brescia: Branding, Interactive/Digital & more"
+description: "3 independent design studios in Brescia, hand-picked: branding, interactive/digital and advertising/campaigns. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/brescia"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Brescia
 
-3 independent design studios based in Brescia, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Brescia, hand-picked: branding, interactive/digital and advertising/campaigns. Each with a link to its website and work.
 
 - [2VSN Studio](https://justadesignlist.com/studio/2vsn-studio) — Brescia, Italy
 - [Adoratorio Studio](https://justadesignlist.com/studio/adoratorio-studio) — Brescia, Amsterdam, Italy, The Netherlands

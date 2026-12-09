@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Estonia · Just a Design List"
-description: "2 independent design studios and practices based in Estonia. A curated index — browse by city and discipline."
+title: "2 design studios in Estonia: Branding, Graphic Design & more"
+description: "2 independent design studios in Estonia, hand-picked: branding, graphic design and advertising/campaigns. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/estonia"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Estonia
 
-2 independent design studios and practices based in Estonia. A curated index — browse by city and discipline.
+2 independent design studios in Estonia, hand-picked: branding, graphic design and advertising/campaigns. Each with a link to its website and work.
 
 - [AKU](https://justadesignlist.com/studio/aku) — Tallinn, Estonia
 - [Ovyon Labs](https://justadesignlist.com/studio/ovyon-labs) — Tallinn, Estonia

@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Mexico · Just a Design List"
-description: "9 independent studios working in packaging in Mexico, from the Just a Design List index."
+title: "9 packaging design studios in Mexico"
+description: "9 independent packaging studios in Mexico, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/mexico/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Mexico
 
-9 independent studios working in packaging in Mexico, from the Just a Design List index.
+9 independent packaging studios in Mexico, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Brada](https://justadesignlist.com/studio/brada) — Queretaro, Mexico

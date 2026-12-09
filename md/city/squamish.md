@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Squamish · Just a Design List"
-description: "1 independent design studio based in Squamish, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Squamish: Branding"
+description: "1 independent design studio in Squamish, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/squamish"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Squamish
 
-1 independent design studio based in Squamish, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Squamish, hand-picked: branding. Each with a link to its website and work.
 
 - [Nick Johnston](https://justadesignlist.com/studio/nick-johnston) — Squamish, Canada
 

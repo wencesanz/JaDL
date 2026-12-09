@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in USA · Just a Design List"
-description: "163 independent studios working in interactive/digital in USA, from the Just a Design List index."
+title: "163 interactive/digital design studios in USA"
+description: "163 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in USA
 
-163 independent studios working in interactive/digital in USA, from the Just a Design List index.
+163 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
 - [All True](https://justadesignlist.com/studio/all-true) — Springfield, USA

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Denver · Just a Design List"
-description: "3 independent design studios based in Denver, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Denver: Branding, Interactive/Digital & more"
+description: "3 independent design studios in Denver, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/denver"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Denver
 
-3 independent design studios based in Denver, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Denver, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [Clay](https://justadesignlist.com/studio/clay) — San Francisco, New York, Austin, Denver, Lisbon, Belgrade, USA, Portugal, Serbia
 - [Mast](https://justadesignlist.com/studio/mast) — Denver, USA

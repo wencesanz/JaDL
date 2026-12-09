@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Montevideo · Just a Design List"
-description: "2 independent design studios based in Montevideo, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Montevideo: Branding, Graphic Design & more"
+description: "2 independent design studios in Montevideo, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/montevideo"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Montevideo
 
-2 independent design studios based in Montevideo, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Montevideo, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [++hellohello](https://justadesignlist.com/studio/hellohello) — Montevideo, Uruguay
 - [Estudio Blende](https://justadesignlist.com/studio/estudio-blende) — Montevideo, Uruguay

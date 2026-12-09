@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Graz · Just a Design List"
-description: "6 independent studios working in branding in Graz, from the Just a Design List index."
+title: "6 branding design studios in Graz"
+description: "6 independent branding studios in Graz, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/graz/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Graz
 
-6 independent studios working in branding in Graz, from the Just a Design List index.
+6 independent branding studios in Graz, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Diemling](https://justadesignlist.com/studio/diemling) — Graz, Austria
 - [RAWTY](https://justadesignlist.com/studio/rawty) — Graz, Austria

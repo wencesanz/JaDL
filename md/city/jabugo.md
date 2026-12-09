@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Jabugo · Just a Design List"
-description: "1 independent design studio based in Jabugo, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Jabugo: Graphic Design, Illustration"
+description: "1 independent design studio in Jabugo, hand-picked: graphic design and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/jabugo"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Jabugo
 
-1 independent design studio based in Jabugo, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Jabugo, hand-picked: graphic design and illustration. Each with a link to its website and work.
 
 - [miguelcm studio](https://justadesignlist.com/studio/miguelcm-studio) — Jabugo, Spain
 

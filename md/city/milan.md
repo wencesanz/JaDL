@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Milan · Just a Design List"
-description: "18 independent design studios based in Milan, from the Just a Design List index. Browse by discipline."
+title: "18 design studios in Milan: Branding, Graphic Design & more"
+description: "18 independent design studios in Milan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/milan"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Milan
 
-18 independent design studios based in Milan, from the Just a Design List index. Browse by discipline.
+18 independent design studios in Milan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Milan](https://justadesignlist.com/city/milan/branding) (14), [Graphic Design studios in Milan](https://justadesignlist.com/city/milan/graphic-design) (13), [Interactive/Digital design studios in Milan](https://justadesignlist.com/city/milan/interactive-digital) (11), [Packaging design studios in Milan](https://justadesignlist.com/city/milan/packaging) (8)
+By discipline: [14 branding design studios in Milan](https://justadesignlist.com/city/milan/branding) (14), [13 graphic design studios in Milan](https://justadesignlist.com/city/milan/graphic-design) (13), [11 interactive/digital design studios in Milan](https://justadesignlist.com/city/milan/interactive-digital) (11), [8 packaging design studios in Milan](https://justadesignlist.com/city/milan/packaging) (8)
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Apart](https://justadesignlist.com/studio/apart) — Milan, Italy

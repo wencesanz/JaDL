@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in England · Just a Design List"
-description: "50 independent studios working in motion in England, from the Just a Design List index."
+title: "50 motion design studios in England"
+description: "50 independent motion studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in England
 
-50 independent studios working in motion in England, from the Just a Design List index.
+50 independent motion studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England

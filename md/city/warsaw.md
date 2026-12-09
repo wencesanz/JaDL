@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Warsaw · Just a Design List"
-description: "8 independent design studios based in Warsaw, from the Just a Design List index. Browse by discipline."
+title: "8 design studios in Warsaw: Branding, Interactive/Digital & more"
+description: "8 independent design studios in Warsaw, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/warsaw"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Warsaw
 
-8 independent design studios based in Warsaw, from the Just a Design List index. Browse by discipline.
+8 independent design studios in Warsaw, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Warsaw](https://justadesignlist.com/city/warsaw/branding) (8), [Interactive/Digital design studios in Warsaw](https://justadesignlist.com/city/warsaw/interactive-digital) (5)
+By discipline: [8 branding design studios in Warsaw](https://justadesignlist.com/city/warsaw/branding) (8), [5 interactive/digital design studios in Warsaw](https://justadesignlist.com/city/warsaw/interactive-digital) (5)
 
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
 - [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski) — Warsaw, Poland

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Wales · Just a Design List"
-description: "1 independent design studio and practices based in Wales. A curated index — browse by city and discipline."
+title: "1 design studio in Wales: Branding, Packaging"
+description: "1 independent design studio in Wales, hand-picked: branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/wales"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ Country
 
 # Wales
 
-1 independent design studio and practices based in Wales. A curated index — browse by city and discipline.
+1 independent design studio in Wales, hand-picked: branding and packaging. Each with a link to its website and work.
 
 - [Smörgåsbord](https://justadesignlist.com/studio/smorgasbord) — Amsterdam, Gorllewin Cymru, The Netherlands, Wales
 

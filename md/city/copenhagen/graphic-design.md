@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Copenhagen · Just a Design List"
-description: "17 independent studios working in graphic design in Copenhagen, from the Just a Design List index."
+title: "17 graphic design studios in Copenhagen"
+description: "17 independent graphic design studios in Copenhagen, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/copenhagen/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Copenhagen
 
-17 independent studios working in graphic design in Copenhagen, from the Just a Design List index.
+17 independent graphic design studios in Copenhagen, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [All the Way to Paris](https://justadesignlist.com/studio/all-the-way-to-paris) — Copenhagen, Denmark
 - [Astrae Studio](https://justadesignlist.com/studio/astrae-studio) — Copenhagen, Denmark

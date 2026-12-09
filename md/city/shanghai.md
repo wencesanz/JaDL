@@ -1,6 +1,6 @@
 ---
-title: "Design studios in ShangHai · Just a Design List"
-description: "4 independent design studios based in ShangHai, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in ShangHai: Branding, Graphic Design & more"
+description: "4 independent design studios in ShangHai, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/shanghai"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # ShangHai
 
-4 independent design studios based in ShangHai, from the Just a Design List index. Browse by discipline.
+4 independent design studios in ShangHai, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Qingyu Wu](https://justadesignlist.com/studio/qingyu-wu) — New York, ShangHai, USA, China
 - [Reesaw](https://justadesignlist.com/studio/reesaw) — NingBo, ShangHai, HangZhou, China

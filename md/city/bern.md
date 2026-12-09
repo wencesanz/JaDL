@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bern · Just a Design List"
-description: "3 independent design studios based in Bern, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Bern: Graphic Design, Interactive/Digital & more"
+description: "3 independent design studios in Bern, hand-picked: graphic design, interactive/digital and branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bern"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Bern
 
-3 independent design studios based in Bern, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Bern, hand-picked: graphic design, interactive/digital and branding. Each with a link to its website and work.
 
 - [Atelier Pol](https://justadesignlist.com/studio/atelier-pol) — Bern, Switzerland
 - [mutoco](https://justadesignlist.com/studio/mutoco) — Bern, Switzerland

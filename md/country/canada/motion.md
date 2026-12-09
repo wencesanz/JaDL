@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Canada · Just a Design List"
-description: "6 independent studios working in motion in Canada, from the Just a Design List index."
+title: "6 motion design studios in Canada"
+description: "6 independent motion studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in Canada
 
-6 independent studios working in motion in Canada, from the Just a Design List index.
+6 independent motion studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
 - [Daybreak](https://justadesignlist.com/studio/daybreak) — Toronto, Canada

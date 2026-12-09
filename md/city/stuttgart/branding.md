@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Stuttgart · Just a Design List"
-description: "7 independent studios working in branding in Stuttgart, from the Just a Design List index."
+title: "7 branding design studios in Stuttgart"
+description: "7 independent branding studios in Stuttgart, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/stuttgart/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Stuttgart
 
-7 independent studios working in branding in Stuttgart, from the Just a Design List index.
+7 independent branding studios in Stuttgart, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany
 - [burkhardthauke](https://justadesignlist.com/studio/burkhardthauke) — Stuttgart, Germany

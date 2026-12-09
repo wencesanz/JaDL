@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in England · Just a Design List"
-description: "133 independent studios working in interactive/digital in England, from the Just a Design List index."
+title: "133 interactive/digital design studios in England"
+description: "133 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in England
 
-133 independent studios working in interactive/digital in England, from the Just a Design List index.
+133 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [ACRE](https://justadesignlist.com/studio/acre) — London, England

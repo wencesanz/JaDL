@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in London · Just a Design List"
-description: "110 independent studios working in interactive/digital in London, from the Just a Design List index."
+title: "110 interactive/digital design studios in London"
+description: "110 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in London
 
-110 independent studios working in interactive/digital in London, from the Just a Design List index.
+110 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [ACRE](https://justadesignlist.com/studio/acre) — London, England

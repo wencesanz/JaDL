@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Sydney · Just a Design List"
-description: "32 independent design studios based in Sydney, from the Just a Design List index. Browse by discipline."
+title: "32 design studios in Sydney: Branding, Graphic Design & more"
+description: "32 independent design studios in Sydney, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/sydney"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Sydney
 
-32 independent design studios based in Sydney, from the Just a Design List index. Browse by discipline.
+32 independent design studios in Sydney, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Sydney](https://justadesignlist.com/city/sydney/branding) (28), [Graphic Design studios in Sydney](https://justadesignlist.com/city/sydney/graphic-design) (15), [Interactive/Digital design studios in Sydney](https://justadesignlist.com/city/sydney/interactive-digital) (15), [Motion design studios in Sydney](https://justadesignlist.com/city/sydney/motion) (11), [Packaging design studios in Sydney](https://justadesignlist.com/city/sydney/packaging) (9)
+By discipline: [28 branding design studios in Sydney](https://justadesignlist.com/city/sydney/branding) (28), [15 graphic design studios in Sydney](https://justadesignlist.com/city/sydney/graphic-design) (15), [15 interactive/digital design studios in Sydney](https://justadesignlist.com/city/sydney/interactive-digital) (15), [11 motion design studios in Sydney](https://justadesignlist.com/city/sydney/motion) (11), [9 packaging design studios in Sydney](https://justadesignlist.com/city/sydney/packaging) (9)
 
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [Andrew Suggit](https://justadesignlist.com/studio/andrew-suggit) — Sydney, Australia

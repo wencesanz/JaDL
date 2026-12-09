@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Madrid · Just a Design List"
-description: "17 independent studios working in packaging in Madrid, from the Just a Design List index."
+title: "17 packaging design studios in Madrid"
+description: "17 independent packaging studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/madrid/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Madrid
 
-17 independent studios working in packaging in Madrid, from the Just a Design List index.
+17 independent packaging studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain
 - [Antonio Lajara](https://justadesignlist.com/studio/antonio-lajara) — Toledo, Madrid, Spain

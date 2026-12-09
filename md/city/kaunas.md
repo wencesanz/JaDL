@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Kaunas · Just a Design List"
-description: "1 independent design studio based in Kaunas, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Kaunas: Branding, Graphic Design & more"
+description: "1 independent design studio in Kaunas, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/kaunas"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Kaunas
 
-1 independent design studio based in Kaunas, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Kaunas, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Praktika](https://justadesignlist.com/studio/praktika) — Kaunas, Lithuania
 

@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Portland · Just a Design List"
-description: "6 independent studios working in interactive/digital in Portland, from the Just a Design List index."
+title: "6 interactive/digital design studios in Portland"
+description: "6 independent interactive/digital studios in Portland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/portland/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Portland
 
-6 independent studios working in interactive/digital in Portland, from the Just a Design List index.
+6 independent interactive/digital studios in Portland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Cinco](https://justadesignlist.com/studio/cinco) — Portland, USA
 - [Industry](https://justadesignlist.com/studio/industry) — Portland, USA

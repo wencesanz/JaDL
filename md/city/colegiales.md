@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Colegiales · Just a Design List"
-description: "1 independent design studio based in Colegiales, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Colegiales: Branding, Packaging"
+description: "1 independent design studio in Colegiales, hand-picked: branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/colegiales"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Colegiales
 
-1 independent design studio based in Colegiales, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Colegiales, hand-picked: branding and packaging. Each with a link to its website and work.
 
 - [Qué Cálido](https://justadesignlist.com/studio/que-calido) — Colegiales, Albuquerque, Argentina, USA
 

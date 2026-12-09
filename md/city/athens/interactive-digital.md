@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Athens · Just a Design List"
-description: "10 independent studios working in interactive/digital in Athens, from the Just a Design List index."
+title: "10 interactive/digital design studios in Athens"
+description: "10 independent interactive/digital studios in Athens, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/athens/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Athens
 
-10 independent studios working in interactive/digital in Athens, from the Just a Design List index.
+10 independent interactive/digital studios in Athens, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Another Practice](https://justadesignlist.com/studio/another-practice) — Athens, Greece

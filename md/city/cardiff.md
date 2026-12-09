@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Cardiff · Just a Design List"
-description: "2 independent design studios based in Cardiff, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Cardiff: Branding, Graphic Design & more"
+description: "2 independent design studios in Cardiff, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/cardiff"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Cardiff
 
-2 independent design studios based in Cardiff, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Cardiff, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Kutchibok](https://justadesignlist.com/studio/kutchibok) — Cardiff, Scotland
 - [Matt Needle](https://justadesignlist.com/studio/matt-needle) — Cardiff, England

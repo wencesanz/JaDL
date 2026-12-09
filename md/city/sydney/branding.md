@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Sydney · Just a Design List"
-description: "28 independent studios working in branding in Sydney, from the Just a Design List index."
+title: "28 branding design studios in Sydney"
+description: "28 independent branding studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/sydney/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Sydney
 
-28 independent studios working in branding in Sydney, from the Just a Design List index.
+28 independent branding studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [Andrew Suggit](https://justadesignlist.com/studio/andrew-suggit) — Sydney, Australia

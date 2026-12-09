@@ -1,6 +1,6 @@
 ---
-title: "Design studios in HangZhou · Just a Design List"
-description: "1 independent design studio based in HangZhou, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in HangZhou: Branding, Graphic Design & more"
+description: "1 independent design studio in HangZhou, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hangzhou"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # HangZhou
 
-1 independent design studio based in HangZhou, from the Just a Design List index. Browse by discipline.
+1 independent design studio in HangZhou, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Reesaw](https://justadesignlist.com/studio/reesaw) — NingBo, ShangHai, HangZhou, China
 

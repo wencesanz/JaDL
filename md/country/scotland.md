@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Scotland · Just a Design List"
-description: "15 independent design studios and practices based in Scotland. A curated index — browse by city and discipline."
+title: "15 design studios in Scotland: Branding, Graphic Design & more"
+description: "15 independent design studios in Scotland, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/scotland"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Scotland
 
-15 independent design studios and practices based in Scotland. A curated index — browse by city and discipline.
+15 independent design studios in Scotland, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Scotland](https://justadesignlist.com/country/scotland/branding) (14), [Graphic Design studios in Scotland](https://justadesignlist.com/country/scotland/graphic-design) (9), [Packaging design studios in Scotland](https://justadesignlist.com/country/scotland/packaging) (6), [Interactive/Digital design studios in Scotland](https://justadesignlist.com/country/scotland/interactive-digital) (5)
+By discipline: [14 branding design studios in Scotland](https://justadesignlist.com/country/scotland/branding) (14), [9 graphic design studios in Scotland](https://justadesignlist.com/country/scotland/graphic-design) (9), [6 packaging design studios in Scotland](https://justadesignlist.com/country/scotland/packaging) (6), [5 interactive/digital design studios in Scotland](https://justadesignlist.com/country/scotland/interactive-digital) (5)
 
 - [Classmate Studio](https://justadesignlist.com/studio/classmate-studio) — Helsinki, Budapest, Glasgow, Finland, Hungary, Scotland
 - [Covers](https://justadesignlist.com/studio/covers) — Edinburgh, Scotland

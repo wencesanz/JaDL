@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios · Just a Design List"
-description: "115 independent studios and designers working in illustration, collected in the Just a Design List index. Browse by country and city."
+title: "115 illustration design studios worldwide, by city and country"
+description: "115 independent illustration studios and designers from 26 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/illustration"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Illustration
 
-115 independent studios and designers working in illustration, collected in the Just a Design List index. Browse by country and city.
+115 independent illustration studios and designers from 26 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia

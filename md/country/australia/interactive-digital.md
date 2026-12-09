@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Australia · Just a Design List"
-description: "52 independent studios working in interactive/digital in Australia, from the Just a Design List index."
+title: "52 interactive/digital design studios in Australia"
+description: "52 independent interactive/digital studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/australia/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Australia
 
-52 independent studios working in interactive/digital in Australia, from the Just a Design List index.
+52 independent interactive/digital studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia

@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in England · Just a Design List"
-description: "36 independent studios working in advertising/campaigns in England, from the Just a Design List index."
+title: "36 advertising/campaigns design studios in England"
+description: "36 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in England
 
-36 independent studios working in advertising/campaigns in England, from the Just a Design List index.
+36 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
 - [Airborne Studio](https://justadesignlist.com/studio/airborne-studio) — London, England

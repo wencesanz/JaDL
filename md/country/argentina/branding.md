@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Argentina · Just a Design List"
-description: "9 independent studios working in branding in Argentina, from the Just a Design List index."
+title: "9 branding design studios in Argentina"
+description: "9 independent branding studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/argentina/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Argentina
 
-9 independent studios working in branding in Argentina, from the Just a Design List index.
+9 independent branding studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Asís](https://justadesignlist.com/studio/asis) — Buenos Aires, Argentina

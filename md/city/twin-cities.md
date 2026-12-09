@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Twin Cities · Just a Design List"
-description: "1 independent design studio based in Twin Cities, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Twin Cities: Branding, Graphic Design & more"
+description: "1 independent design studio in Twin Cities, hand-picked: branding, graphic design and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/twin-cities"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Twin Cities
 
-1 independent design studio based in Twin Cities, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Twin Cities, hand-picked: branding, graphic design and illustration. Each with a link to its website and work.
 
 - [Non-Format](https://justadesignlist.com/studio/non-format) — Oslo, Twin Cities, Norway, USA
 

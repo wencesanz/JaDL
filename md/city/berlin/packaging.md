@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Berlin · Just a Design List"
-description: "10 independent studios working in packaging in Berlin, from the Just a Design List index."
+title: "10 packaging design studios in Berlin"
+description: "10 independent packaging studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Berlin
 
-10 independent studios working in packaging in Berlin, from the Just a Design List index.
+10 independent packaging studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Deutsche & Japaner](https://justadesignlist.com/studio/deutsche-and-japaner) — Mannheim, Berlin, Germany
 - [Giang Ho](https://justadesignlist.com/studio/giang-ho) — Berlin, Germany

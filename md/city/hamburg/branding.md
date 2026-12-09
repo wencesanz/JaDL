@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Hamburg · Just a Design List"
-description: "13 independent studios working in branding in Hamburg, from the Just a Design List index."
+title: "13 branding design studios in Hamburg"
+description: "13 independent branding studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hamburg/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Hamburg
 
-13 independent studios working in branding in Hamburg, from the Just a Design List index.
+13 independent branding studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany
 - [EIGA](https://justadesignlist.com/studio/eiga) — Hamburg, Germany

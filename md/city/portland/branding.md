@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Portland · Just a Design List"
-description: "11 independent studios working in branding in Portland, from the Just a Design List index."
+title: "11 branding design studios in Portland"
+description: "11 independent branding studios in Portland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/portland/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Portland
 
-11 independent studios working in branding in Portland, from the Just a Design List index.
+11 independent branding studios in Portland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Cinco](https://justadesignlist.com/studio/cinco) — Portland, USA
 - [Industry](https://justadesignlist.com/studio/industry) — Portland, USA

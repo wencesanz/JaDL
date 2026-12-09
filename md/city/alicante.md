@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Alicante · Just a Design List"
-description: "4 independent design studios based in Alicante, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Alicante: Branding, Interactive/Digital & more"
+description: "4 independent design studios in Alicante, hand-picked: branding, interactive/digital and advertising/campaigns. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/alicante"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Alicante
 
-4 independent design studios based in Alicante, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Alicante, hand-picked: branding, interactive/digital and advertising/campaigns. Each with a link to its website and work.
 
 - [FLOC*](https://justadesignlist.com/studio/floc) — Alicante, Spain
 - [LOCO Studio](https://justadesignlist.com/studio/loco-studio) — Alicante, Spain

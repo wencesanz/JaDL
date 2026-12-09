@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Madrid · Just a Design List"
-description: "53 independent design studios based in Madrid, from the Just a Design List index. Browse by discipline."
+title: "53 design studios in Madrid: Branding, Graphic Design & more"
+description: "53 independent design studios in Madrid, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/madrid"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Madrid
 
-53 independent design studios based in Madrid, from the Just a Design List index. Browse by discipline.
+53 independent design studios in Madrid, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Madrid](https://justadesignlist.com/city/madrid/branding) (39), [Graphic Design studios in Madrid](https://justadesignlist.com/city/madrid/graphic-design) (36), [Interactive/Digital design studios in Madrid](https://justadesignlist.com/city/madrid/interactive-digital) (29), [Packaging design studios in Madrid](https://justadesignlist.com/city/madrid/packaging) (17), [Motion design studios in Madrid](https://justadesignlist.com/city/madrid/motion) (9), [Typography design studios in Madrid](https://justadesignlist.com/city/madrid/typography) (8), [Illustration design studios in Madrid](https://justadesignlist.com/city/madrid/illustration) (7)
+By discipline: [39 branding design studios in Madrid](https://justadesignlist.com/city/madrid/branding) (39), [36 graphic design studios in Madrid](https://justadesignlist.com/city/madrid/graphic-design) (36), [29 interactive/digital design studios in Madrid](https://justadesignlist.com/city/madrid/interactive-digital) (29), [17 packaging design studios in Madrid](https://justadesignlist.com/city/madrid/packaging) (17), [9 motion design studios in Madrid](https://justadesignlist.com/city/madrid/motion) (9), [8 typography design studios in Madrid](https://justadesignlist.com/city/madrid/typography) (8), [7 illustration design studios in Madrid](https://justadesignlist.com/city/madrid/illustration) (7)
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain

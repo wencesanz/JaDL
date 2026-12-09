@@ -1,6 +1,6 @@
 ---
-title: "Design studios in San Diego · Just a Design List"
-description: "3 independent design studios based in San Diego, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in San Diego: Branding, Packaging & more"
+description: "3 independent design studios in San Diego, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/san-diego"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # San Diego
 
-3 independent design studios based in San Diego, from the Just a Design List index. Browse by discipline.
+3 independent design studios in San Diego, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
 - [Feel For](https://justadesignlist.com/studio/feel-for) — San Diego, USA
 - [MiresBall](https://justadesignlist.com/studio/miresball) — San Diego, USA

@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Valencia · Just a Design List"
-description: "10 independent studios working in branding in Valencia, from the Just a Design List index."
+title: "10 branding design studios in Valencia"
+description: "10 independent branding studios in Valencia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/valencia/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Valencia
 
-10 independent studios working in branding in Valencia, from the Just a Design List index.
+10 independent branding studios in Valencia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Carles Rodrigo](https://justadesignlist.com/studio/carles-rodrigo) — Valencia, Spain
 - [Ciprian Bădălan](https://justadesignlist.com/studio/ciprian-badalan) — Valencia, Spain

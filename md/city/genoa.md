@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Genoa · Just a Design List"
-description: "1 independent design studio based in Genoa, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Genoa: Branding, Graphic Design"
+description: "1 independent design studio in Genoa, hand-picked: branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/genoa"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Genoa
 
-1 independent design studio based in Genoa, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Genoa, hand-picked: branding and graphic design. Each with a link to its website and work.
 
 - [Artiva Design](https://justadesignlist.com/studio/artiva-design) — Genoa, Italy
 

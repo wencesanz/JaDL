@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Baltimore · Just a Design List"
-description: "1 independent design studio based in Baltimore, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Baltimore: Branding, Interactive/Digital & more"
+description: "1 independent design studio in Baltimore, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/baltimore"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Baltimore
 
-1 independent design studio based in Baltimore, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Baltimore, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work.
 
 - [Deeo Studio](https://justadesignlist.com/studio/deeo-studio) — Baltimore, USA
 

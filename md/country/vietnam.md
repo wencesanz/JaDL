@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Vietnam · Just a Design List"
-description: "3 independent design studios and practices based in Vietnam. A curated index — browse by city and discipline."
+title: "3 design studios in Vietnam: Branding, Interactive/Digital & more"
+description: "3 independent design studios in Vietnam, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/vietnam"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Vietnam
 
-3 independent design studios and practices based in Vietnam. A curated index — browse by city and discipline.
+3 independent design studios in Vietnam, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Monolog](https://justadesignlist.com/studio/monolog) — Hanoi, Melbourne, Vietnam, Australia

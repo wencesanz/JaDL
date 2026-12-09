@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in South Korea · Just a Design List"
-description: "7 independent studios working in branding in South Korea, from the Just a Design List index."
+title: "7 branding design studios in South Korea"
+description: "7 independent branding studios in South Korea, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/south-korea/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in South Korea
 
-7 independent studios working in branding in South Korea, from the Just a Design List index.
+7 independent branding studios in South Korea, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [HAUS ARDORYOUTH](https://justadesignlist.com/studio/haus-ardoryouth) — Seoul, South Korea
 - [HuskyFox](https://justadesignlist.com/studio/huskyfox) — Seoul, South Korea

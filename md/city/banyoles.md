@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Banyoles · Just a Design List"
-description: "1 independent design studio based in Banyoles, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Banyoles: Graphic Design, Interactive/Digital & more"
+description: "1 independent design studio in Banyoles, hand-picked: graphic design, interactive/digital and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/banyoles"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Banyoles
 
-1 independent design studio based in Banyoles, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Banyoles, hand-picked: graphic design, interactive/digital and motion. Each with a link to its website and work.
 
 - [Anna Bosch](https://justadesignlist.com/studio/anna-bosch) — Banyoles, Spain
 

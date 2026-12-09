@@ -1,6 +1,6 @@
 ---
-title: "Design studios in A Coruña · Just a Design List"
-description: "3 independent design studios based in A Coruña, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in A Coruña: Branding, Packaging & more"
+description: "3 independent design studios in A Coruña, hand-picked: branding, packaging and advertising/campaigns. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/a-coruna"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # A Coruña
 
-3 independent design studios based in A Coruña, from the Just a Design List index. Browse by discipline.
+3 independent design studios in A Coruña, hand-picked: branding, packaging and advertising/campaigns. Each with a link to its website and work.
 
 - [Costa](https://justadesignlist.com/studio/costa) — A Coruña, Spain
 - [Guillotina](https://justadesignlist.com/studio/guillotina) — A Coruña, Spain

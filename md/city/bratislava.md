@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bratislava · Just a Design List"
-description: "1 independent design studio based in Bratislava, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Bratislava: Advertising/Campaigns, Branding & more"
+description: "1 independent design studio in Bratislava, hand-picked: advertising/campaigns, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bratislava"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Bratislava
 
-1 independent design studio based in Bratislava, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Bratislava, hand-picked: advertising/campaigns, branding and interactive/digital. Each with a link to its website and work.
 
 - [Diorama](https://justadesignlist.com/studio/diorama) — Bratislava, Slovakia
 

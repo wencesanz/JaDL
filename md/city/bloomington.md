@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bloomington · Just a Design List"
-description: "1 independent design studio based in Bloomington, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Bloomington: Graphic Design"
+description: "1 independent design studio in Bloomington, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bloomington"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Bloomington
 
-1 independent design studio based in Bloomington, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Bloomington, hand-picked: graphic design. Each with a link to its website and work.
 
 - [Aaron Lowell Denton](https://justadesignlist.com/studio/aaron-lowell-denton) — Bloomington, USA
 

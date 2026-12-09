@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Cambridge · Just a Design List"
-description: "2 independent design studios based in Cambridge, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Cambridge: Branding, Graphic Design & more"
+description: "2 independent design studios in Cambridge, hand-picked: branding, graphic design and advertising/campaigns. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/cambridge"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Cambridge
 
-2 independent design studios based in Cambridge, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Cambridge, hand-picked: branding, graphic design and advertising/campaigns. Each with a link to its website and work.
 
 - [Canefantasma](https://justadesignlist.com/studio/canefantasma) — Cambridge, England
 - [The District](https://justadesignlist.com/studio/the-district) — Cambridge, England

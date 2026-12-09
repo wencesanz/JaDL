@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in Australia · Just a Design List"
-description: "9 independent studios working in illustration in Australia, from the Just a Design List index."
+title: "9 illustration design studios in Australia"
+description: "9 independent illustration studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/australia/illustration"
 ---
 
@@ -10,7 +10,7 @@ Country · Illustration
 
 # Illustration in Australia
 
-9 independent studios working in illustration in Australia, from the Just a Design List index.
+9 independent illustration studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia

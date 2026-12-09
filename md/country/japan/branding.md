@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Japan · Just a Design List"
-description: "12 independent studios working in branding in Japan, from the Just a Design List index."
+title: "12 branding design studios in Japan"
+description: "12 independent branding studios in Japan, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/japan/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Japan
 
-12 independent studios working in branding in Japan, from the Just a Design List index.
+12 independent branding studios in Japan, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AD&D](https://justadesignlist.com/studio/adandd) — Tokyo, Japan
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan

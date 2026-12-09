@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in China · Just a Design List"
-description: "16 independent studios working in branding in China, from the Just a Design List index."
+title: "16 branding design studios in China"
+description: "16 independent branding studios in China, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/china/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in China
 
-16 independent studios working in branding in China, from the Just a Design List index.
+16 independent branding studios in China, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China

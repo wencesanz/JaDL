@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Hannover · Just a Design List"
-description: "1 independent design studio based in Hannover, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Hannover: Graphic Design"
+description: "1 independent design studio in Hannover, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hannover"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Hannover
 
-1 independent design studio based in Hannover, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Hannover, hand-picked: graphic design. Each with a link to its website and work.
 
 - [Bureau Hardy Seiler](https://justadesignlist.com/studio/bureau-hardy-seiler) — Hannover, Germany
 

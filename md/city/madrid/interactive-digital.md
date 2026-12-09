@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Madrid · Just a Design List"
-description: "29 independent studios working in interactive/digital in Madrid, from the Just a Design List index."
+title: "29 interactive/digital design studios in Madrid"
+description: "29 independent interactive/digital studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/madrid/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Madrid
 
-29 independent studios working in interactive/digital in Madrid, from the Just a Design List index.
+29 independent interactive/digital studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain

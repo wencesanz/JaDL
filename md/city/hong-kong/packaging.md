@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Hong Kong · Just a Design List"
-description: "5 independent studios working in packaging in Hong Kong, from the Just a Design List index."
+title: "5 packaging design studios in Hong Kong"
+description: "5 independent packaging studios in Hong Kong, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hong-kong/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Hong Kong
 
-5 independent studios working in packaging in Hong Kong, from the Just a Design List index.
+5 independent packaging studios in Hong Kong, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [BD85BD85](https://justadesignlist.com/studio/bd85bd85) — Hong Kong, London, China, England

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Norway · Just a Design List"
-description: "26 independent design studios and practices based in Norway. A curated index — browse by city and discipline."
+title: "26 design studios in Norway: Branding, Interactive/Digital & more"
+description: "26 independent design studios in Norway, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/norway"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Norway
 
-26 independent design studios and practices based in Norway. A curated index — browse by city and discipline.
+26 independent design studios in Norway, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Norway](https://justadesignlist.com/country/norway/branding) (25), [Interactive/Digital design studios in Norway](https://justadesignlist.com/country/norway/interactive-digital) (14), [Graphic Design studios in Norway](https://justadesignlist.com/country/norway/graphic-design) (9), [Packaging design studios in Norway](https://justadesignlist.com/country/norway/packaging) (8)
+By discipline: [25 branding design studios in Norway](https://justadesignlist.com/country/norway/branding) (25), [14 interactive/digital design studios in Norway](https://justadesignlist.com/country/norway/interactive-digital) (14), [9 graphic design studios in Norway](https://justadesignlist.com/country/norway/graphic-design) (9), [8 packaging design studios in Norway](https://justadesignlist.com/country/norway/packaging) (8)
 
 - [Aino](https://justadesignlist.com/studio/aino) — Gothenburg, Oslo, Sweden, Norway
 - [Bakken & Baeck](https://justadesignlist.com/studio/bakken-and-baeck) — Oslo, Amsterdam, Bonn, London, Barcelona, Norway, The Netherlands, Germany, England, Spain

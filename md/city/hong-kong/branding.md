@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Hong Kong · Just a Design List"
-description: "7 independent studios working in branding in Hong Kong, from the Just a Design List index."
+title: "7 branding design studios in Hong Kong"
+description: "7 independent branding studios in Hong Kong, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hong-kong/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Hong Kong
 
-7 independent studios working in branding in Hong Kong, from the Just a Design List index.
+7 independent branding studios in Hong Kong, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [alonglongtime](https://justadesignlist.com/studio/alonglongtime) — Hong Kong, China

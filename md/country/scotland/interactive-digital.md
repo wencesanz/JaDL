@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Scotland · Just a Design List"
-description: "5 independent studios working in interactive/digital in Scotland, from the Just a Design List index."
+title: "5 interactive/digital design studios in Scotland"
+description: "5 independent interactive/digital studios in Scotland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/scotland/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Scotland
 
-5 independent studios working in interactive/digital in Scotland, from the Just a Design List index.
+5 independent interactive/digital studios in Scotland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Classmate Studio](https://justadesignlist.com/studio/classmate-studio) — Helsinki, Budapest, Glasgow, Finland, Hungary, Scotland
 - [Covers](https://justadesignlist.com/studio/covers) — Edinburgh, Scotland

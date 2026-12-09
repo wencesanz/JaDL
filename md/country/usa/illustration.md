@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in USA · Just a Design List"
-description: "30 independent studios working in illustration in USA, from the Just a Design List index."
+title: "30 illustration design studios in USA"
+description: "30 independent illustration studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/illustration"
 ---
 
@@ -10,7 +10,7 @@ Country · Illustration
 
 # Illustration in USA
 
-30 independent studios working in illustration in USA, from the Just a Design List index.
+30 independent illustration studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ayaka B. Ito](https://justadesignlist.com/studio/ayaka-b-ito) — New York, Tokyo, USA, Japan
 - [BAD Studio](https://justadesignlist.com/studio/bad-studio) — New York, USA

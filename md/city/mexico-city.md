@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Mexico City · Just a Design List"
-description: "10 independent design studios based in Mexico City, from the Just a Design List index. Browse by discipline."
+title: "10 design studios in Mexico City: Branding, Graphic Design & more"
+description: "10 independent design studios in Mexico City, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/mexico-city"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Mexico City
 
-10 independent design studios based in Mexico City, from the Just a Design List index. Browse by discipline.
+10 independent design studios in Mexico City, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Mexico City](https://justadesignlist.com/city/mexico-city/branding) (9), [Graphic Design studios in Mexico City](https://justadesignlist.com/city/mexico-city/graphic-design) (7), [Packaging design studios in Mexico City](https://justadesignlist.com/city/mexico-city/packaging) (5), [Interactive/Digital design studios in Mexico City](https://justadesignlist.com/city/mexico-city/interactive-digital) (5)
+By discipline: [9 branding design studios in Mexico City](https://justadesignlist.com/city/mexico-city/branding) (9), [7 graphic design studios in Mexico City](https://justadesignlist.com/city/mexico-city/graphic-design) (7), [5 packaging design studios in Mexico City](https://justadesignlist.com/city/mexico-city/packaging) (5), [5 interactive/digital design studios in Mexico City](https://justadesignlist.com/city/mexico-city/interactive-digital) (5)
 
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru

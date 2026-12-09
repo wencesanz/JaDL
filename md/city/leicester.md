@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Leicester · Just a Design List"
-description: "2 independent design studios based in Leicester, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Leicester: Branding, Graphic Design & more"
+description: "2 independent design studios in Leicester, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/leicester"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Leicester
 
-2 independent design studios based in Leicester, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Leicester, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Moving](https://justadesignlist.com/studio/moving) — Leicester, England
 - [Six](https://justadesignlist.com/studio/six) — Leicester, England

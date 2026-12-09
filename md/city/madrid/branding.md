@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Madrid · Just a Design List"
-description: "39 independent studios working in branding in Madrid, from the Just a Design List index."
+title: "39 branding design studios in Madrid"
+description: "39 independent branding studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/madrid/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Madrid
 
-39 independent studios working in branding in Madrid, from the Just a Design List index.
+39 independent branding studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain

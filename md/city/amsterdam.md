@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Amsterdam · Just a Design List"
-description: "45 independent design studios based in Amsterdam, from the Just a Design List index. Browse by discipline."
+title: "45 design studios in Amsterdam: Branding, Interactive/Digital & more"
+description: "45 independent design studios in Amsterdam, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/amsterdam"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Amsterdam
 
-45 independent design studios based in Amsterdam, from the Just a Design List index. Browse by discipline.
+45 independent design studios in Amsterdam, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/branding) (37), [Interactive/Digital design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/interactive-digital) (27), [Graphic Design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/graphic-design) (17), [Packaging design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/packaging) (8), [Motion design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/motion) (8)
+By discipline: [37 branding design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/branding) (37), [27 interactive/digital design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/interactive-digital) (27), [17 graphic design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/graphic-design) (17), [8 packaging design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/packaging) (8), [8 motion design studios in Amsterdam](https://justadesignlist.com/city/amsterdam/motion) (8)
 
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [Adoratorio Studio](https://justadesignlist.com/studio/adoratorio-studio) — Brescia, Amsterdam, Italy, The Netherlands

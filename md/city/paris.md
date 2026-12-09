@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Paris · Just a Design List"
-description: "75 independent design studios based in Paris, from the Just a Design List index. Browse by discipline."
+title: "75 design studios in Paris: Graphic Design, Branding & more"
+description: "75 independent design studios in Paris, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/paris"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Paris
 
-75 independent design studios based in Paris, from the Just a Design List index. Browse by discipline.
+75 independent design studios in Paris, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in Paris](https://justadesignlist.com/city/paris/graphic-design) (50), [Branding design studios in Paris](https://justadesignlist.com/city/paris/branding) (49), [Interactive/Digital design studios in Paris](https://justadesignlist.com/city/paris/interactive-digital) (35), [Typography design studios in Paris](https://justadesignlist.com/city/paris/typography) (13), [Packaging design studios in Paris](https://justadesignlist.com/city/paris/packaging) (12), [Motion design studios in Paris](https://justadesignlist.com/city/paris/motion) (9), [Advertising/Campaigns design studios in Paris](https://justadesignlist.com/city/paris/advertising-campaigns) (9), [Illustration design studios in Paris](https://justadesignlist.com/city/paris/illustration) (6)
+By discipline: [50 graphic design studios in Paris](https://justadesignlist.com/city/paris/graphic-design) (50), [49 branding design studios in Paris](https://justadesignlist.com/city/paris/branding) (49), [35 interactive/digital design studios in Paris](https://justadesignlist.com/city/paris/interactive-digital) (35), [13 typography design studios in Paris](https://justadesignlist.com/city/paris/typography) (13), [12 packaging design studios in Paris](https://justadesignlist.com/city/paris/packaging) (12), [9 motion design studios in Paris](https://justadesignlist.com/city/paris/motion) (9), [9 advertising/campaigns design studios in Paris](https://justadesignlist.com/city/paris/advertising-campaigns) (9), [6 illustration design studios in Paris](https://justadesignlist.com/city/paris/illustration) (6)
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [Akatre](https://justadesignlist.com/studio/akatre) — Paris, France

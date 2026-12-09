@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Poland · Just a Design List"
-description: "15 independent design studios and practices based in Poland. A curated index — browse by city and discipline."
+title: "15 design studios in Poland: Branding, Interactive/Digital & more"
+description: "15 independent design studios in Poland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/poland"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Poland
 
-15 independent design studios and practices based in Poland. A curated index — browse by city and discipline.
+15 independent design studios in Poland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Poland](https://justadesignlist.com/country/poland/branding) (13), [Interactive/Digital design studios in Poland](https://justadesignlist.com/country/poland/interactive-digital) (9), [Graphic Design studios in Poland](https://justadesignlist.com/country/poland/graphic-design) (7), [Packaging design studios in Poland](https://justadesignlist.com/country/poland/packaging) (5)
+By discipline: [13 branding design studios in Poland](https://justadesignlist.com/country/poland/branding) (13), [9 interactive/digital design studios in Poland](https://justadesignlist.com/country/poland/interactive-digital) (9), [7 graphic design studios in Poland](https://justadesignlist.com/country/poland/graphic-design) (7), [5 packaging design studios in Poland](https://justadesignlist.com/country/poland/packaging) (5)
 
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
 - [For brands](https://justadesignlist.com/studio/for-brands) — Poznan, Genève, Poland, Switzerland

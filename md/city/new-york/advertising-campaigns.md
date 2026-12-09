@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in New York · Just a Design List"
-description: "14 independent studios working in advertising/campaigns in New York, from the Just a Design List index."
+title: "14 advertising/campaigns design studios in New York"
+description: "14 independent advertising/campaigns studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ City · Advertising/Campaigns
 
 # Advertising/Campaigns in New York
 
-14 independent studios working in advertising/campaigns in New York, from the Just a Design List index.
+14 independent advertising/campaigns studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia

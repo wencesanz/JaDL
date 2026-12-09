@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Aarhus · Just a Design List"
-description: "4 independent design studios based in Aarhus, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Aarhus: Branding, Interactive/Digital & more"
+description: "4 independent design studios in Aarhus, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/aarhus"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Aarhus
 
-4 independent design studios based in Aarhus, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Aarhus, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work.
 
 - [Hello Monday](https://justadesignlist.com/studio/hello-monday) — New York, Copenhagen, Amsterdam, Aarhus, USA, Denmark, The Netherlands
 - [Make](https://justadesignlist.com/studio/make) — Aarhus, Copenhagen, Denmark

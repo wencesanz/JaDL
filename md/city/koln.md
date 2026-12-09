@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Koln · Just a Design List"
-description: "1 independent design studio based in Koln, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Koln: Advertising/Campaigns, Branding & more"
+description: "1 independent design studio in Koln, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/koln"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Koln
 
-1 independent design studio based in Koln, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Koln, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work.
 
 - [Fabian Huber](https://justadesignlist.com/studio/fabian-huber) — Koln, Germany
 

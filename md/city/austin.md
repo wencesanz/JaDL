@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Austin · Just a Design List"
-description: "6 independent design studios based in Austin, from the Just a Design List index. Browse by discipline."
+title: "6 design studios in Austin: Branding, Graphic Design & more"
+description: "6 independent design studios in Austin, hand-picked: branding, graphic design and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/austin"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Austin
 
-6 independent design studios based in Austin, from the Just a Design List index. Browse by discipline.
+6 independent design studios in Austin, hand-picked: branding, graphic design and illustration. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Austin](https://justadesignlist.com/city/austin/branding) (5), [Graphic Design studios in Austin](https://justadesignlist.com/city/austin/graphic-design) (5)
+By discipline: [5 branding design studios in Austin](https://justadesignlist.com/city/austin/branding) (5), [5 graphic design studios in Austin](https://justadesignlist.com/city/austin/graphic-design) (5)
 
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 - [Clay](https://justadesignlist.com/studio/clay) — San Francisco, New York, Austin, Denver, Lisbon, Belgrade, USA, Portugal, Serbia

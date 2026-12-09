@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Amsterdam · Just a Design List"
-description: "17 independent studios working in graphic design in Amsterdam, from the Just a Design List index."
+title: "17 graphic design studios in Amsterdam"
+description: "17 independent graphic design studios in Amsterdam, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/amsterdam/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Amsterdam
 
-17 independent studios working in graphic design in Amsterdam, from the Just a Design List index.
+17 independent graphic design studios in Amsterdam, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [Bruno Arizio](https://justadesignlist.com/studio/bruno-arizio) — Amsterdam, The Netherlands

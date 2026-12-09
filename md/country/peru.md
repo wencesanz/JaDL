@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Peru · Just a Design List"
-description: "2 independent design studios and practices based in Peru. A curated index — browse by city and discipline."
+title: "2 design studios in Peru: Branding, Graphic Design & more"
+description: "2 independent design studios in Peru, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/peru"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Peru
 
-2 independent design studios and practices based in Peru. A curated index — browse by city and discipline.
+2 independent design studios in Peru, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 - [Infinito](https://justadesignlist.com/studio/infinito) — Lima, Madrid, Stockholm, Peru, Spain, Sweden

@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Vienna · Just a Design List"
-description: "10 independent studios working in branding in Vienna, from the Just a Design List index."
+title: "10 branding design studios in Vienna"
+description: "10 independent branding studios in Vienna, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/vienna/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Vienna
 
-10 independent studios working in branding in Vienna, from the Just a Design List index.
+10 independent branding studios in Vienna, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Acute](https://justadesignlist.com/studio/acute) — Vienna, Austria
 - [Afloat](https://justadesignlist.com/studio/afloat) — Vienna, Austria

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in United Arab Emirates · Just a Design List"
-description: "7 independent design studios and practices based in United Arab Emirates. A curated index — browse by city and discipline."
+title: "7 design studios in United Arab Emirates: Branding, Interactive/Digital & more"
+description: "7 independent design studios in United Arab Emirates, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/united-arab-emirates"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # United Arab Emirates
 
-7 independent design studios and practices based in United Arab Emirates. A curated index — browse by city and discipline.
+7 independent design studios in United Arab Emirates, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in United Arab Emirates](https://justadesignlist.com/country/united-arab-emirates/branding) (7)
+By discipline: [7 branding design studios in United Arab Emirates](https://justadesignlist.com/country/united-arab-emirates/branding) (7)
 
 - [Artofmany](https://justadesignlist.com/studio/artofmany) — Barcelona, Dubai, Spain, United Arab Emirates
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA

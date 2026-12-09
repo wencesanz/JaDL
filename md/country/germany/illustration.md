@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in Germany · Just a Design List"
-description: "8 independent studios working in illustration in Germany, from the Just a Design List index."
+title: "8 illustration design studios in Germany"
+description: "8 independent illustration studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/illustration"
 ---
 
@@ -10,7 +10,7 @@ Country · Illustration
 
 # Illustration in Germany
 
-8 independent studios working in illustration in Germany, from the Just a Design List index.
+8 independent illustration studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany

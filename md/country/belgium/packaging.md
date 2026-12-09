@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Belgium · Just a Design List"
-description: "10 independent studios working in packaging in Belgium, from the Just a Design List index."
+title: "10 packaging design studios in Belgium"
+description: "10 independent packaging studios in Belgium, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/belgium/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Belgium
 
-10 independent studios working in packaging in Belgium, from the Just a Design List index.
+10 independent packaging studios in Belgium, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Celta](https://justadesignlist.com/studio/celta) — Antwerp, Belgium

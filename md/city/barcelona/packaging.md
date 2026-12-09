@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Barcelona · Just a Design List"
-description: "38 independent studios working in packaging in Barcelona, from the Just a Design List index."
+title: "38 packaging design studios in Barcelona"
+description: "38 independent packaging studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/barcelona/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Barcelona
 
-38 independent studios working in packaging in Barcelona, from the Just a Design List index.
+38 independent packaging studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain
 - [Atipus Studio](https://justadesignlist.com/studio/atipus-studio) — Barcelona, Spain

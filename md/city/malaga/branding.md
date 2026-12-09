@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Malaga · Just a Design List"
-description: "6 independent studios working in branding in Malaga, from the Just a Design List index."
+title: "6 branding design studios in Malaga"
+description: "6 independent branding studios in Malaga, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/malaga/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Malaga
 
-6 independent studios working in branding in Malaga, from the Just a Design List index.
+6 independent branding studios in Malaga, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [bRIDA®](https://justadesignlist.com/studio/brida) — Malaga, Spain
 - [creanet](https://justadesignlist.com/studio/creanet) — Malaga, Spain

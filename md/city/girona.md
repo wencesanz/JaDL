@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Girona · Just a Design List"
-description: "3 independent design studios based in Girona, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Girona: Graphic Design, Branding & more"
+description: "3 independent design studios in Girona, hand-picked: graphic design, branding and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/girona"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Girona
 
-3 independent design studios based in Girona, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Girona, hand-picked: graphic design, branding and illustration. Each with a link to its website and work.
 
 - [Knüt Studio](https://justadesignlist.com/studio/knut-studio) — Girona, Spain
 - [Marc Monguilod Studio](https://justadesignlist.com/studio/marc-monguilod-studio) — Girona, Spain

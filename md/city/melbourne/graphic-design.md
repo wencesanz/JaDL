@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Melbourne · Just a Design List"
-description: "30 independent studios working in graphic design in Melbourne, from the Just a Design List index."
+title: "30 graphic design studios in Melbourne"
+description: "30 independent graphic design studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/melbourne/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Melbourne
 
-30 independent studios working in graphic design in Melbourne, from the Just a Design List index.
+30 independent graphic design studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam

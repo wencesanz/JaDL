@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Palma de Mallorca · Just a Design List"
-description: "4 independent design studios based in Palma de Mallorca, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Palma de Mallorca: Branding, Graphic Design & more"
+description: "4 independent design studios in Palma de Mallorca, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/palma-de-mallorca"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Palma de Mallorca
 
-4 independent design studios based in Palma de Mallorca, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Palma de Mallorca, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Atlas](https://justadesignlist.com/studio/atlas) — Palma de Mallorca, London, Spain, England
 - [Positive Studio](https://justadesignlist.com/studio/positive-studio) — Palma de Mallorca, Spain

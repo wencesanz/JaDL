@@ -1,6 +1,6 @@
 ---
-title: "Design studios in French Polynesia · Just a Design List"
-description: "1 independent design studio and practices based in French Polynesia. A curated index — browse by city and discipline."
+title: "1 design studio in French Polynesia: Branding, Interactive/Digital & more"
+description: "1 independent design studio in French Polynesia, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/french-polynesia"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ Country
 
 # French Polynesia
 
-1 independent design studio and practices based in French Polynesia. A curated index — browse by city and discipline.
+1 independent design studio in French Polynesia, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work.
 
 - [Proxy](https://justadesignlist.com/studio/proxy) — London, Maharepa, England, French Polynesia
 

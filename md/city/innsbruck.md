@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Innsbruck · Just a Design List"
-description: "2 independent design studios based in Innsbruck, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Innsbruck: Branding, Graphic Design & more"
+description: "2 independent design studios in Innsbruck, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/innsbruck"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Innsbruck
 
-2 independent design studios based in Innsbruck, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Innsbruck, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Meinhard Taxer](https://justadesignlist.com/studio/meinhard-taxer) — Innsbruck, Austria
 - [Snøhetta](https://justadesignlist.com/studio/sn-hetta) — Oslo, New York, San Francisco, Paris, Hong Kong, Melbourne, Innsbruck, Shenzhen, Adelaide, Norway, Australia, USA, France, Austria, China

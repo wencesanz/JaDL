@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in Berlin · Just a Design List"
-description: "6 independent studios working in advertising/campaigns in Berlin, from the Just a Design List index."
+title: "6 advertising/campaigns design studios in Berlin"
+description: "6 independent advertising/campaigns studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ City · Advertising/Campaigns
 
 # Advertising/Campaigns in Berlin
 
-6 independent studios working in advertising/campaigns in Berlin, from the Just a Design List index.
+6 independent advertising/campaigns studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [CATK](https://justadesignlist.com/studio/catk) — Berlin, Germany
 - [Giang Ho](https://justadesignlist.com/studio/giang-ho) — Berlin, Germany

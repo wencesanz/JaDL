@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Los Angeles · Just a Design List"
-description: "20 independent studios working in packaging in Los Angeles, from the Just a Design List index."
+title: "20 packaging design studios in Los Angeles"
+description: "20 independent packaging studios in Los Angeles, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/los-angeles/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Los Angeles
 
-20 independent studios working in packaging in Los Angeles, from the Just a Design List index.
+20 independent packaging studios in Los Angeles, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA
 - [CLUB](https://justadesignlist.com/studio/club) — Los Angeles, USA

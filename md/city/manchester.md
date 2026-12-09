@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Manchester · Just a Design List"
-description: "12 independent design studios based in Manchester, from the Just a Design List index. Browse by discipline."
+title: "12 design studios in Manchester: Branding, Interactive/Digital & more"
+description: "12 independent design studios in Manchester, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/manchester"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Manchester
 
-12 independent design studios based in Manchester, from the Just a Design List index. Browse by discipline.
+12 independent design studios in Manchester, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Manchester](https://justadesignlist.com/city/manchester/branding) (12), [Interactive/Digital design studios in Manchester](https://justadesignlist.com/city/manchester/interactive-digital) (6), [Graphic Design studios in Manchester](https://justadesignlist.com/city/manchester/graphic-design) (5)
+By discipline: [12 branding design studios in Manchester](https://justadesignlist.com/city/manchester/branding) (12), [6 interactive/digital design studios in Manchester](https://justadesignlist.com/city/manchester/interactive-digital) (6), [5 graphic design studios in Manchester](https://justadesignlist.com/city/manchester/graphic-design) (5)
 
 - [Alphabet](https://justadesignlist.com/studio/alphabet) — Manchester, England
 - [Anti Average®](https://justadesignlist.com/studio/anti-average) — Manchester, England

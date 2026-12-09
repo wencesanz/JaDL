@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Düsseldorf · Just a Design List"
-description: "4 independent design studios based in Düsseldorf, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Düsseldorf: Branding, Graphic Design & more"
+description: "4 independent design studios in Düsseldorf, hand-picked: branding, graphic design and advertising/campaigns. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/dusseldorf"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Düsseldorf
 
-4 independent design studios based in Düsseldorf, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Düsseldorf, hand-picked: branding, graphic design and advertising/campaigns. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [buero ®S](https://justadesignlist.com/studio/buero-s) — Düsseldorf, Germany

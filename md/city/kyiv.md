@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Kyiv · Just a Design List"
-description: "4 independent design studios based in Kyiv, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Kyiv: Branding, Graphic Design & more"
+description: "4 independent design studios in Kyiv, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/kyiv"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Kyiv
 
-4 independent design studios based in Kyiv, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Kyiv, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Daria Stetsenko](https://justadesignlist.com/studio/daria-stetsenko) — Kyiv, Ukraine
 - [Molto Bureau](https://justadesignlist.com/studio/molto-bureau) — Kyiv, Ukraine

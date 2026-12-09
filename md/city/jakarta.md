@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Jakarta · Just a Design List"
-description: "1 independent design studio based in Jakarta, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Jakarta: Branding, Graphic Design & more"
+description: "1 independent design studio in Jakarta, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/jakarta"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Jakarta
 
-1 independent design studio based in Jakarta, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Jakarta, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Satu Collective](https://justadesignlist.com/studio/satu-collective) — Jakarta, Indonesia
 

@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Los Angeles · Just a Design List"
-description: "46 independent studios working in branding in Los Angeles, from the Just a Design List index."
+title: "46 branding design studios in Los Angeles"
+description: "46 independent branding studios in Los Angeles, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/los-angeles/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Los Angeles
 
-46 independent studios working in branding in Los Angeles, from the Just a Design List index.
+46 independent branding studios in Los Angeles, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Applied arts](https://justadesignlist.com/studio/applied-arts) — Stevensville, New York, Chicago, Los Angeles, USA

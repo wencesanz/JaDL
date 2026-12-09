@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Hamburg · Just a Design List"
-description: "6 independent studios working in typography in Hamburg, from the Just a Design List index."
+title: "6 typography design studios in Hamburg"
+description: "6 independent typography studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hamburg/typography"
 ---
 
@@ -10,7 +10,7 @@ City · Typography
 
 # Typography in Hamburg
 
-6 independent studios working in typography in Hamburg, from the Just a Design List index.
+6 independent typography studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany
 - [Hyperfocus](https://justadesignlist.com/studio/hyperfocus) — Hamburg, Germany

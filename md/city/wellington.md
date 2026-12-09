@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Wellington · Just a Design List"
-description: "2 independent design studios based in Wellington, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Wellington: Branding, Interactive/Digital & more"
+description: "2 independent design studios in Wellington, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/wellington"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Wellington
 
-2 independent design studios based in Wellington, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Wellington, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [Grafik](https://justadesignlist.com/studio/grafik) — Wellington, New Zealand
 - [Semper Semper™](https://justadesignlist.com/studio/semper-semper) — Wellington, New Zealand

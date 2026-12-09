@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Tokyo · Just a Design List"
-description: "6 independent studios working in interactive/digital in Tokyo, from the Just a Design List index."
+title: "6 interactive/digital design studios in Tokyo"
+description: "6 independent interactive/digital studios in Tokyo, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/tokyo/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Tokyo
 
-6 independent studios working in interactive/digital in Tokyo, from the Just a Design List index.
+6 independent interactive/digital studios in Tokyo, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AD&D](https://justadesignlist.com/studio/adandd) — Tokyo, Japan
 - [ANDMADE Inc.](https://justadesignlist.com/studio/andmade-inc) — Tokyo, Japan

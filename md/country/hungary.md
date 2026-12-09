@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Hungary · Just a Design List"
-description: "6 independent design studios and practices based in Hungary. A curated index — browse by city and discipline."
+title: "6 design studios in Hungary: Branding, Interactive/Digital & more"
+description: "6 independent design studios in Hungary, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/hungary"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Hungary
 
-6 independent design studios and practices based in Hungary. A curated index — browse by city and discipline.
+6 independent design studios in Hungary, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Hungary](https://justadesignlist.com/country/hungary/branding) (6), [Interactive/Digital design studios in Hungary](https://justadesignlist.com/country/hungary/interactive-digital) (5)
+By discipline: [6 branding design studios in Hungary](https://justadesignlist.com/country/hungary/branding) (6), [5 interactive/digital design studios in Hungary](https://justadesignlist.com/country/hungary/interactive-digital) (5)
 
 - [Classmate Studio](https://justadesignlist.com/studio/classmate-studio) — Helsinki, Budapest, Glasgow, Finland, Hungary, Scotland
 - [Comet](https://justadesignlist.com/studio/comet) — Budapest, Hungary

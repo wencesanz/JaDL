@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Argentina · Just a Design List"
-description: "5 independent studios working in interactive/digital in Argentina, from the Just a Design List index."
+title: "5 interactive/digital design studios in Argentina"
+description: "5 independent interactive/digital studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/argentina/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Argentina
 
-5 independent studios working in interactive/digital in Argentina, from the Just a Design List index.
+5 independent interactive/digital studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Kinoto Studio](https://justadesignlist.com/studio/kinoto-studio) — Buenos Aires, Argentina
 - [Los Caballos Design Studio](https://justadesignlist.com/studio/los-caballos-design-studio) — Buenos Aires, Argentina

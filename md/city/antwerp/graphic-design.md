@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Antwerp · Just a Design List"
-description: "5 independent studios working in graphic design in Antwerp, from the Just a Design List index."
+title: "5 graphic design studios in Antwerp"
+description: "5 independent graphic design studios in Antwerp, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/antwerp/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Antwerp
 
-5 independent studios working in graphic design in Antwerp, from the Just a Design List index.
+5 independent graphic design studios in Antwerp, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Celta](https://justadesignlist.com/studio/celta) — Antwerp, Belgium
 - [Specht Studio](https://justadesignlist.com/studio/specht-studio) — Antwerp, Belgium

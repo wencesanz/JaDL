@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Montreal · Just a Design List"
-description: "17 independent studios working in graphic design in Montreal, from the Just a Design List index."
+title: "17 graphic design studios in Montreal"
+description: "17 independent graphic design studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/montreal/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Montreal
 
-17 independent studios working in graphic design in Montreal, from the Just a Design List index.
+17 independent graphic design studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
 - [AWP](https://justadesignlist.com/studio/awp) — Montreal, Canada

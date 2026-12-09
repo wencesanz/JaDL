@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bristol · Just a Design List"
-description: "2 independent design studios based in Bristol, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Bristol: Branding, Interactive/Digital & more"
+description: "2 independent design studios in Bristol, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bristol"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Bristol
 
-2 independent design studios based in Bristol, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Bristol, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work.
 
 - [Jamie Quantrill](https://justadesignlist.com/studio/jamie-quantrill) — Bristol, England
 - [Monday Nights](https://justadesignlist.com/studio/monday-nights) — London, Bristol, England

@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in Los Angeles · Just a Design List"
-description: "7 independent studios working in advertising/campaigns in Los Angeles, from the Just a Design List index."
+title: "7 advertising/campaigns design studios in Los Angeles"
+description: "7 independent advertising/campaigns studios in Los Angeles, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/los-angeles/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ City · Advertising/Campaigns
 
 # Advertising/Campaigns in Los Angeles
 
-7 independent studios working in advertising/campaigns in Los Angeles, from the Just a Design List index.
+7 independent advertising/campaigns studios in Los Angeles, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA
 - [GrandArmy](https://justadesignlist.com/studio/grandarmy) — New York, Los Angeles, USA

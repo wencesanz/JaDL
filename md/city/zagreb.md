@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Zagreb · Just a Design List"
-description: "3 independent design studios based in Zagreb, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Zagreb: Branding, Graphic Design & more"
+description: "3 independent design studios in Zagreb, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/zagreb"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Zagreb
 
-3 independent design studios based in Zagreb, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Zagreb, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Beton](https://justadesignlist.com/studio/beton) — Zagreb, Croatia
 - [Studio Size](https://justadesignlist.com/studio/studio-size) — Zagreb, Croatia

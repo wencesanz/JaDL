@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Guadalajara · Just a Design List"
-description: "1 independent design studio based in Guadalajara, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Guadalajara: Branding"
+description: "1 independent design studio in Guadalajara, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/guadalajara"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Guadalajara
 
-1 independent design studio based in Guadalajara, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Guadalajara, hand-picked: branding. Each with a link to its website and work.
 
 - [Estudio Cariño](https://justadesignlist.com/studio/estudio-carino) — Guadalajara, Mexico
 

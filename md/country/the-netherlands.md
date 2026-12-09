@@ -1,6 +1,6 @@
 ---
-title: "Design studios in The Netherlands · Just a Design List"
-description: "62 independent design studios and practices based in The Netherlands. A curated index — browse by city and discipline."
+title: "62 design studios in The Netherlands: Branding, Interactive/Digital & more"
+description: "62 independent design studios in The Netherlands, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/the-netherlands"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # The Netherlands
 
-62 independent design studios and practices based in The Netherlands. A curated index — browse by city and discipline.
+62 independent design studios in The Netherlands, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/branding) (49), [Interactive/Digital design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/interactive-digital) (34), [Graphic Design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/graphic-design) (26), [Motion design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/motion) (12), [Packaging design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/packaging) (10), [Advertising/Campaigns design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/advertising-campaigns) (5)
+By discipline: [49 branding design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/branding) (49), [34 interactive/digital design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/interactive-digital) (34), [26 graphic design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/graphic-design) (26), [12 motion design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/motion) (12), [10 packaging design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/packaging) (10), [5 advertising/campaigns design studios in The Netherlands](https://justadesignlist.com/country/the-netherlands/advertising-campaigns) (5)
 
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [Adoratorio Studio](https://justadesignlist.com/studio/adoratorio-studio) — Brescia, Amsterdam, Italy, The Netherlands

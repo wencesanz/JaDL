@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Latvia · Just a Design List"
-description: "3 independent design studios and practices based in Latvia. A curated index — browse by city and discipline."
+title: "3 design studios in Latvia: Branding, Graphic Design & more"
+description: "3 independent design studios in Latvia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/latvia"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Latvia
 
-3 independent design studios and practices based in Latvia. A curated index — browse by city and discipline.
+3 independent design studios in Latvia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Asketic](https://justadesignlist.com/studio/asketic) — Riga, Latvia
 - [Gramática](https://justadesignlist.com/studio/gramatica) — London, Riga, England, Latvia

@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Portland · Just a Design List"
-description: "7 independent studios working in graphic design in Portland, from the Just a Design List index."
+title: "7 graphic design studios in Portland"
+description: "7 independent graphic design studios in Portland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/portland/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Portland
 
-7 independent studios working in graphic design in Portland, from the Just a Design List index.
+7 independent graphic design studios in Portland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Emily Klaebe](https://justadesignlist.com/studio/emily-klaebe) — Portland, USA
 - [Industry](https://justadesignlist.com/studio/industry) — Portland, USA

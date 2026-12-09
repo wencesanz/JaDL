@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in The Netherlands · Just a Design List"
-description: "49 independent studios working in branding in The Netherlands, from the Just a Design List index."
+title: "49 branding design studios in The Netherlands"
+description: "49 independent branding studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/the-netherlands/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in The Netherlands
 
-49 independent studios working in branding in The Netherlands, from the Just a Design List index.
+49 independent branding studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [Adoratorio Studio](https://justadesignlist.com/studio/adoratorio-studio) — Brescia, Amsterdam, Italy, The Netherlands

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Lucerne · Just a Design List"
-description: "1 independent design studio based in Lucerne, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Lucerne: Graphic Design, Typography"
+description: "1 independent design studio in Lucerne, hand-picked: graphic design and typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/lucerne"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Lucerne
 
-1 independent design studio based in Lucerne, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Lucerne, hand-picked: graphic design and typography. Each with a link to its website and work.
 
 - [Studio Feixen](https://justadesignlist.com/studio/studio-feixen) — Lucerne, Switzerland
 

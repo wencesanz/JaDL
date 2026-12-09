@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Mono · Just a Design List"
-description: "1 independent design studio based in Mono, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Mono: Advertising/Campaigns, Branding & more"
+description: "1 independent design studio in Mono, hand-picked: advertising/campaigns, branding and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/mono"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Mono
 
-1 independent design studio based in Mono, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Mono, hand-picked: advertising/campaigns, branding and illustration. Each with a link to its website and work.
 
 - [Believe In](https://justadesignlist.com/studio/believe-in) — Exeter, Mono, England, Canada
 

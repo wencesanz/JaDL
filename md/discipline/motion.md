@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios · Just a Design List"
-description: "235 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city."
+title: "235 motion design studios worldwide, by city and country"
+description: "235 independent motion studios and designers from 42 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/motion"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Motion
 
-235 independent studios and designers working in motion, collected in the Just a Design List index. Browse by country and city.
+235 independent motion studios and designers from 42 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France

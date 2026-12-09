@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Brugge · Just a Design List"
-description: "1 independent design studio based in Brugge, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Brugge: Branding, Graphic Design"
+description: "1 independent design studio in Brugge, hand-picked: branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/brugge"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Brugge
 
-1 independent design studio based in Brugge, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Brugge, hand-picked: branding and graphic design. Each with a link to its website and work.
 
 - [Davy Denduyver](https://justadesignlist.com/studio/davy-denduyver) — Brugge, Belgium
 

@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Austria · Just a Design List"
-description: "19 independent studios working in branding in Austria, from the Just a Design List index."
+title: "19 branding design studios in Austria"
+description: "19 independent branding studios in Austria, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/austria/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Austria
 
-19 independent studios working in branding in Austria, from the Just a Design List index.
+19 independent branding studios in Austria, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Acute](https://justadesignlist.com/studio/acute) — Vienna, Austria
 - [Afloat](https://justadesignlist.com/studio/afloat) — Vienna, Austria

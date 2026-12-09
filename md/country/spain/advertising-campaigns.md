@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in Spain · Just a Design List"
-description: "12 independent studios working in advertising/campaigns in Spain, from the Just a Design List index."
+title: "12 advertising/campaigns design studios in Spain"
+description: "12 independent advertising/campaigns studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/spain/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in Spain
 
-12 independent studios working in advertising/campaigns in Spain, from the Just a Design List index.
+12 independent advertising/campaigns studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Crowd.Digital](https://justadesignlist.com/studio/crowd-digital) — Barcelona, Spain
 - [Diferente](https://justadesignlist.com/studio/diferente) — Barcelona, Spain

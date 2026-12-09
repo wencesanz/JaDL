@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Brussels · Just a Design List"
-description: "6 independent design studios based in Brussels, from the Just a Design List index. Browse by discipline."
+title: "6 design studios in Brussels: Branding, Interactive/Digital & more"
+description: "6 independent design studios in Brussels, hand-picked: branding, interactive/digital and typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/brussels"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Brussels
 
-6 independent design studios based in Brussels, from the Just a Design List index. Browse by discipline.
+6 independent design studios in Brussels, hand-picked: branding, interactive/digital and typography. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Brussels](https://justadesignlist.com/city/brussels/branding) (6), [Interactive/Digital design studios in Brussels](https://justadesignlist.com/city/brussels/interactive-digital) (5)
+By discipline: [6 branding design studios in Brussels](https://justadesignlist.com/city/brussels/branding) (6), [5 interactive/digital design studios in Brussels](https://justadesignlist.com/city/brussels/interactive-digital) (5)
 
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Coast](https://justadesignlist.com/studio/coast) — Brussels, Belgium

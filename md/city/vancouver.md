@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Vancouver · Just a Design List"
-description: "15 independent design studios based in Vancouver, from the Just a Design List index. Browse by discipline."
+title: "15 design studios in Vancouver: Branding, Interactive/Digital & more"
+description: "15 independent design studios in Vancouver, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/vancouver"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Vancouver
 
-15 independent design studios based in Vancouver, from the Just a Design List index. Browse by discipline.
+15 independent design studios in Vancouver, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Vancouver](https://justadesignlist.com/city/vancouver/branding) (12), [Interactive/Digital design studios in Vancouver](https://justadesignlist.com/city/vancouver/interactive-digital) (9), [Graphic Design studios in Vancouver](https://justadesignlist.com/city/vancouver/graphic-design) (8), [Packaging design studios in Vancouver](https://justadesignlist.com/city/vancouver/packaging) (6)
+By discipline: [12 branding design studios in Vancouver](https://justadesignlist.com/city/vancouver/branding) (12), [9 interactive/digital design studios in Vancouver](https://justadesignlist.com/city/vancouver/interactive-digital) (9), [8 graphic design studios in Vancouver](https://justadesignlist.com/city/vancouver/graphic-design) (8), [6 packaging design studios in Vancouver](https://justadesignlist.com/city/vancouver/packaging) (6)
 
 - [Cossette](https://justadesignlist.com/studio/cossette) — Montreal, Québec, Toronto, Halifax, Vancouver, Canada
 - [Faculty](https://justadesignlist.com/studio/faculty) — Vancouver, Canada

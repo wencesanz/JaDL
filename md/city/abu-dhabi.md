@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Abu Dhabi · Just a Design List"
-description: "1 independent design studio based in Abu Dhabi, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Abu Dhabi: Advertising/Campaigns, Branding & more"
+description: "1 independent design studio in Abu Dhabi, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/abu-dhabi"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Abu Dhabi
 
-1 independent design studio based in Abu Dhabi, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Abu Dhabi, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work.
 
 - [Recent™](https://justadesignlist.com/studio/recent) — Amsterdam, Abu Dhabi, The Netherlands, United Arab Emirates
 

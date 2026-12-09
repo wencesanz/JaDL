@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Zurich · Just a Design List"
-description: "11 independent studios working in interactive/digital in Zurich, from the Just a Design List index."
+title: "11 interactive/digital design studios in Zurich"
+description: "11 independent interactive/digital studios in Zurich, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/zurich/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Zurich
 
-11 independent studios working in interactive/digital in Zurich, from the Just a Design List index.
+11 independent interactive/digital studios in Zurich, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
 - [Herendi Artemisio](https://justadesignlist.com/studio/herendi-artemisio) — Zurich, Switzerland

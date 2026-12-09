@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Canada · Just a Design List"
-description: "28 independent studios working in interactive/digital in Canada, from the Just a Design List index."
+title: "28 interactive/digital design studios in Canada"
+description: "28 independent interactive/digital studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Canada
 
-28 independent studios working in interactive/digital in Canada, from the Just a Design List index.
+28 independent interactive/digital studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada

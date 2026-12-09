@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Germany · Just a Design List"
-description: "65 independent studios working in graphic design in Germany, from the Just a Design List index."
+title: "65 graphic design studios in Germany"
+description: "65 independent graphic design studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Germany
 
-65 independent studios working in graphic design in Germany, from the Just a Design List index.
+65 independent graphic design studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy

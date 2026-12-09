@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Switzerland · Just a Design List"
-description: "11 independent studios working in packaging in Switzerland, from the Just a Design List index."
+title: "11 packaging design studios in Switzerland"
+description: "11 independent packaging studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/switzerland/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Switzerland
 
-11 independent studios working in packaging in Switzerland, from the Just a Design List index.
+11 independent packaging studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Aris Zenone](https://justadesignlist.com/studio/aris-zenone) — Lausanne, Switzerland
 - [Atelier Pol](https://justadesignlist.com/studio/atelier-pol) — Bern, Switzerland

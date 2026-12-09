@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Barcelona · Just a Design List"
-description: "68 independent studios working in graphic design in Barcelona, from the Just a Design List index."
+title: "68 graphic design studios in Barcelona"
+description: "68 independent graphic design studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/barcelona/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Barcelona
 
-68 independent studios working in graphic design in Barcelona, from the Just a Design List index.
+68 independent graphic design studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain
 - [Arnau Pi](https://justadesignlist.com/studio/arnau-pi) — Barcelona, Spain

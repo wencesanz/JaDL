@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Venezuela · Just a Design List"
-description: "1 independent design studio and practices based in Venezuela. A curated index — browse by city and discipline."
+title: "1 design studio in Venezuela: Branding, Graphic Design & more"
+description: "1 independent design studio in Venezuela, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/venezuela"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ Country
 
 # Venezuela
 
-1 independent design studio and practices based in Venezuela. A curated index — browse by city and discipline.
+1 independent design studio in Venezuela, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 

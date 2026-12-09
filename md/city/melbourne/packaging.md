@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Melbourne · Just a Design List"
-description: "16 independent studios working in packaging in Melbourne, from the Just a Design List index."
+title: "16 packaging design studios in Melbourne"
+description: "16 independent packaging studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/melbourne/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Melbourne
 
-16 independent studios working in packaging in Melbourne, from the Just a Design List index.
+16 independent packaging studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia

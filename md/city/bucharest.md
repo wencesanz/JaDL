@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bucharest · Just a Design List"
-description: "4 independent design studios based in Bucharest, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Bucharest: Branding, Graphic Design & more"
+description: "4 independent design studios in Bucharest, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bucharest"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Bucharest
 
-4 independent design studios based in Bucharest, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Bucharest, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Brandient](https://justadesignlist.com/studio/brandient) — Bucharest, Romania
 - [Daniel and Andrew](https://justadesignlist.com/studio/daniel-and-andrew) — Bucharest, Romania

@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Oslo · Just a Design List"
-description: "7 independent studios working in graphic design in Oslo, from the Just a Design List index."
+title: "7 graphic design studios in Oslo"
+description: "7 independent graphic design studios in Oslo, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/oslo/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Oslo
 
-7 independent studios working in graphic design in Oslo, from the Just a Design List index.
+7 independent graphic design studios in Oslo, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ben K. Wallace](https://justadesignlist.com/studio/ben-k-wallace) — Oslo, Norway
 - [Grebban](https://justadesignlist.com/studio/grebban) — Stockholm, Copenhagen, Oslo, London, Gothenburg, Sweden, Denmark, Norway, England

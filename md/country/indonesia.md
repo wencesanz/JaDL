@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Indonesia · Just a Design List"
-description: "2 independent design studios and practices based in Indonesia. A curated index — browse by city and discipline."
+title: "2 design studios in Indonesia: Branding, Graphic Design & more"
+description: "2 independent design studios in Indonesia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/indonesia"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Indonesia
 
-2 independent design studios and practices based in Indonesia. A curated index — browse by city and discipline.
+2 independent design studios in Indonesia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Bersus](https://justadesignlist.com/studio/bersus) — Bali, Indonesia
 - [Satu Collective](https://justadesignlist.com/studio/satu-collective) — Jakarta, Indonesia

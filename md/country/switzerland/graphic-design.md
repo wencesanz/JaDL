@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Switzerland · Just a Design List"
-description: "50 independent studios working in graphic design in Switzerland, from the Just a Design List index."
+title: "50 graphic design studios in Switzerland"
+description: "50 independent graphic design studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/switzerland/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Switzerland
 
-50 independent studios working in graphic design in Switzerland, from the Just a Design List index.
+50 independent graphic design studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
 - [Aris Zenone](https://justadesignlist.com/studio/aris-zenone) — Lausanne, Switzerland

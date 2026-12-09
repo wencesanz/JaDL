@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Trondheim · Just a Design List"
-description: "1 independent design studio based in Trondheim, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Trondheim: Branding, Interactive/Digital"
+description: "1 independent design studio in Trondheim, hand-picked: branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/trondheim"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Trondheim
 
-1 independent design studio based in Trondheim, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Trondheim, hand-picked: branding and interactive/digital. Each with a link to its website and work.
 
 - [Nonspace](https://justadesignlist.com/studio/nonspace) — Bergen, Trondheim, Norway
 

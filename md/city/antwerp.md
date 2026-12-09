@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Antwerp · Just a Design List"
-description: "8 independent design studios based in Antwerp, from the Just a Design List index. Browse by discipline."
+title: "8 design studios in Antwerp: Branding, Packaging & more"
+description: "8 independent design studios in Antwerp, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/antwerp"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Antwerp
 
-8 independent design studios based in Antwerp, from the Just a Design List index. Browse by discipline.
+8 independent design studios in Antwerp, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Antwerp](https://justadesignlist.com/city/antwerp/branding) (6), [Packaging design studios in Antwerp](https://justadesignlist.com/city/antwerp/packaging) (6), [Graphic Design studios in Antwerp](https://justadesignlist.com/city/antwerp/graphic-design) (5)
+By discipline: [6 branding design studios in Antwerp](https://justadesignlist.com/city/antwerp/branding) (6), [6 packaging design studios in Antwerp](https://justadesignlist.com/city/antwerp/packaging) (6), [5 graphic design studios in Antwerp](https://justadesignlist.com/city/antwerp/graphic-design) (5)
 
 - [Celta](https://justadesignlist.com/studio/celta) — Antwerp, Belgium
 - [FCKLCK STUDIO](https://justadesignlist.com/studio/fcklck-studio) — Amsterdam, Antwerp, London, The Netherlands, Belgium, England

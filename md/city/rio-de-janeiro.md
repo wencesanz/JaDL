@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Rio de Janeiro · Just a Design List"
-description: "2 independent design studios based in Rio de Janeiro, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Rio de Janeiro: Branding, Graphic Design & more"
+description: "2 independent design studios in Rio de Janeiro, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/rio-de-janeiro"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Rio de Janeiro
 
-2 independent design studios based in Rio de Janeiro, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Rio de Janeiro, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [ESTUDIO CRU](https://justadesignlist.com/studio/estudio-cru) — Rio de Janeiro, Brazil
 - [Vissotto Studio & Co.™](https://justadesignlist.com/studio/vissotto-studio-and-co) — Rio de Janeiro, Brazil

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Haugesund · Just a Design List"
-description: "1 independent design studio based in Haugesund, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Haugesund: Branding"
+description: "1 independent design studio in Haugesund, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/haugesund"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Haugesund
 
-1 independent design studio based in Haugesund, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Haugesund, hand-picked: branding. Each with a link to its website and work.
 
 - [Larssen & Amaral](https://justadesignlist.com/studio/larssen-and-amaral) — Haugesund, Norway
 

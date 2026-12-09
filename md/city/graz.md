@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Graz · Just a Design List"
-description: "6 independent design studios based in Graz, from the Just a Design List index. Browse by discipline."
+title: "6 design studios in Graz: Branding, Graphic Design & more"
+description: "6 independent design studios in Graz, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/graz"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Graz
 
-6 independent design studios based in Graz, from the Just a Design List index. Browse by discipline.
+6 independent design studios in Graz, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Graz](https://justadesignlist.com/city/graz/branding) (6), [Graphic Design studios in Graz](https://justadesignlist.com/city/graz/graphic-design) (5), [Interactive/Digital design studios in Graz](https://justadesignlist.com/city/graz/interactive-digital) (5)
+By discipline: [6 branding design studios in Graz](https://justadesignlist.com/city/graz/branding) (6), [5 graphic design studios in Graz](https://justadesignlist.com/city/graz/graphic-design) (5), [5 interactive/digital design studios in Graz](https://justadesignlist.com/city/graz/interactive-digital) (5)
 
 - [Diemling](https://justadesignlist.com/studio/diemling) — Graz, Austria
 - [RAWTY](https://justadesignlist.com/studio/rawty) — Graz, Austria

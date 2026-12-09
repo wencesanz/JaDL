@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Munich · Just a Design List"
-description: "9 independent studios working in interactive/digital in Munich, from the Just a Design List index."
+title: "9 interactive/digital design studios in Munich"
+description: "9 independent interactive/digital studios in Munich, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/munich/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Munich
 
-9 independent studios working in interactive/digital in Munich, from the Just a Design List index.
+9 independent interactive/digital studios in Munich, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Bureau Borsche](https://justadesignlist.com/studio/bureau-borsche) — Munich, Germany

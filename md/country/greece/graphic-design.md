@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Greece · Just a Design List"
-description: "12 independent studios working in graphic design in Greece, from the Just a Design List index."
+title: "12 graphic design studios in Greece"
+description: "12 independent graphic design studios in Greece, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/greece/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Greece
 
-12 independent studios working in graphic design in Greece, from the Just a Design List index.
+12 independent graphic design studios in Greece, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Another Practice](https://justadesignlist.com/studio/another-practice) — Athens, Greece

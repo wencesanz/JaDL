@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Sweden · Just a Design List"
-description: "23 independent studios working in graphic design in Sweden, from the Just a Design List index."
+title: "23 graphic design studios in Sweden"
+description: "23 independent graphic design studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/sweden/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Sweden
 
-23 independent studios working in graphic design in Sweden, from the Just a Design List index.
+23 independent graphic design studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [25AH](https://justadesignlist.com/studio/25ah) — Stockholm, Sweden
 - [Aoki](https://justadesignlist.com/studio/aoki) — Gothenburg, Sweden

@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Madrid · Just a Design List"
-description: "8 independent studios working in typography in Madrid, from the Just a Design List index."
+title: "8 typography design studios in Madrid"
+description: "8 independent typography studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/madrid/typography"
 ---
 
@@ -10,7 +10,7 @@ City · Typography
 
 # Typography in Madrid
 
-8 independent studios working in typography in Madrid, from the Just a Design List index.
+8 independent typography studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain
 - [Errea](https://justadesignlist.com/studio/errea) — Pamplona, Cádiz, Madrid, Spain

@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Italy · Just a Design List"
-description: "15 independent studios working in packaging in Italy, from the Just a Design List index."
+title: "15 packaging design studios in Italy"
+description: "15 independent packaging studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/italy/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Italy
 
-15 independent studios working in packaging in Italy, from the Just a Design List index.
+15 independent packaging studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Auge Design](https://justadesignlist.com/studio/auge-design) — Firenze, Italy

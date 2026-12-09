@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Leipzig · Just a Design List"
-description: "1 independent design studio based in Leipzig, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Leipzig: Graphic Design"
+description: "1 independent design studio in Leipzig, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/leipzig"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Leipzig
 
-1 independent design studio based in Leipzig, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Leipzig, hand-picked: graphic design. Each with a link to its website and work.
 
 - [Lamm & Kirch](https://justadesignlist.com/studio/lamm-and-kirch) — Berlin, Leipzig, Germany
 

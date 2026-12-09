@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Cornwall · Just a Design List"
-description: "2 independent design studios based in Cornwall, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Cornwall: Advertising/Campaigns, Branding & more"
+description: "2 independent design studios in Cornwall, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/cornwall"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Cornwall
 
-2 independent design studios based in Cornwall, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Cornwall, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work.
 
 - [Guest Studio](https://justadesignlist.com/studio/guest-studio) — London, Cornwall, England
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England

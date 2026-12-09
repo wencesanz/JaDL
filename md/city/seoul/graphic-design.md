@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Seoul · Just a Design List"
-description: "10 independent studios working in graphic design in Seoul, from the Just a Design List index."
+title: "10 graphic design studios in Seoul"
+description: "10 independent graphic design studios in Seoul, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/seoul/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Seoul
 
-10 independent studios working in graphic design in Seoul, from the Just a Design List index.
+10 independent graphic design studios in Seoul, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [HAUS ARDORYOUTH](https://justadesignlist.com/studio/haus-ardoryouth) — Seoul, South Korea
 - [Jaemin Lee](https://justadesignlist.com/studio/jaemin-lee) — Seoul, South Korea

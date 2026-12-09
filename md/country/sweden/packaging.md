@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Sweden · Just a Design List"
-description: "14 independent studios working in packaging in Sweden, from the Just a Design List index."
+title: "14 packaging design studios in Sweden"
+description: "14 independent packaging studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/sweden/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Sweden
 
-14 independent studios working in packaging in Sweden, from the Just a Design List index.
+14 independent packaging studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ateljé Altmann](https://justadesignlist.com/studio/atelje-altmann) — Stockholm, Sweden
 - [BAS ID](https://justadesignlist.com/studio/bas-id) — Stockholm, Sweden

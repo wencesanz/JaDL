@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in San Francisco · Just a Design List"
-description: "18 independent studios working in interactive/digital in San Francisco, from the Just a Design List index."
+title: "18 interactive/digital design studios in San Francisco"
+description: "18 independent interactive/digital studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/san-francisco/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in San Francisco
 
-18 independent studios working in interactive/digital in San Francisco, from the Just a Design List index.
+18 independent interactive/digital studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA

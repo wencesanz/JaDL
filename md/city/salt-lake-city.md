@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Salt Lake City · Just a Design List"
-description: "2 independent design studios based in Salt Lake City, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Salt Lake City: Graphic Design, Typography"
+description: "2 independent design studios in Salt Lake City, hand-picked: graphic design and typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/salt-lake-city"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Salt Lake City
 
-2 independent design studios based in Salt Lake City, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Salt Lake City, hand-picked: graphic design and typography. Each with a link to its website and work.
 
 - [7D8](https://justadesignlist.com/studio/7d8) — Salt Lake City, USA
 - [Connary Fagen, Inc.](https://justadesignlist.com/studio/connary-fagen-inc) — Salt Lake City, USA

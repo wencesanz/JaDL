@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Tampa · Just a Design List"
-description: "1 independent design studio based in Tampa, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Tampa: Branding"
+description: "1 independent design studio in Tampa, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/tampa"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Tampa
 
-1 independent design studio based in Tampa, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Tampa, hand-picked: branding. Each with a link to its website and work.
 
 - [MoreSimple](https://justadesignlist.com/studio/moresimple) — Tampa, USA
 

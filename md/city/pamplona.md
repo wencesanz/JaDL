@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Pamplona · Just a Design List"
-description: "4 independent design studios based in Pamplona, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Pamplona: Branding, Graphic Design & more"
+description: "4 independent design studios in Pamplona, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/pamplona"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Pamplona
 
-4 independent design studios based in Pamplona, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Pamplona, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Bonita](https://justadesignlist.com/studio/bonita) — Pamplona, Spain
 - [Errea](https://justadesignlist.com/studio/errea) — Pamplona, Cádiz, Madrid, Spain

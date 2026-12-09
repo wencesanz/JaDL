@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in San Francisco · Just a Design List"
-description: "15 independent studios working in graphic design in San Francisco, from the Just a Design List index."
+title: "15 graphic design studios in San Francisco"
+description: "15 independent graphic design studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/san-francisco/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in San Francisco
 
-15 independent studios working in graphic design in San Francisco, from the Just a Design List index.
+15 independent graphic design studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA
 - [Clay](https://justadesignlist.com/studio/clay) — San Francisco, New York, Austin, Denver, Lisbon, Belgrade, USA, Portugal, Serbia

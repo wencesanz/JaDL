@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Constance City · Just a Design List"
-description: "1 independent design studio based in Constance City, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Constance City: Typography"
+description: "1 independent design studio in Constance City, hand-picked: typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/constance-city"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Constance City
 
-1 independent design studio based in Constance City, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Constance City, hand-picked: typography. Each with a link to its website and work.
 
 - [Bold Studio](https://justadesignlist.com/studio/bold-studio) — Constance City, Germany
 

@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Greece · Just a Design List"
-description: "7 independent studios working in packaging in Greece, from the Just a Design List index."
+title: "7 packaging design studios in Greece"
+description: "7 independent packaging studios in Greece, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/greece/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Greece
 
-7 independent studios working in packaging in Greece, from the Just a Design List index.
+7 independent packaging studios in Greece, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Another Practice](https://justadesignlist.com/studio/another-practice) — Athens, Greece

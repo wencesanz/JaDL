@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Berlin · Just a Design List"
-description: "33 independent studios working in branding in Berlin, from the Just a Design List index."
+title: "33 branding design studios in Berlin"
+description: "33 independent branding studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Berlin
 
-33 independent studios working in branding in Berlin, from the Just a Design List index.
+33 independent branding studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt) — Berlin, Germany
 - [Bureau for Visual Affairs](https://justadesignlist.com/studio/bureau-for-visual-affairs) — London, Berlin, England, Germany

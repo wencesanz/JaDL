@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Copenhagen · Just a Design List"
-description: "30 independent studios working in branding in Copenhagen, from the Just a Design List index."
+title: "30 branding design studios in Copenhagen"
+description: "30 independent branding studios in Copenhagen, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/copenhagen/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Copenhagen
 
-30 independent studios working in branding in Copenhagen, from the Just a Design List index.
+30 independent branding studios in Copenhagen, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Astrae Studio](https://justadesignlist.com/studio/astrae-studio) — Copenhagen, Denmark
 - [B14](https://justadesignlist.com/studio/b14) — Copenhagen, Denmark

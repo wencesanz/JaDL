@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Zurich · Just a Design List"
-description: "22 independent design studios based in Zurich, from the Just a Design List index. Browse by discipline."
+title: "22 design studios in Zurich: Graphic Design, Branding & more"
+description: "22 independent design studios in Zurich, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/zurich"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Zurich
 
-22 independent design studios based in Zurich, from the Just a Design List index. Browse by discipline.
+22 independent design studios in Zurich, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in Zurich](https://justadesignlist.com/city/zurich/graphic-design) (18), [Branding design studios in Zurich](https://justadesignlist.com/city/zurich/branding) (13), [Interactive/Digital design studios in Zurich](https://justadesignlist.com/city/zurich/interactive-digital) (11), [Packaging design studios in Zurich](https://justadesignlist.com/city/zurich/packaging) (6)
+By discipline: [18 graphic design studios in Zurich](https://justadesignlist.com/city/zurich/graphic-design) (18), [13 branding design studios in Zurich](https://justadesignlist.com/city/zurich/branding) (13), [11 interactive/digital design studios in Zurich](https://justadesignlist.com/city/zurich/interactive-digital) (11), [6 packaging design studios in Zurich](https://justadesignlist.com/city/zurich/packaging) (6)
 
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
 - [Atelier Maève](https://justadesignlist.com/studio/atelier-maeve) — Zurich, Switzerland

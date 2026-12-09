@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Milan · Just a Design List"
-description: "13 independent studios working in graphic design in Milan, from the Just a Design List index."
+title: "13 graphic design studios in Milan"
+description: "13 independent graphic design studios in Milan, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/milan/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Milan
 
-13 independent studios working in graphic design in Milan, from the Just a Design List index.
+13 independent graphic design studios in Milan, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Apart](https://justadesignlist.com/studio/apart) — Milan, Italy

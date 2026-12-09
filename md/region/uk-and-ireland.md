@@ -1,6 +1,6 @@
 ---
-title: "Design studios in the UK & Ireland · Just a Design List"
-description: "245 independent design studios and designers based in the UK & Ireland, from the Just a Design List index. Browse by country, city and discipline."
+title: "245 design studios in the UK & Ireland: Branding, Graphic Design & more"
+description: "245 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/uk-and-ireland"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # UK & Ireland
 
-245 independent design studios and designers based in the UK & Ireland, from the Just a Design List index. Browse by country, city and discipline.
+245 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England

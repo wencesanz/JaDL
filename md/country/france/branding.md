@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in France · Just a Design List"
-description: "57 independent studios working in branding in France, from the Just a Design List index."
+title: "57 branding design studios in France"
+description: "57 independent branding studios in France, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/france/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in France
 
-57 independent studios working in branding in France, from the Just a Design List index.
+57 independent branding studios in France, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [adaaap](https://justadesignlist.com/studio/adaaap) — Bordeaux, France

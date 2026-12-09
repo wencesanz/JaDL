@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in England · Just a Design List"
-description: "213 independent studios working in branding in England, from the Just a Design List index."
+title: "213 branding design studios in England"
+description: "213 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in England
 
-213 independent studios working in branding in England, from the Just a Design List index.
+213 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England

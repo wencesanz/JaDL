@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Sydney · Just a Design List"
-description: "11 independent studios working in motion in Sydney, from the Just a Design List index."
+title: "11 motion design studios in Sydney"
+description: "11 independent motion studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/sydney/motion"
 ---
 
@@ -10,7 +10,7 @@ City · Motion
 
 # Motion in Sydney
 
-11 independent studios working in motion in Sydney, from the Just a Design List index.
+11 independent motion studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [BUCK](https://justadesignlist.com/studio/buck) — Los Angeles, New York, London, Amsterdam, Sydney, USA, England, The Netherlands, Australia

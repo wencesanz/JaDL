@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Chile · Just a Design List"
-description: "2 independent design studios and practices based in Chile. A curated index — browse by city and discipline."
+title: "2 design studios in Chile: Branding, Graphic Design & more"
+description: "2 independent design studios in Chile, hand-picked: branding, graphic design and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/chile"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Chile
 
-2 independent design studios and practices based in Chile. A curated index — browse by city and discipline.
+2 independent design studios in Chile, hand-picked: branding, graphic design and motion. Each with a link to its website and work.
 
 - [Awayo](https://justadesignlist.com/studio/awayo) — Santiago de Chile, Chile
 - [Buena Suerte](https://justadesignlist.com/studio/buena-suerte) — Santiago de Chile, Chile

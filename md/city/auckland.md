@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Auckland · Just a Design List"
-description: "10 independent design studios based in Auckland, from the Just a Design List index. Browse by discipline."
+title: "10 design studios in Auckland: Branding, Interactive/Digital & more"
+description: "10 independent design studios in Auckland, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/auckland"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Auckland
 
-10 independent design studios based in Auckland, from the Just a Design List index. Browse by discipline.
+10 independent design studios in Auckland, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Auckland](https://justadesignlist.com/city/auckland/branding) (9), [Interactive/Digital design studios in Auckland](https://justadesignlist.com/city/auckland/interactive-digital) (8), [Packaging design studios in Auckland](https://justadesignlist.com/city/auckland/packaging) (6)
+By discipline: [9 branding design studios in Auckland](https://justadesignlist.com/city/auckland/branding) (9), [8 interactive/digital design studios in Auckland](https://justadesignlist.com/city/auckland/interactive-digital) (8), [6 packaging design studios in Auckland](https://justadesignlist.com/city/auckland/packaging) (6)
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [Benek](https://justadesignlist.com/studio/benek) — Auckland, New Zealand

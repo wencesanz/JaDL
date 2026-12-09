@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in USA · Just a Design List"
-description: "110 independent studios working in packaging in USA, from the Just a Design List index."
+title: "110 packaging design studios in USA"
+description: "110 independent packaging studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in USA
 
-110 independent studios working in packaging in USA, from the Just a Design List index.
+110 independent packaging studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [50,000feet](https://justadesignlist.com/studio/50-000feet) — Chicago, New York, USA
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA

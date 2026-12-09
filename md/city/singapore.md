@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Singapore · Just a Design List"
-description: "9 independent design studios based in Singapore, from the Just a Design List index. Browse by discipline."
+title: "9 design studios in Singapore: Branding, Graphic Design & more"
+description: "9 independent design studios in Singapore, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/singapore"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Singapore
 
-9 independent design studios based in Singapore, from the Just a Design List index. Browse by discipline.
+9 independent design studios in Singapore, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Singapore](https://justadesignlist.com/city/singapore/branding) (9), [Graphic Design studios in Singapore](https://justadesignlist.com/city/singapore/graphic-design) (7)
+By discipline: [9 branding design studios in Singapore](https://justadesignlist.com/city/singapore/branding) (9), [7 graphic design studios in Singapore](https://justadesignlist.com/city/singapore/graphic-design) (7)
 
 - [Darling](https://justadesignlist.com/studio/darling) — Singapore, Singapore
 - [Do Not Design](https://justadesignlist.com/studio/do-not-design) — Singapore, Singapore

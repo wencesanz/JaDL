@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Caen · Just a Design List"
-description: "1 independent design studio based in Caen, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Caen: Branding"
+description: "1 independent design studio in Caen, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/caen"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Caen
 
-1 independent design studio based in Caen, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Caen, hand-picked: branding. Each with a link to its website and work.
 
 - [Murmure](https://justadesignlist.com/studio/murmure) — Caen, Paris, France
 

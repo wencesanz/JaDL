@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Orbe · Just a Design List"
-description: "1 independent design studio based in Orbe, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Orbe: Branding, Graphic Design"
+description: "1 independent design studio in Orbe, hand-picked: branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/orbe"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Orbe
 
-1 independent design studio based in Orbe, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Orbe, hand-picked: branding and graphic design. Each with a link to its website and work.
 
 - [Nizar Kazan + Co](https://justadesignlist.com/studio/nizar-kazan-co) — Orbe, Switzerland
 

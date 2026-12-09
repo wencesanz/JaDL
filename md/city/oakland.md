@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Oakland · Just a Design List"
-description: "4 independent design studios based in Oakland, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Oakland: Branding, Interactive/Digital & more"
+description: "4 independent design studios in Oakland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/oakland"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Oakland
 
-4 independent design studios based in Oakland, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Oakland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [PROWL Studio](https://justadesignlist.com/studio/prowl-studio) — Oakland, USA
 - [Ryan Huntsinger](https://justadesignlist.com/studio/ryan-huntsinger) — Oakland, USA

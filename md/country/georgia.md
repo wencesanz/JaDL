@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Georgia · Just a Design List"
-description: "1 independent design studio and practices based in Georgia. A curated index — browse by city and discipline."
+title: "1 design studio in Georgia: Branding, Graphic Design & more"
+description: "1 independent design studio in Georgia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/georgia"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ Country
 
 # Georgia
 
-1 independent design studio and practices based in Georgia. A curated index — browse by city and discipline.
+1 independent design studio in Georgia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Oleg Vishnevsky](https://justadesignlist.com/studio/oleg-vishnevsky) — Tbilisi, Georgia
 

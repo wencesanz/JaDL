@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Miami · Just a Design List"
-description: "4 independent design studios based in Miami, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Miami: Branding, Interactive/Digital & more"
+description: "4 independent design studios in Miami, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/miami"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Miami
 
-4 independent design studios based in Miami, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Miami, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [CO OP](https://justadesignlist.com/studio/co-op) — New York, Los Angeles, Miami, Tel Aviv, USA, Israel
 - [firma](https://justadesignlist.com/studio/firma) — Barcelona, Miami, Spain, USA

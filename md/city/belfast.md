@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Belfast · Just a Design List"
-description: "3 independent design studios based in Belfast, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Belfast: Branding, Interactive/Digital & more"
+description: "3 independent design studios in Belfast, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/belfast"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Belfast
 
-3 independent design studios based in Belfast, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Belfast, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [Allies](https://justadesignlist.com/studio/allies) — Belfast, Northern Ireland
 - [Angel & Anchor](https://justadesignlist.com/studio/angel-and-anchor) — Belfast, Northern Ireland

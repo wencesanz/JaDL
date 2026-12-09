@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Finland · Just a Design List"
-description: "11 independent studios working in interactive/digital in Finland, from the Just a Design List index."
+title: "11 interactive/digital design studios in Finland"
+description: "11 independent interactive/digital studios in Finland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/finland/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Finland
 
-11 independent studios working in interactive/digital in Finland, from the Just a Design List index.
+11 independent interactive/digital studios in Finland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [20/20](https://justadesignlist.com/studio/20-20) — Helsinki, Finland
 - [Alvan](https://justadesignlist.com/studio/alvan) — Helsinki, Finland

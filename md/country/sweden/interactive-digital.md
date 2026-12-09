@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Sweden · Just a Design List"
-description: "25 independent studios working in interactive/digital in Sweden, from the Just a Design List index."
+title: "25 interactive/digital design studios in Sweden"
+description: "25 independent interactive/digital studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/sweden/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Sweden
 
-25 independent studios working in interactive/digital in Sweden, from the Just a Design List index.
+25 independent interactive/digital studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AGoodId](https://justadesignlist.com/studio/agoodid) — Stockholm, Sweden
 - [Aino](https://justadesignlist.com/studio/aino) — Gothenburg, Oslo, Sweden, Norway

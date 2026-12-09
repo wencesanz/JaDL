@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Buenos Aires · Just a Design List"
-description: "10 independent design studios based in Buenos Aires, from the Just a Design List index. Browse by discipline."
+title: "10 design studios in Buenos Aires: Branding, Interactive/Digital & more"
+description: "10 independent design studios in Buenos Aires, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/buenos-aires"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Buenos Aires
 
-10 independent design studios based in Buenos Aires, from the Just a Design List index. Browse by discipline.
+10 independent design studios in Buenos Aires, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Buenos Aires](https://justadesignlist.com/city/buenos-aires/branding) (7), [Interactive/Digital design studios in Buenos Aires](https://justadesignlist.com/city/buenos-aires/interactive-digital) (5), [Packaging design studios in Buenos Aires](https://justadesignlist.com/city/buenos-aires/packaging) (5)
+By discipline: [7 branding design studios in Buenos Aires](https://justadesignlist.com/city/buenos-aires/branding) (7), [5 interactive/digital design studios in Buenos Aires](https://justadesignlist.com/city/buenos-aires/interactive-digital) (5), [5 packaging design studios in Buenos Aires](https://justadesignlist.com/city/buenos-aires/packaging) (5)
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Asís](https://justadesignlist.com/studio/asis) — Buenos Aires, Argentina

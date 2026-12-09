@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in USA · Just a Design List"
-description: "183 independent studios working in graphic design in USA, from the Just a Design List index."
+title: "183 graphic design studios in USA"
+description: "183 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in USA
 
-183 independent studios working in graphic design in USA, from the Just a Design List index.
+183 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [7D8](https://justadesignlist.com/studio/7d8) — Salt Lake City, USA

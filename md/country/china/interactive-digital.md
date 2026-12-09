@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in China · Just a Design List"
-description: "6 independent studios working in interactive/digital in China, from the Just a Design List index."
+title: "6 interactive/digital design studios in China"
+description: "6 independent interactive/digital studios in China, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/china/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in China
 
-6 independent studios working in interactive/digital in China, from the Just a Design List index.
+6 independent interactive/digital studios in China, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [BD85BD85](https://justadesignlist.com/studio/bd85bd85) — Hong Kong, London, China, England

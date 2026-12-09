@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Stockholm · Just a Design List"
-description: "41 independent design studios based in Stockholm, from the Just a Design List index. Browse by discipline."
+title: "41 design studios in Stockholm: Branding, Interactive/Digital & more"
+description: "41 independent design studios in Stockholm, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/stockholm"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Stockholm
 
-41 independent design studios based in Stockholm, from the Just a Design List index. Browse by discipline.
+41 independent design studios in Stockholm, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Stockholm](https://justadesignlist.com/city/stockholm/branding) (37), [Interactive/Digital design studios in Stockholm](https://justadesignlist.com/city/stockholm/interactive-digital) (21), [Graphic Design studios in Stockholm](https://justadesignlist.com/city/stockholm/graphic-design) (18), [Packaging design studios in Stockholm](https://justadesignlist.com/city/stockholm/packaging) (14), [Motion design studios in Stockholm](https://justadesignlist.com/city/stockholm/motion) (7), [Typography design studios in Stockholm](https://justadesignlist.com/city/stockholm/typography) (5)
+By discipline: [37 branding design studios in Stockholm](https://justadesignlist.com/city/stockholm/branding) (37), [21 interactive/digital design studios in Stockholm](https://justadesignlist.com/city/stockholm/interactive-digital) (21), [18 graphic design studios in Stockholm](https://justadesignlist.com/city/stockholm/graphic-design) (18), [14 packaging design studios in Stockholm](https://justadesignlist.com/city/stockholm/packaging) (14), [7 motion design studios in Stockholm](https://justadesignlist.com/city/stockholm/motion) (7), [5 typography design studios in Stockholm](https://justadesignlist.com/city/stockholm/typography) (5)
 
 - [25AH](https://justadesignlist.com/studio/25ah) — Stockholm, Sweden
 - [Add Studio](https://justadesignlist.com/studio/add-studio) — Stockholm, Sweden

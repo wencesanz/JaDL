@@ -1,6 +1,6 @@
 ---
-title: "Design studios in New York · Just a Design List"
-description: "174 independent design studios based in New York, from the Just a Design List index. Browse by discipline."
+title: "174 design studios in New York: Branding, Graphic Design & more"
+description: "174 independent design studios in New York, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # New York
 
-174 independent design studios based in New York, from the Just a Design List index. Browse by discipline.
+174 independent design studios in New York, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in New York](https://justadesignlist.com/city/new-york/branding) (141), [Graphic Design studios in New York](https://justadesignlist.com/city/new-york/graphic-design) (97), [Interactive/Digital design studios in New York](https://justadesignlist.com/city/new-york/interactive-digital) (85), [Packaging design studios in New York](https://justadesignlist.com/city/new-york/packaging) (49), [Motion design studios in New York](https://justadesignlist.com/city/new-york/motion) (29), [Typography design studios in New York](https://justadesignlist.com/city/new-york/typography) (28), [Advertising/Campaigns design studios in New York](https://justadesignlist.com/city/new-york/advertising-campaigns) (14), [Illustration design studios in New York](https://justadesignlist.com/city/new-york/illustration) (8)
+By discipline: [141 branding design studios in New York](https://justadesignlist.com/city/new-york/branding) (141), [97 graphic design studios in New York](https://justadesignlist.com/city/new-york/graphic-design) (97), [85 interactive/digital design studios in New York](https://justadesignlist.com/city/new-york/interactive-digital) (85), [49 packaging design studios in New York](https://justadesignlist.com/city/new-york/packaging) (49), [29 motion design studios in New York](https://justadesignlist.com/city/new-york/motion) (29), [28 typography design studios in New York](https://justadesignlist.com/city/new-york/typography) (28), [14 advertising/campaigns design studios in New York](https://justadesignlist.com/city/new-york/advertising-campaigns) (14), [8 illustration design studios in New York](https://justadesignlist.com/city/new-york/illustration) (8)
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England

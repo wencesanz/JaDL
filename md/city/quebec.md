@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Québec · Just a Design List"
-description: "2 independent design studios based in Québec, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Québec: Branding, Graphic Design & more"
+description: "2 independent design studios in Québec, hand-picked: branding, graphic design and advertising/campaigns. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/quebec"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Québec
 
-2 independent design studios based in Québec, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Québec, hand-picked: branding, graphic design and advertising/campaigns. Each with a link to its website and work.
 
 - [Cossette](https://justadesignlist.com/studio/cossette) — Montreal, Québec, Toronto, Halifax, Vancouver, Canada
 - [Figure](https://justadesignlist.com/studio/figure) — Québec, Canada

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Cheltenham · Just a Design List"
-description: "1 independent design studio based in Cheltenham, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Cheltenham: Branding, Typography"
+description: "1 independent design studio in Cheltenham, hand-picked: branding and typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/cheltenham"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Cheltenham
 
-1 independent design studio based in Cheltenham, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Cheltenham, hand-picked: branding and typography. Each with a link to its website and work.
 
 - [Studio Few](https://justadesignlist.com/studio/studio-few) — Cheltenham, England
 

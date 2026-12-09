@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Frankfurt · Just a Design List"
-description: "3 independent design studios based in Frankfurt, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Frankfurt: Branding, Graphic Design & more"
+description: "3 independent design studios in Frankfurt, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/frankfurt"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Frankfurt
 
-3 independent design studios based in Frankfurt, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Frankfurt, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [HalloBasis](https://justadesignlist.com/studio/hallobasis) — Frankfurt, Germany
 - [Markwald Neusitzer Identity](https://justadesignlist.com/studio/markwald-neusitzer-identity) — Düsseldorf, Frankfurt, Germany

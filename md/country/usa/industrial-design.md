@@ -1,6 +1,6 @@
 ---
-title: "Industrial Design studios in USA · Just a Design List"
-description: "6 independent studios working in industrial design in USA, from the Just a Design List index."
+title: "6 industrial design studios in USA"
+description: "6 independent industrial design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/industrial-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Industrial Design
 
 # Industrial Design in USA
 
-6 independent studios working in industrial design in USA, from the Just a Design List index.
+6 independent industrial design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Aruliden](https://justadesignlist.com/studio/aruliden) — New York, USA

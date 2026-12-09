@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Rhode Island · Just a Design List"
-description: "1 independent design studio based in Rhode Island, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Rhode Island: Graphic Design"
+description: "1 independent design studio in Rhode Island, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/rhode-island"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Rhode Island
 
-1 independent design studio based in Rhode Island, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Rhode Island, hand-picked: graphic design. Each with a link to its website and work.
 
 - [Joe Perez](https://justadesignlist.com/studio/joe-perez) — Rhode Island, USA
 

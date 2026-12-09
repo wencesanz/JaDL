@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Dublin · Just a Design List"
-description: "2 independent design studios based in Dublin, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Dublin: Branding, Graphic Design & more"
+description: "2 independent design studios in Dublin, hand-picked: branding, graphic design and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/dublin"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Dublin
 
-2 independent design studios based in Dublin, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Dublin, hand-picked: branding, graphic design and motion. Each with a link to its website and work.
 
 - [aad](https://justadesignlist.com/studio/aad) — Dublin, Ireland
 - [David Wall](https://justadesignlist.com/studio/david-wall) — Dublin, Ireland

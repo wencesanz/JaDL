@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Italy · Just a Design List"
-description: "34 independent design studios and practices based in Italy. A curated index — browse by city and discipline."
+title: "34 design studios in Italy: Branding, Graphic Design & more"
+description: "34 independent design studios in Italy, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/italy"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Italy
 
-34 independent design studios and practices based in Italy. A curated index — browse by city and discipline.
+34 independent design studios in Italy, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Italy](https://justadesignlist.com/country/italy/branding) (29), [Graphic Design studios in Italy](https://justadesignlist.com/country/italy/graphic-design) (25), [Interactive/Digital design studios in Italy](https://justadesignlist.com/country/italy/interactive-digital) (22), [Packaging design studios in Italy](https://justadesignlist.com/country/italy/packaging) (15), [Typography design studios in Italy](https://justadesignlist.com/country/italy/typography) (6)
+By discipline: [29 branding design studios in Italy](https://justadesignlist.com/country/italy/branding) (29), [25 graphic design studios in Italy](https://justadesignlist.com/country/italy/graphic-design) (25), [22 interactive/digital design studios in Italy](https://justadesignlist.com/country/italy/interactive-digital) (22), [15 packaging design studios in Italy](https://justadesignlist.com/country/italy/packaging) (15), [6 typography design studios in Italy](https://justadesignlist.com/country/italy/typography) (6)
 
 - [2VSN Studio](https://justadesignlist.com/studio/2vsn-studio) — Brescia, Italy
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy

@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Budapest · Just a Design List"
-description: "6 independent studios working in branding in Budapest, from the Just a Design List index."
+title: "6 branding design studios in Budapest"
+description: "6 independent branding studios in Budapest, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/budapest/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Budapest
 
-6 independent studios working in branding in Budapest, from the Just a Design List index.
+6 independent branding studios in Budapest, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Classmate Studio](https://justadesignlist.com/studio/classmate-studio) — Helsinki, Budapest, Glasgow, Finland, Hungary, Scotland
 - [Comet](https://justadesignlist.com/studio/comet) — Budapest, Hungary

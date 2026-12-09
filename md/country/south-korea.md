@@ -1,6 +1,6 @@
 ---
-title: "Design studios in South Korea · Just a Design List"
-description: "12 independent design studios and practices based in South Korea. A curated index — browse by city and discipline."
+title: "12 design studios in South Korea: Graphic Design, Branding & more"
+description: "12 independent design studios in South Korea, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/south-korea"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # South Korea
 
-12 independent design studios and practices based in South Korea. A curated index — browse by city and discipline.
+12 independent design studios in South Korea, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in South Korea](https://justadesignlist.com/country/south-korea/graphic-design) (10), [Branding design studios in South Korea](https://justadesignlist.com/country/south-korea/branding) (7), [Interactive/Digital design studios in South Korea](https://justadesignlist.com/country/south-korea/interactive-digital) (5)
+By discipline: [10 graphic design studios in South Korea](https://justadesignlist.com/country/south-korea/graphic-design) (10), [7 branding design studios in South Korea](https://justadesignlist.com/country/south-korea/branding) (7), [5 interactive/digital design studios in South Korea](https://justadesignlist.com/country/south-korea/interactive-digital) (5)
 
 - [HAUS ARDORYOUTH](https://justadesignlist.com/studio/haus-ardoryouth) — Seoul, South Korea
 - [HuskyFox](https://justadesignlist.com/studio/huskyfox) — Seoul, South Korea

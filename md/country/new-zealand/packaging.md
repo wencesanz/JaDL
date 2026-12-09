@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in New Zealand · Just a Design List"
-description: "9 independent studios working in packaging in New Zealand, from the Just a Design List index."
+title: "9 packaging design studios in New Zealand"
+description: "9 independent packaging studios in New Zealand, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/new-zealand/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in New Zealand
 
-9 independent studios working in packaging in New Zealand, from the Just a Design List index.
+9 independent packaging studios in New Zealand, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [Field of Play](https://justadesignlist.com/studio/field-of-play) — Sydney, Whangārei, Australia, New Zealand

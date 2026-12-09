@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Poland · Just a Design List"
-description: "5 independent studios working in packaging in Poland, from the Just a Design List index."
+title: "5 packaging design studios in Poland"
+description: "5 independent packaging studios in Poland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/poland/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Poland
 
-5 independent studios working in packaging in Poland, from the Just a Design List index.
+5 independent packaging studios in Poland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
 - [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski) — Warsaw, Poland

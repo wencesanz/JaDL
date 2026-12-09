@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Munich · Just a Design List"
-description: "8 independent studios working in graphic design in Munich, from the Just a Design List index."
+title: "8 graphic design studios in Munich"
+description: "8 independent graphic design studios in Munich, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/munich/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Munich
 
-8 independent studios working in graphic design in Munich, from the Just a Design List index.
+8 independent graphic design studios in Munich, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Bureau Borsche](https://justadesignlist.com/studio/bureau-borsche) — Munich, Germany

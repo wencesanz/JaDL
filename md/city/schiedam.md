@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Schiedam · Just a Design List"
-description: "1 independent design studio based in Schiedam, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Schiedam: Branding"
+description: "1 independent design studio in Schiedam, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/schiedam"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Schiedam
 
-1 independent design studio based in Schiedam, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Schiedam, hand-picked: branding. Each with a link to its website and work.
 
 - [Studio SuperBruut](https://justadesignlist.com/studio/studio-superbruut) — Schiedam, The Netherlands
 

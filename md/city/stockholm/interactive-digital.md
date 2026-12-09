@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Stockholm · Just a Design List"
-description: "21 independent studios working in interactive/digital in Stockholm, from the Just a Design List index."
+title: "21 interactive/digital design studios in Stockholm"
+description: "21 independent interactive/digital studios in Stockholm, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/stockholm/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Stockholm
 
-21 independent studios working in interactive/digital in Stockholm, from the Just a Design List index.
+21 independent interactive/digital studios in Stockholm, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AGoodId](https://justadesignlist.com/studio/agoodid) — Stockholm, Sweden
 - [Bold](https://justadesignlist.com/studio/bold) — Stockholm, Copenhagen, Oslo, Sweden, Denmark, Norway

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in San Clemente · Just a Design List"
-description: "1 independent design studio based in San Clemente, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in San Clemente: Advertising/Campaigns, Branding & more"
+description: "1 independent design studio in San Clemente, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/san-clemente"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # San Clemente
 
-1 independent design studio based in San Clemente, from the Just a Design List index. Browse by discipline.
+1 independent design studio in San Clemente, hand-picked: advertising/campaigns, branding and graphic design. Each with a link to its website and work.
 
 - [Rareview®](https://justadesignlist.com/studio/rareview) — San Clemente, USA
 

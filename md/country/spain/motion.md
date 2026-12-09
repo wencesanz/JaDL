@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Spain · Just a Design List"
-description: "25 independent studios working in motion in Spain, from the Just a Design List index."
+title: "25 motion design studios in Spain"
+description: "25 independent motion studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/spain/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in Spain
 
-25 independent studios working in motion in Spain, from the Just a Design List index.
+25 independent motion studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Anna Bosch](https://justadesignlist.com/studio/anna-bosch) — Banyoles, Spain

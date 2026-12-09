@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Spain · Just a Design List"
-description: "24 independent studios working in typography in Spain, from the Just a Design List index."
+title: "24 typography design studios in Spain"
+description: "24 independent typography studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/spain/typography"
 ---
 
@@ -10,7 +10,7 @@ Country · Typography
 
 # Typography in Spain
 
-24 independent studios working in typography in Spain, from the Just a Design List index.
+24 independent typography studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain

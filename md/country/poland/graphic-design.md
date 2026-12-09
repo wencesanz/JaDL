@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Poland · Just a Design List"
-description: "7 independent studios working in graphic design in Poland, from the Just a Design List index."
+title: "7 graphic design studios in Poland"
+description: "7 independent graphic design studios in Poland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/poland/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Poland
 
-7 independent studios working in graphic design in Poland, from the Just a Design List index.
+7 independent graphic design studios in Poland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski) — Warsaw, Poland
 - [hopa studio](https://justadesignlist.com/studio/hopa-studio) — Warsaw, Poland

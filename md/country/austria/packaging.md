@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Austria · Just a Design List"
-description: "8 independent studios working in packaging in Austria, from the Just a Design List index."
+title: "8 packaging design studios in Austria"
+description: "8 independent packaging studios in Austria, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/austria/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Austria
 
-8 independent studios working in packaging in Austria, from the Just a Design List index.
+8 independent packaging studios in Austria, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Acute](https://justadesignlist.com/studio/acute) — Vienna, Austria
 - [Diemling](https://justadesignlist.com/studio/diemling) — Graz, Austria

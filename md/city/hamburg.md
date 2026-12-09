@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Hamburg · Just a Design List"
-description: "16 independent design studios based in Hamburg, from the Just a Design List index. Browse by discipline."
+title: "16 design studios in Hamburg: Branding, Graphic Design & more"
+description: "16 independent design studios in Hamburg, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hamburg"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Hamburg
 
-16 independent design studios based in Hamburg, from the Just a Design List index. Browse by discipline.
+16 independent design studios in Hamburg, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Hamburg](https://justadesignlist.com/city/hamburg/branding) (13), [Graphic Design studios in Hamburg](https://justadesignlist.com/city/hamburg/graphic-design) (11), [Interactive/Digital design studios in Hamburg](https://justadesignlist.com/city/hamburg/interactive-digital) (9), [Typography design studios in Hamburg](https://justadesignlist.com/city/hamburg/typography) (6), [Packaging design studios in Hamburg](https://justadesignlist.com/city/hamburg/packaging) (6)
+By discipline: [13 branding design studios in Hamburg](https://justadesignlist.com/city/hamburg/branding) (13), [11 graphic design studios in Hamburg](https://justadesignlist.com/city/hamburg/graphic-design) (11), [9 interactive/digital design studios in Hamburg](https://justadesignlist.com/city/hamburg/interactive-digital) (9), [6 typography design studios in Hamburg](https://justadesignlist.com/city/hamburg/typography) (6), [6 packaging design studios in Hamburg](https://justadesignlist.com/city/hamburg/packaging) (6)
 
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany
 - [EIGA](https://justadesignlist.com/studio/eiga) — Hamburg, Germany

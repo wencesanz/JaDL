@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Berlin · Just a Design List"
-description: "9 independent studios working in typography in Berlin, from the Just a Design List index."
+title: "9 typography design studios in Berlin"
+description: "9 independent typography studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/typography"
 ---
 
@@ -10,7 +10,7 @@ City · Typography
 
 # Typography in Berlin
 
-9 independent studios working in typography in Berlin, from the Just a Design List index.
+9 independent typography studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Charlotte Rohde](https://justadesignlist.com/studio/charlotte-rohde) — Berlin, Germany
 - [Daniel Stuhlpfarrer](https://justadesignlist.com/studio/daniel-stuhlpfarrer) — Berlin, Germany

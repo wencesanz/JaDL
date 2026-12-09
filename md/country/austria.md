@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Austria · Just a Design List"
-description: "21 independent design studios and practices based in Austria. A curated index — browse by city and discipline."
+title: "21 design studios in Austria: Branding, Graphic Design & more"
+description: "21 independent design studios in Austria, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/austria"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Austria
 
-21 independent design studios and practices based in Austria. A curated index — browse by city and discipline.
+21 independent design studios in Austria, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Austria](https://justadesignlist.com/country/austria/branding) (19), [Graphic Design studios in Austria](https://justadesignlist.com/country/austria/graphic-design) (15), [Interactive/Digital design studios in Austria](https://justadesignlist.com/country/austria/interactive-digital) (12), [Packaging design studios in Austria](https://justadesignlist.com/country/austria/packaging) (8)
+By discipline: [19 branding design studios in Austria](https://justadesignlist.com/country/austria/branding) (19), [15 graphic design studios in Austria](https://justadesignlist.com/country/austria/graphic-design) (15), [12 interactive/digital design studios in Austria](https://justadesignlist.com/country/austria/interactive-digital) (12), [8 packaging design studios in Austria](https://justadesignlist.com/country/austria/packaging) (8)
 
 - [Acute](https://justadesignlist.com/studio/acute) — Vienna, Austria
 - [Afloat](https://justadesignlist.com/studio/afloat) — Vienna, Austria

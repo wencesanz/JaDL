@@ -1,6 +1,6 @@
 ---
-title: "Design studios in the rest of the world · Just a Design List"
-description: "97 independent design studios and designers based in the rest of the world, from the Just a Design List index. Browse by country, city and discipline."
+title: "97 design studios in the rest of the world: Branding, Graphic Design & more"
+description: "97 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/rest-of-the-world"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of the world
 
-97 independent design studios and designers based in the rest of the world, from the Just a Design List index. Browse by country, city and discipline.
+97 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [++hellohello](https://justadesignlist.com/studio/hellohello) — Montevideo, Uruguay

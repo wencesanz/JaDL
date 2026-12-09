@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Lugano · Just a Design List"
-description: "2 independent design studios based in Lugano, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Lugano: Graphic Design"
+description: "2 independent design studios in Lugano, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/lugano"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Lugano
 
-2 independent design studios based in Lugano, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Lugano, hand-picked: graphic design. Each with a link to its website and work.
 
 - [Central studio](https://justadesignlist.com/studio/central-studio) — Lugano, Switzerland
 - [Studio 11x1](https://justadesignlist.com/studio/studio-11x1) — Lugano, Switzerland

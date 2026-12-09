@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Sweden · Just a Design List"
-description: "42 independent studios working in branding in Sweden, from the Just a Design List index."
+title: "42 branding design studios in Sweden"
+description: "42 independent branding studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/sweden/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Sweden
 
-42 independent studios working in branding in Sweden, from the Just a Design List index.
+42 independent branding studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [25AH](https://justadesignlist.com/studio/25ah) — Stockholm, Sweden
 - [Add Studio](https://justadesignlist.com/studio/add-studio) — Stockholm, Sweden

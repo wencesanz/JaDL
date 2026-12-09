@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Japan · Just a Design List"
-description: "7 independent studios working in graphic design in Japan, from the Just a Design List index."
+title: "7 graphic design studios in Japan"
+description: "7 independent graphic design studios in Japan, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/japan/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Japan
 
-7 independent studios working in graphic design in Japan, from the Just a Design List index.
+7 independent graphic design studios in Japan, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AD&D](https://justadesignlist.com/studio/adandd) — Tokyo, Japan
 - [ANDMADE Inc.](https://justadesignlist.com/studio/andmade-inc) — Tokyo, Japan

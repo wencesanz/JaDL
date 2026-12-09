@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Canada · Just a Design List"
-description: "49 independent studios working in branding in Canada, from the Just a Design List index."
+title: "49 branding design studios in Canada"
+description: "49 independent branding studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Canada
 
-49 independent studios working in branding in Canada, from the Just a Design List index.
+49 independent branding studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada

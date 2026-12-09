@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Ukraine · Just a Design List"
-description: "5 independent design studios and practices based in Ukraine. A curated index — browse by city and discipline."
+title: "5 design studios in Ukraine: Branding, Interactive/Digital & more"
+description: "5 independent design studios in Ukraine, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/ukraine"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Ukraine
 
-5 independent design studios and practices based in Ukraine. A curated index — browse by city and discipline.
+5 independent design studios in Ukraine, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [Daria Stetsenko](https://justadesignlist.com/studio/daria-stetsenko) — Kyiv, Ukraine
 - [Dops Digital](https://justadesignlist.com/studio/dops-digital) — Lviv, Ukraine

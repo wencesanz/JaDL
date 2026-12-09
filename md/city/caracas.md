@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Caracas · Just a Design List"
-description: "1 independent design studio based in Caracas, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Caracas: Branding, Graphic Design & more"
+description: "1 independent design studio in Caracas, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/caracas"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Caracas
 
-1 independent design studio based in Caracas, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Caracas, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 

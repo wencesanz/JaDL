@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Australia · Just a Design List"
-description: "27 independent studios working in packaging in Australia, from the Just a Design List index."
+title: "27 packaging design studios in Australia"
+description: "27 independent packaging studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/australia/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Australia
 
-27 independent studios working in packaging in Australia, from the Just a Design List index.
+27 independent packaging studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
 - [Alter](https://justadesignlist.com/studio/alter) — Melbourne, Australia

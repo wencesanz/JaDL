@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in Germany · Just a Design List"
-description: "22 independent studios working in typography in Germany, from the Just a Design List index."
+title: "22 typography design studios in Germany"
+description: "22 independent typography studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/typography"
 ---
 
@@ -10,7 +10,7 @@ Country · Typography
 
 # Typography in Germany
 
-22 independent studios working in typography in Germany, from the Just a Design List index.
+22 independent typography studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany
 - [Bold Studio](https://justadesignlist.com/studio/bold-studio) — Constance City, Germany

@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Australia · Just a Design List"
-description: "24 independent studios working in motion in Australia, from the Just a Design List index."
+title: "24 motion design studios in Australia"
+description: "24 independent motion studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/australia/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in Australia
 
-24 independent studios working in motion in Australia, from the Just a Design List index.
+24 independent motion studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia

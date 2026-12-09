@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Berlin · Just a Design List"
-description: "28 independent studios working in graphic design in Berlin, from the Just a Design List index."
+title: "28 graphic design studios in Berlin"
+description: "28 independent graphic design studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Berlin
 
-28 independent studios working in graphic design in Berlin, from the Just a Design List index.
+28 independent graphic design studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Autostrada Studios](https://justadesignlist.com/studio/autostrada-studios) — Berlin, Germany
 - [Carla Palette](https://justadesignlist.com/studio/carla-palette) — Berlin, Germany

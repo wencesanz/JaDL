@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios in England · Just a Design List"
-description: "33 independent studios working in typography in England, from the Just a Design List index."
+title: "33 typography design studios in England"
+description: "33 independent typography studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/typography"
 ---
 
@@ -10,7 +10,7 @@ Country · Typography
 
 # Typography in England
 
-33 independent studios working in typography in England, from the Just a Design List index.
+33 independent typography studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England

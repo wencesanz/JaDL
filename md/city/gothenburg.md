@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Gothenburg · Just a Design List"
-description: "6 independent design studios based in Gothenburg, from the Just a Design List index. Browse by discipline."
+title: "6 design studios in Gothenburg: Branding, Graphic Design & more"
+description: "6 independent design studios in Gothenburg, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/gothenburg"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Gothenburg
 
-6 independent design studios based in Gothenburg, from the Just a Design List index. Browse by discipline.
+6 independent design studios in Gothenburg, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Gothenburg](https://justadesignlist.com/city/gothenburg/branding) (6)
+By discipline: [6 branding design studios in Gothenburg](https://justadesignlist.com/city/gothenburg/branding) (6)
 
 - [Aino](https://justadesignlist.com/studio/aino) — Gothenburg, Oslo, Sweden, Norway
 - [Aoki](https://justadesignlist.com/studio/aoki) — Gothenburg, Sweden

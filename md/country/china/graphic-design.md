@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in China · Just a Design List"
-description: "10 independent studios working in graphic design in China, from the Just a Design List index."
+title: "10 graphic design studios in China"
+description: "10 independent graphic design studios in China, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/china/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in China
 
-10 independent studios working in graphic design in China, from the Just a Design List index.
+10 independent graphic design studios in China, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [alonglongtime](https://justadesignlist.com/studio/alonglongtime) — Hong Kong, China
 - [BD85BD85](https://justadesignlist.com/studio/bd85bd85) — Hong Kong, London, China, England

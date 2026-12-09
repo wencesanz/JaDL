@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Brazil · Just a Design List"
-description: "10 independent studios working in branding in Brazil, from the Just a Design List index."
+title: "10 branding design studios in Brazil"
+description: "10 independent branding studios in Brazil, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/brazil/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Brazil
 
-10 independent studios working in branding in Brazil, from the Just a Design List index.
+10 independent branding studios in Brazil, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Essentis](https://justadesignlist.com/studio/essentis) — Porto Alegre, Brazil
 - [ESTUDIO CRU](https://justadesignlist.com/studio/estudio-cru) — Rio de Janeiro, Brazil

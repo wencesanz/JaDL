@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Adelaide · Just a Design List"
-description: "4 independent design studios based in Adelaide, from the Just a Design List index. Browse by discipline."
+title: "4 design studios in Adelaide: Branding, Interactive/Digital & more"
+description: "4 independent design studios in Adelaide, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/adelaide"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Adelaide
 
-4 independent design studios based in Adelaide, from the Just a Design List index. Browse by discipline.
+4 independent design studios in Adelaide, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [Mash Design](https://justadesignlist.com/studio/mash-design) — Adelaide, Australia
 - [Parallax Design](https://justadesignlist.com/studio/parallax-design) — Adelaide, Australia

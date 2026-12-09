@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Murcia · Just a Design List"
-description: "5 independent design studios based in Murcia, from the Just a Design List index. Browse by discipline."
+title: "5 design studios in Murcia: Branding, Graphic Design & more"
+description: "5 independent design studios in Murcia, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/murcia"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Murcia
 
-5 independent design studios based in Murcia, from the Just a Design List index. Browse by discipline.
+5 independent design studios in Murcia, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Murcia](https://justadesignlist.com/city/murcia/branding) (5), [Graphic Design studios in Murcia](https://justadesignlist.com/city/murcia/graphic-design) (5)
+By discipline: [5 branding design studios in Murcia](https://justadesignlist.com/city/murcia/branding) (5), [5 graphic design studios in Murcia](https://justadesignlist.com/city/murcia/graphic-design) (5)
 
 - [Fellas](https://justadesignlist.com/studio/fellas) — Murcia, Spain
 - [Omni Design](https://justadesignlist.com/studio/omni-design) — Murcia, Spain

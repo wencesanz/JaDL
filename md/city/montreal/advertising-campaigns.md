@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in Montreal · Just a Design List"
-description: "6 independent studios working in advertising/campaigns in Montreal, from the Just a Design List index."
+title: "6 advertising/campaigns design studios in Montreal"
+description: "6 independent advertising/campaigns studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/montreal/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ City · Advertising/Campaigns
 
 # Advertising/Campaigns in Montreal
 
-6 independent studios working in advertising/campaigns in Montreal, from the Just a Design List index.
+6 independent advertising/campaigns studios in Montreal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
 - [Caserne](https://justadesignlist.com/studio/caserne) — Montreal, Canada

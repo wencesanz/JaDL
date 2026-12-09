@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Sao Paulo · Just a Design List"
-description: "7 independent design studios based in Sao Paulo, from the Just a Design List index. Browse by discipline."
+title: "7 design studios in Sao Paulo: Branding, Packaging & more"
+description: "7 independent design studios in Sao Paulo, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/sao-paulo"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Sao Paulo
 
-7 independent design studios based in Sao Paulo, from the Just a Design List index. Browse by discipline.
+7 independent design studios in Sao Paulo, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Sao Paulo](https://justadesignlist.com/city/sao-paulo/branding) (5), [Packaging design studios in Sao Paulo](https://justadesignlist.com/city/sao-paulo/packaging) (5)
+By discipline: [5 branding design studios in Sao Paulo](https://justadesignlist.com/city/sao-paulo/branding) (5), [5 packaging design studios in Sao Paulo](https://justadesignlist.com/city/sao-paulo/packaging) (5)
 
 - [Estúdio Gole](https://justadesignlist.com/studio/estudio-gole) — Sao Paulo, Brazil
 - [Glauber Sampaio](https://justadesignlist.com/studio/glauber-sampaio) — Sao Paulo, Brazil

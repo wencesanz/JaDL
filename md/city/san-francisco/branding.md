@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in San Francisco · Just a Design List"
-description: "30 independent studios working in branding in San Francisco, from the Just a Design List index."
+title: "30 branding design studios in San Francisco"
+description: "30 independent branding studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/san-francisco/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in San Francisco
 
-30 independent studios working in branding in San Francisco, from the Just a Design List index.
+30 independent branding studios in San Francisco, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA

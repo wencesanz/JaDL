@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Italy · Just a Design List"
-description: "25 independent studios working in graphic design in Italy, from the Just a Design List index."
+title: "25 graphic design studios in Italy"
+description: "25 independent graphic design studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/italy/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Italy
 
-25 independent studios working in graphic design in Italy, from the Just a Design List index.
+25 independent graphic design studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [2VSN Studio](https://justadesignlist.com/studio/2vsn-studio) — Brescia, Italy
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy

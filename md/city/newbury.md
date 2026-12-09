@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Newbury · Just a Design List"
-description: "1 independent design studio based in Newbury, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Newbury: Branding, Packaging"
+description: "1 independent design studio in Newbury, hand-picked: branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/newbury"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Newbury
 
-1 independent design studio based in Newbury, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Newbury, hand-picked: branding and packaging. Each with a link to its website and work.
 
 - [February Agency](https://justadesignlist.com/studio/february-agency) — Newbury, England
 

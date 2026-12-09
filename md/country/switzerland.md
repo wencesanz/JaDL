@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Switzerland · Just a Design List"
-description: "59 independent design studios and practices based in Switzerland. A curated index — browse by city and discipline."
+title: "59 design studios in Switzerland: Graphic Design, Branding & more"
+description: "59 independent design studios in Switzerland, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/switzerland"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Switzerland
 
-59 independent design studios and practices based in Switzerland. A curated index — browse by city and discipline.
+59 independent design studios in Switzerland, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in Switzerland](https://justadesignlist.com/country/switzerland/graphic-design) (50), [Branding design studios in Switzerland](https://justadesignlist.com/country/switzerland/branding) (30), [Interactive/Digital design studios in Switzerland](https://justadesignlist.com/country/switzerland/interactive-digital) (24), [Typography design studios in Switzerland](https://justadesignlist.com/country/switzerland/typography) (14), [Packaging design studios in Switzerland](https://justadesignlist.com/country/switzerland/packaging) (11), [Motion design studios in Switzerland](https://justadesignlist.com/country/switzerland/motion) (9)
+By discipline: [50 graphic design studios in Switzerland](https://justadesignlist.com/country/switzerland/graphic-design) (50), [30 branding design studios in Switzerland](https://justadesignlist.com/country/switzerland/branding) (30), [24 interactive/digital design studios in Switzerland](https://justadesignlist.com/country/switzerland/interactive-digital) (24), [14 typography design studios in Switzerland](https://justadesignlist.com/country/switzerland/typography) (14), [11 packaging design studios in Switzerland](https://justadesignlist.com/country/switzerland/packaging) (11), [9 motion design studios in Switzerland](https://justadesignlist.com/country/switzerland/motion) (9)
 
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
 - [Aris Zenone](https://justadesignlist.com/studio/aris-zenone) — Lausanne, Switzerland

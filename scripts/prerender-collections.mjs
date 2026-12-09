@@ -93,35 +93,39 @@ function groupBy(studios, field) {
   return map;
 }
 
-// Auto copy — mirror of collCopy() in collections.jsx.
-function copyFor(kind, value, n) {
-  const plural = n === 1 ? 'studio' : 'studios';
-  if (kind === 'discipline') {
+// Auto copy — mirror of collCopy() in collections.jsx (keep both identical).
+function collTopDiscs(studios, k) {
+  const c = {};
+  (studios || []).forEach(s => String(s.category || "").split(",").map(x => x.trim()).filter(Boolean).forEach(d => { c[d] = (c[d] || 0) + 1; }));
+  return Object.keys(c).sort((a, b) => c[b] - c[a] || a.localeCompare(b)).slice(0, k);
+}
+function collCountries(studios) {
+  const set = new Set();
+  (studios || []).forEach(s => String(s.country || "").split(",").map(x => x.trim()).filter(Boolean).forEach(x => set.add(x)));
+  return set.size;
+}
+function collAnd(list) {
+  return list.length < 2 ? list.join("") : list.slice(0, -1).join(", ") + " and " + list[list.length - 1];
+}
+function copyFor(kind, value, n, studios) {
+  const plural = n === 1 ? "studio" : "studios";
+  const tops = collTopDiscs(studios, 3);
+  if (kind === "discipline") {
+    const low = value.toLowerCase();
+    const what = /design$/i.test(value) ? value : value + " design";
+    const k = collCountries(studios);
     return {
       h1: value,
-      title: `${/design$/i.test(value) ? value : value + " design"} studios · Just a Design List`,
-      desc: `${n} independent ${plural} and designers working in ${value.toLowerCase()}, collected in the Just a Design List index. Browse by country and city.`,
+      title: `${n} ${what.toLowerCase()} ${plural} worldwide, by city and country`,
+      desc: `${n} independent ${low} ${plural} and designers${k > 1 ? ` from ${k} countries` : ""}, hand-picked for Just a Design List. Each with a link to its website and work.`
     };
   }
-  if (kind === 'region') {
-    const place = REGION_PLACE[value] || value;
-    return {
-      h1: value,
-      title: `Design studios in ${place} · Just a Design List`,
-      desc: `${n} independent design ${plural} and designers based in ${place}, from the Just a Design List index. Browse by country, city and discipline.`,
-    };
-  }
-  if (kind === 'country') {
-    return {
-      h1: value,
-      title: `Design studios in ${value} · Just a Design List`,
-      desc: `${n} independent design ${plural} and practices based in ${value}. A curated index — browse by city and discipline.`,
-    };
-  }
+  const place = kind === "region" ? REGION_PLACE[value] || value : value;
+  const lead = tops.length ? `: ${tops.slice(0, 2).join(", ")}${tops.length > 2 ? " & more" : ""}` : "";
   return {
     h1: value,
-    title: `Design studios in ${value} · Just a Design List`,
-    desc: `${n} independent design ${plural} based in ${value}, from the Just a Design List index. Browse by discipline.`,
+    title: `${n} design ${plural} in ${place}${lead}`,
+    desc: `${n} independent design ${plural} in ${place}, hand-picked${tops.length ? ": " + collAnd(tops.map(d => d.toLowerCase())) : ""}. Each with a link to its website and work.`
   };
 }
 
@@ -132,11 +136,12 @@ const COMBO_MIN = 5;
 const COMBO_KINDS = ['city', 'country'];
 function comboTitleWord(disc) { return /design$/i.test(disc) ? disc : disc + ' design'; }
 function comboCopy(kind, place, disc, n) {
-  const what = comboTitleWord(disc);
+  const what = /design$/i.test(disc) ? disc : disc + " design";
+  const plural = n === 1 ? "studio" : "studios";
   return {
     h1: `${disc} in ${place}`,
-    title: `${what} studios in ${place} · Just a Design List`,
-    desc: `${n} independent ${n === 1 ? 'studio' : 'studios'} working in ${disc.toLowerCase()} in ${place}, from the Just a Design List index.`,
+    title: `${n} ${what.toLowerCase()} ${plural} in ${place}`,
+    desc: `${n} independent ${disc.toLowerCase()} ${plural} in ${place}, hand-picked for Just a Design List. Each with a link to its website and work.`
   };
 }
 function comboSnapshot(kind, place, disc, studios, copy) {
@@ -298,7 +303,7 @@ function renderPage(template, { title, desc, url, robots, jsonld, snapshot, imag
       const slug = slugify(value);
       if (!slug || seen.has(slug)) continue;
       seen.add(slug);
-      const copy = copyFor(kind, value, group.length);
+      const copy = copyFor(kind, value, group.length, group);
       const url = `${SITE_BASE}/${cfg.singular}/${slug}`;
       const sameAsCountry = kind === 'city' && countryBySlug.get(slug) >= group.length;
       const canon = sameAsCountry ? `${SITE_BASE}/country/${slug}` : url;

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Spain · Just a Design List"
-description: "203 independent design studios and practices based in Spain. A curated index — browse by city and discipline."
+title: "203 design studios in Spain: Branding, Graphic Design & more"
+description: "203 independent design studios in Spain, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/spain"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Spain
 
-203 independent design studios and practices based in Spain. A curated index — browse by city and discipline.
+203 independent design studios in Spain, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Spain](https://justadesignlist.com/country/spain/branding) (156), [Graphic Design studios in Spain](https://justadesignlist.com/country/spain/graphic-design) (145), [Packaging design studios in Spain](https://justadesignlist.com/country/spain/packaging) (81), [Interactive/Digital design studios in Spain](https://justadesignlist.com/country/spain/interactive-digital) (78), [Motion design studios in Spain](https://justadesignlist.com/country/spain/motion) (25), [Typography design studios in Spain](https://justadesignlist.com/country/spain/typography) (24), [Illustration design studios in Spain](https://justadesignlist.com/country/spain/illustration) (18), [Advertising/Campaigns design studios in Spain](https://justadesignlist.com/country/spain/advertising-campaigns) (12)
+By discipline: [156 branding design studios in Spain](https://justadesignlist.com/country/spain/branding) (156), [145 graphic design studios in Spain](https://justadesignlist.com/country/spain/graphic-design) (145), [81 packaging design studios in Spain](https://justadesignlist.com/country/spain/packaging) (81), [78 interactive/digital design studios in Spain](https://justadesignlist.com/country/spain/interactive-digital) (78), [25 motion design studios in Spain](https://justadesignlist.com/country/spain/motion) (25), [24 typography design studios in Spain](https://justadesignlist.com/country/spain/typography) (24), [18 illustration design studios in Spain](https://justadesignlist.com/country/spain/illustration) (18), [12 advertising/campaigns design studios in Spain](https://justadesignlist.com/country/spain/advertising-campaigns) (12)
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain

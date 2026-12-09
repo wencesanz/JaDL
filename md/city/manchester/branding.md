@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Manchester · Just a Design List"
-description: "12 independent studios working in branding in Manchester, from the Just a Design List index."
+title: "12 branding design studios in Manchester"
+description: "12 independent branding studios in Manchester, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/manchester/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Manchester
 
-12 independent studios working in branding in Manchester, from the Just a Design List index.
+12 independent branding studios in Manchester, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alphabet](https://justadesignlist.com/studio/alphabet) — Manchester, England
 - [Anti Average®](https://justadesignlist.com/studio/anti-average) — Manchester, England

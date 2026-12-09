@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bogotá · Just a Design List"
-description: "1 independent design studio based in Bogotá, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Bogotá: Branding, Graphic Design & more"
+description: "1 independent design studio in Bogotá, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bogota"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Bogotá
 
-1 independent design studio based in Bogotá, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Bogotá, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Siegenthaler & Co.](https://justadesignlist.com/studio/siegenthaler-and-co) — Bogotá, Colombia
 

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Santander · Just a Design List"
-description: "1 independent design studio based in Santander, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Santander: Branding, Interactive/Digital & more"
+description: "1 independent design studio in Santander, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/santander"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Santander
 
-1 independent design studio based in Santander, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Santander, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work.
 
 - [Mubien Brands](https://justadesignlist.com/studio/mubien-brands) — Santander, Spain
 

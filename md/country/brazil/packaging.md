@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Brazil · Just a Design List"
-description: "7 independent studios working in packaging in Brazil, from the Just a Design List index."
+title: "7 packaging design studios in Brazil"
+description: "7 independent packaging studios in Brazil, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/brazil/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Brazil
 
-7 independent studios working in packaging in Brazil, from the Just a Design List index.
+7 independent packaging studios in Brazil, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Estúdio Gole](https://justadesignlist.com/studio/estudio-gole) — Sao Paulo, Brazil
 - [IRRREAL](https://justadesignlist.com/studio/irrreal) — Sao Paulo, Brazil

@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Barcelona · Just a Design List"
-description: "74 independent studios working in branding in Barcelona, from the Just a Design List index."
+title: "74 branding design studios in Barcelona"
+description: "74 independent branding studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/barcelona/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Barcelona
 
-74 independent studios working in branding in Barcelona, from the Just a Design List index.
+74 independent branding studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Artofmany](https://justadesignlist.com/studio/artofmany) — Barcelona, Dubai, Spain, United Arab Emirates
 - [Atipus Studio](https://justadesignlist.com/studio/atipus-studio) — Barcelona, Spain

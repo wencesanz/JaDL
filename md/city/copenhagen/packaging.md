@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Copenhagen · Just a Design List"
-description: "7 independent studios working in packaging in Copenhagen, from the Just a Design List index."
+title: "7 packaging design studios in Copenhagen"
+description: "7 independent packaging studios in Copenhagen, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/copenhagen/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Copenhagen
 
-7 independent studios working in packaging in Copenhagen, from the Just a Design List index.
+7 independent packaging studios in Copenhagen, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [All the Way to Paris](https://justadesignlist.com/studio/all-the-way-to-paris) — Copenhagen, Denmark
 - [Everland](https://justadesignlist.com/studio/everland) — Copenhagen, Oslo, Denmark, Norway

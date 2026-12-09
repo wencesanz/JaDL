@@ -1,6 +1,6 @@
 ---
-title: "Design studios in New Zealand · Just a Design List"
-description: "18 independent design studios and practices based in New Zealand. A curated index — browse by city and discipline."
+title: "18 design studios in New Zealand: Branding, Interactive/Digital & more"
+description: "18 independent design studios in New Zealand, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/new-zealand"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # New Zealand
 
-18 independent design studios and practices based in New Zealand. A curated index — browse by city and discipline.
+18 independent design studios in New Zealand, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work.
 
-By discipline: [Branding design studios in New Zealand](https://justadesignlist.com/country/new-zealand/branding) (16), [Interactive/Digital design studios in New Zealand](https://justadesignlist.com/country/new-zealand/interactive-digital) (12), [Packaging design studios in New Zealand](https://justadesignlist.com/country/new-zealand/packaging) (9), [Graphic Design studios in New Zealand](https://justadesignlist.com/country/new-zealand/graphic-design) (8)
+By discipline: [16 branding design studios in New Zealand](https://justadesignlist.com/country/new-zealand/branding) (16), [12 interactive/digital design studios in New Zealand](https://justadesignlist.com/country/new-zealand/interactive-digital) (12), [9 packaging design studios in New Zealand](https://justadesignlist.com/country/new-zealand/packaging) (9), [8 graphic design studios in New Zealand](https://justadesignlist.com/country/new-zealand/graphic-design) (8)
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [Benek](https://justadesignlist.com/studio/benek) — Auckland, New Zealand

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Leeuwarden · Just a Design List"
-description: "1 independent design studio based in Leeuwarden, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Leeuwarden: Branding"
+description: "1 independent design studio in Leeuwarden, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/leeuwarden"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Leeuwarden
 
-1 independent design studio based in Leeuwarden, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Leeuwarden, hand-picked: branding. Each with a link to its website and work.
 
 - [Ryoko](https://justadesignlist.com/studio/ryoko) — Leeuwarden, The Netherlands
 

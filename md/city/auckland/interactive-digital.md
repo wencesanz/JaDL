@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Auckland · Just a Design List"
-description: "8 independent studios working in interactive/digital in Auckland, from the Just a Design List index."
+title: "8 interactive/digital design studios in Auckland"
+description: "8 independent interactive/digital studios in Auckland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/auckland/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Auckland
 
-8 independent studios working in interactive/digital in Auckland, from the Just a Design List index.
+8 independent interactive/digital studios in Auckland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [Benek](https://justadesignlist.com/studio/benek) — Auckland, New Zealand

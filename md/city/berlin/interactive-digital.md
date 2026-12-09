@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Berlin · Just a Design List"
-description: "24 independent studios working in interactive/digital in Berlin, from the Just a Design List index."
+title: "24 interactive/digital design studios in Berlin"
+description: "24 independent interactive/digital studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Berlin
 
-24 independent studios working in interactive/digital in Berlin, from the Just a Design List index.
+24 independent interactive/digital studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt) — Berlin, Germany
 - [Autostrada Studios](https://justadesignlist.com/studio/autostrada-studios) — Berlin, Germany

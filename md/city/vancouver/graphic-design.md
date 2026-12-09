@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Vancouver · Just a Design List"
-description: "8 independent studios working in graphic design in Vancouver, from the Just a Design List index."
+title: "8 graphic design studios in Vancouver"
+description: "8 independent graphic design studios in Vancouver, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/vancouver/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Vancouver
 
-8 independent studios working in graphic design in Vancouver, from the Just a Design List index.
+8 independent graphic design studios in Vancouver, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Cossette](https://justadesignlist.com/studio/cossette) — Montreal, Québec, Toronto, Halifax, Vancouver, Canada
 - [Faculty](https://justadesignlist.com/studio/faculty) — Vancouver, Canada

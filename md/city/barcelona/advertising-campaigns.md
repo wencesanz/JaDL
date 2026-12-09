@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in Barcelona · Just a Design List"
-description: "8 independent studios working in advertising/campaigns in Barcelona, from the Just a Design List index."
+title: "8 advertising/campaigns design studios in Barcelona"
+description: "8 independent advertising/campaigns studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/barcelona/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ City · Advertising/Campaigns
 
 # Advertising/Campaigns in Barcelona
 
-8 independent studios working in advertising/campaigns in Barcelona, from the Just a Design List index.
+8 independent advertising/campaigns studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Crowd.Digital](https://justadesignlist.com/studio/crowd-digital) — Barcelona, Spain
 - [Diferente](https://justadesignlist.com/studio/diferente) — Barcelona, Spain

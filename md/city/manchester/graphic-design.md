@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Manchester · Just a Design List"
-description: "5 independent studios working in graphic design in Manchester, from the Just a Design List index."
+title: "5 graphic design studios in Manchester"
+description: "5 independent graphic design studios in Manchester, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/manchester/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Manchester
 
-5 independent studios working in graphic design in Manchester, from the Just a Design List index.
+5 independent graphic design studios in Manchester, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Anti Average®](https://justadesignlist.com/studio/anti-average) — Manchester, England
 - [BGN](https://justadesignlist.com/studio/bgn) — Manchester, England

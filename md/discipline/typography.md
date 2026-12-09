@@ -1,6 +1,6 @@
 ---
-title: "Typography design studios · Just a Design List"
-description: "197 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city."
+title: "197 typography design studios worldwide, by city and country"
+description: "197 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/typography"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Typography
 
-197 independent studios and designers working in typography, collected in the Just a Design List index. Browse by country and city.
+197 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England

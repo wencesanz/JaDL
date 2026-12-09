@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Sydney · Just a Design List"
-description: "15 independent studios working in interactive/digital in Sydney, from the Just a Design List index."
+title: "15 interactive/digital design studios in Sydney"
+description: "15 independent interactive/digital studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/sydney/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Sydney
 
-15 independent studios working in interactive/digital in Sydney, from the Just a Design List index.
+15 independent interactive/digital studios in Sydney, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [Field of Play](https://justadesignlist.com/studio/field-of-play) — Sydney, Whangārei, Australia, New Zealand

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Belo Horizonte · Just a Design List"
-description: "1 independent design studio based in Belo Horizonte, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Belo Horizonte: Branding, Graphic Design & more"
+description: "1 independent design studio in Belo Horizonte, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/belo-horizonte"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Belo Horizonte
 
-1 independent design studio based in Belo Horizonte, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Belo Horizonte, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Rafael Cardoso](https://justadesignlist.com/studio/rafael-cardoso) — Belo Horizonte, Brazil
 

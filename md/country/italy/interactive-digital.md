@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Italy · Just a Design List"
-description: "22 independent studios working in interactive/digital in Italy, from the Just a Design List index."
+title: "22 interactive/digital design studios in Italy"
+description: "22 independent interactive/digital studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/italy/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Italy
 
-22 independent studios working in interactive/digital in Italy, from the Just a Design List index.
+22 independent interactive/digital studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [2VSN Studio](https://justadesignlist.com/studio/2vsn-studio) — Brescia, Italy
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy

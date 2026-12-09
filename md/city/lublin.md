@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Lublin · Just a Design List"
-description: "1 independent design studio based in Lublin, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Lublin: Branding, Interactive/Digital & more"
+description: "1 independent design studio in Lublin, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/lublin"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Lublin
 
-1 independent design studio based in Lublin, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Lublin, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work.
 
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
 

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Lima · Just a Design List"
-description: "2 independent design studios based in Lima, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Lima: Branding, Graphic Design & more"
+description: "2 independent design studios in Lima, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/lima"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Lima
 
-2 independent design studios based in Lima, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Lima, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 - [Infinito](https://justadesignlist.com/studio/infinito) — Lima, Madrid, Stockholm, Peru, Spain, Sweden

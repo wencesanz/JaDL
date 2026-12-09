@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Canada · Just a Design List"
-description: "59 independent design studios and practices based in Canada. A curated index — browse by city and discipline."
+title: "59 design studios in Canada: Branding, Graphic Design & more"
+description: "59 independent design studios in Canada, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Canada
 
-59 independent design studios and practices based in Canada. A curated index — browse by city and discipline.
+59 independent design studios in Canada, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Canada](https://justadesignlist.com/country/canada/branding) (49), [Graphic Design studios in Canada](https://justadesignlist.com/country/canada/graphic-design) (34), [Interactive/Digital design studios in Canada](https://justadesignlist.com/country/canada/interactive-digital) (28), [Packaging design studios in Canada](https://justadesignlist.com/country/canada/packaging) (21), [Advertising/Campaigns design studios in Canada](https://justadesignlist.com/country/canada/advertising-campaigns) (10), [Typography design studios in Canada](https://justadesignlist.com/country/canada/typography) (7), [Motion design studios in Canada](https://justadesignlist.com/country/canada/motion) (6)
+By discipline: [49 branding design studios in Canada](https://justadesignlist.com/country/canada/branding) (49), [34 graphic design studios in Canada](https://justadesignlist.com/country/canada/graphic-design) (34), [28 interactive/digital design studios in Canada](https://justadesignlist.com/country/canada/interactive-digital) (28), [21 packaging design studios in Canada](https://justadesignlist.com/country/canada/packaging) (21), [10 advertising/campaigns design studios in Canada](https://justadesignlist.com/country/canada/advertising-campaigns) (10), [7 typography design studios in Canada](https://justadesignlist.com/country/canada/typography) (7), [6 motion design studios in Canada](https://justadesignlist.com/country/canada/motion) (6)
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada

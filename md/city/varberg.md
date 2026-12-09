@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Varberg · Just a Design List"
-description: "1 independent design studio based in Varberg, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Varberg: Branding"
+description: "1 independent design studio in Varberg, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/varberg"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Varberg
 
-1 independent design studio based in Varberg, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Varberg, hand-picked: branding. Each with a link to its website and work.
 
 - [superstudio](https://justadesignlist.com/studio/superstudio) — Borås, Stockholm, Gothenburg, Varberg, Sweden
 

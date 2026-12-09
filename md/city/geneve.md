@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Genève · Just a Design List"
-description: "11 independent design studios based in Genève, from the Just a Design List index. Browse by discipline."
+title: "11 design studios in Genève: Graphic Design, Branding & more"
+description: "11 independent design studios in Genève, hand-picked: graphic design, branding and typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/geneve"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Genève
 
-11 independent design studios based in Genève, from the Just a Design List index. Browse by discipline.
+11 independent design studios in Genève, hand-picked: graphic design, branding and typography. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in Genève](https://justadesignlist.com/city/geneve/graphic-design) (9), [Branding design studios in Genève](https://justadesignlist.com/city/geneve/branding) (5)
+By discipline: [9 graphic design studios in Genève](https://justadesignlist.com/city/geneve/graphic-design) (9), [5 branding design studios in Genève](https://justadesignlist.com/city/geneve/branding) (5)
 
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Cécile + Roger](https://justadesignlist.com/studio/cecile-roger) — Genève, Switzerland

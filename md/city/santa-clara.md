@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Santa Clara · Just a Design List"
-description: "1 independent design studio based in Santa Clara, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Santa Clara: Graphic Design"
+description: "1 independent design studio in Santa Clara, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/santa-clara"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Santa Clara
 
-1 independent design studio based in Santa Clara, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Santa Clara, hand-picked: graphic design. Each with a link to its website and work.
 
 - [Sunny Tianqing Li](https://justadesignlist.com/studio/sunny-tianqing-li) — Santa Clara, USA
 

@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in New York · Just a Design List"
-description: "85 independent studios working in interactive/digital in New York, from the Just a Design List index."
+title: "85 interactive/digital design studios in New York"
+description: "85 independent interactive/digital studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in New York
 
-85 independent studios working in interactive/digital in New York, from the Just a Design List index.
+85 independent interactive/digital studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
 - [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA

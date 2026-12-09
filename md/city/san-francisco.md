@@ -1,6 +1,6 @@
 ---
-title: "Design studios in San Francisco · Just a Design List"
-description: "35 independent design studios based in San Francisco, from the Just a Design List index. Browse by discipline."
+title: "35 design studios in San Francisco: Branding, Interactive/Digital & more"
+description: "35 independent design studios in San Francisco, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/san-francisco"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # San Francisco
 
-35 independent design studios based in San Francisco, from the Just a Design List index. Browse by discipline.
+35 independent design studios in San Francisco, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in San Francisco](https://justadesignlist.com/city/san-francisco/branding) (30), [Interactive/Digital design studios in San Francisco](https://justadesignlist.com/city/san-francisco/interactive-digital) (18), [Graphic Design studios in San Francisco](https://justadesignlist.com/city/san-francisco/graphic-design) (15), [Packaging design studios in San Francisco](https://justadesignlist.com/city/san-francisco/packaging) (14), [Motion design studios in San Francisco](https://justadesignlist.com/city/san-francisco/motion) (8), [Illustration design studios in San Francisco](https://justadesignlist.com/city/san-francisco/illustration) (5)
+By discipline: [30 branding design studios in San Francisco](https://justadesignlist.com/city/san-francisco/branding) (30), [18 interactive/digital design studios in San Francisco](https://justadesignlist.com/city/san-francisco/interactive-digital) (18), [15 graphic design studios in San Francisco](https://justadesignlist.com/city/san-francisco/graphic-design) (15), [14 packaging design studios in San Francisco](https://justadesignlist.com/city/san-francisco/packaging) (14), [8 motion design studios in San Francisco](https://justadesignlist.com/city/san-francisco/motion) (8), [5 illustration design studios in San Francisco](https://justadesignlist.com/city/san-francisco/illustration) (5)
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA

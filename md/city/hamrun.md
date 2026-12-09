@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Hamrun · Just a Design List"
-description: "1 independent design studio based in Hamrun, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Hamrun: Branding, Graphic Design & more"
+description: "1 independent design studio in Hamrun, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hamrun"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Hamrun
 
-1 independent design studio based in Hamrun, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Hamrun, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Hangar](https://justadesignlist.com/studio/hangar) — Hamrun, Malta
 

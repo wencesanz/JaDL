@@ -1,6 +1,6 @@
 ---
-title: "Design studios in St. Petersburg · Just a Design List"
-description: "3 independent design studios based in St. Petersburg, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in St. Petersburg: Branding, Graphic Design & more"
+description: "3 independent design studios in St. Petersburg, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/st-petersburg"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # St. Petersburg
 
-3 independent design studios based in St. Petersburg, from the Just a Design List index. Browse by discipline.
+3 independent design studios in St. Petersburg, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Break Maiden](https://justadesignlist.com/studio/break-maiden) — St. Petersburg, USA
 - [Comence](https://justadesignlist.com/studio/comence) — St. Petersburg, Russia

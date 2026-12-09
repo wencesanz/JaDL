@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in Spain · Just a Design List"
-description: "18 independent studios working in illustration in Spain, from the Just a Design List index."
+title: "18 illustration design studios in Spain"
+description: "18 independent illustration studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/spain/illustration"
 ---
 
@@ -10,7 +10,7 @@ Country · Illustration
 
 # Illustration in Spain
 
-18 independent studios working in illustration in Spain, from the Just a Design List index.
+18 independent illustration studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Casamira](https://justadesignlist.com/studio/casamira) — Barcelona, Spain
 - [dous.studio](https://justadesignlist.com/studio/dous-studio) — Madrid, Spain

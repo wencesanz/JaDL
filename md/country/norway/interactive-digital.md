@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Norway · Just a Design List"
-description: "14 independent studios working in interactive/digital in Norway, from the Just a Design List index."
+title: "14 interactive/digital design studios in Norway"
+description: "14 independent interactive/digital studios in Norway, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/norway/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Norway
 
-14 independent studios working in interactive/digital in Norway, from the Just a Design List index.
+14 independent interactive/digital studios in Norway, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Aino](https://justadesignlist.com/studio/aino) — Gothenburg, Oslo, Sweden, Norway
 - [Bakken & Baeck](https://justadesignlist.com/studio/bakken-and-baeck) — Oslo, Amsterdam, Bonn, London, Barcelona, Norway, The Netherlands, Germany, England, Spain

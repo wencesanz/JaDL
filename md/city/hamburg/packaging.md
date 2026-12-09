@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Hamburg · Just a Design List"
-description: "6 independent studios working in packaging in Hamburg, from the Just a Design List index."
+title: "6 packaging design studios in Hamburg"
+description: "6 independent packaging studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/hamburg/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Hamburg
 
-6 independent studios working in packaging in Hamburg, from the Just a Design List index.
+6 independent packaging studios in Hamburg, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [EIGA](https://justadesignlist.com/studio/eiga) — Hamburg, Germany
 - [Marius Fahrner Design](https://justadesignlist.com/studio/marius-fahrner-design) — Hamburg, Germany

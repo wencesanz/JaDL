@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Oban · Just a Design List"
-description: "1 independent design studio based in Oban, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Oban: Branding"
+description: "1 independent design studio in Oban, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/oban"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Oban
 
-1 independent design studio based in Oban, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Oban, hand-picked: branding. Each with a link to its website and work.
 
 - [Freytag Anderson](https://justadesignlist.com/studio/freytag-anderson) — Glasgow, Oban, Scotland
 

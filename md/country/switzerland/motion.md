@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Switzerland · Just a Design List"
-description: "9 independent studios working in motion in Switzerland, from the Just a Design List index."
+title: "9 motion design studios in Switzerland"
+description: "9 independent motion studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/switzerland/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in Switzerland
 
-9 independent studios working in motion in Switzerland, from the Just a Design List index.
+9 independent motion studios in Switzerland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Aris Zenone](https://justadesignlist.com/studio/aris-zenone) — Lausanne, Switzerland
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam

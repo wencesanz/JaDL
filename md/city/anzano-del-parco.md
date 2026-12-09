@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Anzano del Parco · Just a Design List"
-description: "1 independent design studio based in Anzano del Parco, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Anzano del Parco: Branding, Graphic Design & more"
+description: "1 independent design studio in Anzano del Parco, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/anzano-del-parco"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Anzano del Parco
 
-1 independent design studio based in Anzano del Parco, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Anzano del Parco, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [CCRZ](https://justadesignlist.com/studio/ccrz) — Balerna, Anzano del Parco, Switzerland, Italy
 

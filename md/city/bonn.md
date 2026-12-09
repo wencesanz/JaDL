@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bonn · Just a Design List"
-description: "1 independent design studio based in Bonn, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Bonn: Branding, Interactive/Digital"
+description: "1 independent design studio in Bonn, hand-picked: branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bonn"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Bonn
 
-1 independent design studio based in Bonn, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Bonn, hand-picked: branding and interactive/digital. Each with a link to its website and work.
 
 - [Bakken & Baeck](https://justadesignlist.com/studio/bakken-and-baeck) — Oslo, Amsterdam, Bonn, London, Barcelona, Norway, The Netherlands, Germany, England, Spain
 

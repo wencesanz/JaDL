@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Melbourne · Just a Design List"
-description: "32 independent studios working in interactive/digital in Melbourne, from the Just a Design List index."
+title: "32 interactive/digital design studios in Melbourne"
+description: "32 independent interactive/digital studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/melbourne/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Melbourne
 
-32 independent studios working in interactive/digital in Melbourne, from the Just a Design List index.
+32 independent interactive/digital studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia

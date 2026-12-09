@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Denmark · Just a Design List"
-description: "19 independent studios working in interactive/digital in Denmark, from the Just a Design List index."
+title: "19 interactive/digital design studios in Denmark"
+description: "19 independent interactive/digital studios in Denmark, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/denmark/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Denmark
 
-19 independent studios working in interactive/digital in Denmark, from the Just a Design List index.
+19 independent interactive/digital studios in Denmark, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [28K Studio](https://justadesignlist.com/studio/28k-studio) — Copenhagen, Denmark
 - [Astrae Studio](https://justadesignlist.com/studio/astrae-studio) — Copenhagen, Denmark

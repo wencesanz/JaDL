@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Oxfordshire · Just a Design List"
-description: "3 independent design studios based in Oxfordshire, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Oxfordshire: Graphic Design, Typography & more"
+description: "3 independent design studios in Oxfordshire, hand-picked: graphic design, typography and branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/oxfordshire"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Oxfordshire
 
-3 independent design studios based in Oxfordshire, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Oxfordshire, hand-picked: graphic design, typography and branding. Each with a link to its website and work.
 
 - [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio) — Oxfordshire, England
 - [Lunqdvist & Dallyn](https://justadesignlist.com/studio/lunqdvist-and-dallyn) — Oxfordshire, England

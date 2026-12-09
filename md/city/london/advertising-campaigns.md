@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in London · Just a Design List"
-description: "29 independent studios working in advertising/campaigns in London, from the Just a Design List index."
+title: "29 advertising/campaigns design studios in London"
+description: "29 independent advertising/campaigns studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ City · Advertising/Campaigns
 
 # Advertising/Campaigns in London
 
-29 independent studios working in advertising/campaigns in London, from the Just a Design List index.
+29 independent advertising/campaigns studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
 - [Airborne Studio](https://justadesignlist.com/studio/airborne-studio) — London, England

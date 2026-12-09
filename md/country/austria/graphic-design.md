@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Austria · Just a Design List"
-description: "15 independent studios working in graphic design in Austria, from the Just a Design List index."
+title: "15 graphic design studios in Austria"
+description: "15 independent graphic design studios in Austria, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/austria/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Austria
 
-15 independent studios working in graphic design in Austria, from the Just a Design List index.
+15 independent graphic design studios in Austria, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Acute](https://justadesignlist.com/studio/acute) — Vienna, Austria
 - [Afloat](https://justadesignlist.com/studio/afloat) — Vienna, Austria

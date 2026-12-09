@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Scotland · Just a Design List"
-description: "6 independent studios working in packaging in Scotland, from the Just a Design List index."
+title: "6 packaging design studios in Scotland"
+description: "6 independent packaging studios in Scotland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/scotland/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Scotland
 
-6 independent studios working in packaging in Scotland, from the Just a Design List index.
+6 independent packaging studios in Scotland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Classmate Studio](https://justadesignlist.com/studio/classmate-studio) — Helsinki, Budapest, Glasgow, Finland, Hungary, Scotland
 - [Kutchibok](https://justadesignlist.com/studio/kutchibok) — Cardiff, Scotland

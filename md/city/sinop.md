@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Sinop · Just a Design List"
-description: "1 independent design studio based in Sinop, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Sinop: Branding, Interactive/Digital & more"
+description: "1 independent design studio in Sinop, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/sinop"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Sinop
 
-1 independent design studio based in Sinop, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Sinop, hand-picked: branding, interactive/digital and motion. Each with a link to its website and work.
 
 - [LOTIPA™](https://justadesignlist.com/studio/lotipa) — Sinop, Brazil
 

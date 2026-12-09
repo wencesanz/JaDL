@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Germany · Just a Design List"
-description: "52 independent studios working in interactive/digital in Germany, from the Just a Design List index."
+title: "52 interactive/digital design studios in Germany"
+description: "52 independent interactive/digital studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Germany
 
-52 independent studios working in interactive/digital in Germany, from the Just a Design List index.
+52 independent interactive/digital studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy

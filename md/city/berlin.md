@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Berlin · Just a Design List"
-description: "45 independent design studios based in Berlin, from the Just a Design List index. Browse by discipline."
+title: "45 design studios in Berlin: Branding, Graphic Design & more"
+description: "45 independent design studios in Berlin, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Berlin
 
-45 independent design studios based in Berlin, from the Just a Design List index. Browse by discipline.
+45 independent design studios in Berlin, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Berlin](https://justadesignlist.com/city/berlin/branding) (33), [Graphic Design studios in Berlin](https://justadesignlist.com/city/berlin/graphic-design) (28), [Interactive/Digital design studios in Berlin](https://justadesignlist.com/city/berlin/interactive-digital) (24), [Packaging design studios in Berlin](https://justadesignlist.com/city/berlin/packaging) (10), [Typography design studios in Berlin](https://justadesignlist.com/city/berlin/typography) (9), [Advertising/Campaigns design studios in Berlin](https://justadesignlist.com/city/berlin/advertising-campaigns) (6), [Motion design studios in Berlin](https://justadesignlist.com/city/berlin/motion) (5), [Illustration design studios in Berlin](https://justadesignlist.com/city/berlin/illustration) (5)
+By discipline: [33 branding design studios in Berlin](https://justadesignlist.com/city/berlin/branding) (33), [28 graphic design studios in Berlin](https://justadesignlist.com/city/berlin/graphic-design) (28), [24 interactive/digital design studios in Berlin](https://justadesignlist.com/city/berlin/interactive-digital) (24), [10 packaging design studios in Berlin](https://justadesignlist.com/city/berlin/packaging) (10), [9 typography design studios in Berlin](https://justadesignlist.com/city/berlin/typography) (9), [6 advertising/campaigns design studios in Berlin](https://justadesignlist.com/city/berlin/advertising-campaigns) (6), [5 motion design studios in Berlin](https://justadesignlist.com/city/berlin/motion) (5), [5 illustration design studios in Berlin](https://justadesignlist.com/city/berlin/illustration) (5)
 
 - [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt) — Berlin, Germany
 - [Autostrada Studios](https://justadesignlist.com/studio/autostrada-studios) — Berlin, Germany

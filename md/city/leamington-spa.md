@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Leamington Spa · Just a Design List"
-description: "2 independent design studios based in Leamington Spa, from the Just a Design List index. Browse by discipline."
+title: "2 design studios in Leamington Spa: Branding, Graphic Design & more"
+description: "2 independent design studios in Leamington Spa, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/leamington-spa"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Leamington Spa
 
-2 independent design studios based in Leamington Spa, from the Just a Design List index. Browse by discipline.
+2 independent design studios in Leamington Spa, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Lark](https://justadesignlist.com/studio/lark) — Leamington Spa, England
 - [OHMY](https://justadesignlist.com/studio/ohmy) — Leamington Spa, England

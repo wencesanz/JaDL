@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Bali · Just a Design List"
-description: "1 independent design studio based in Bali, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Bali: Branding, Interactive/Digital"
+description: "1 independent design studio in Bali, hand-picked: branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bali"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Bali
 
-1 independent design studio based in Bali, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Bali, hand-picked: branding and interactive/digital. Each with a link to its website and work.
 
 - [Bersus](https://justadesignlist.com/studio/bersus) — Bali, Indonesia
 

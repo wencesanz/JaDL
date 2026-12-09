@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Oxford · Just a Design List"
-description: "1 independent design studio based in Oxford, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Oxford: Branding"
+description: "1 independent design studio in Oxford, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/oxford"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Oxford
 
-1 independent design studio based in Oxford, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Oxford, hand-picked: branding. Each with a link to its website and work.
 
 - [Berliner Benson](https://justadesignlist.com/studio/berliner-benson) — New York, Oxford, USA, England
 

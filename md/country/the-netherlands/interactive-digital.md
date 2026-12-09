@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in The Netherlands · Just a Design List"
-description: "34 independent studios working in interactive/digital in The Netherlands, from the Just a Design List index."
+title: "34 interactive/digital design studios in The Netherlands"
+description: "34 independent interactive/digital studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/the-netherlands/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in The Netherlands
 
-34 independent studios working in interactive/digital in The Netherlands, from the Just a Design List index.
+34 independent interactive/digital studios in The Netherlands, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [Adoratorio Studio](https://justadesignlist.com/studio/adoratorio-studio) — Brescia, Amsterdam, Italy, The Netherlands

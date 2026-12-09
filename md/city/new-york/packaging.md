@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in New York · Just a Design List"
-description: "49 independent studios working in packaging in New York, from the Just a Design List index."
+title: "49 packaging design studios in New York"
+description: "49 independent packaging studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in New York
 
-49 independent studios working in packaging in New York, from the Just a Design List index.
+49 independent packaging studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [50,000feet](https://justadesignlist.com/studio/50-000feet) — Chicago, New York, USA
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA

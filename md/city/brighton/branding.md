@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Brighton · Just a Design List"
-description: "5 independent studios working in branding in Brighton, from the Just a Design List index."
+title: "5 branding design studios in Brighton"
+description: "5 independent branding studios in Brighton, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/brighton/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Brighton
 
-5 independent studios working in branding in Brighton, from the Just a Design List index.
+5 independent branding studios in Brighton, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Aloof Studio](https://justadesignlist.com/studio/aloof-studio) — Brighton, England
 - [Eighth Day](https://justadesignlist.com/studio/eighth-day) — Brighton, England

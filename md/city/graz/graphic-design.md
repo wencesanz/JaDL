@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Graz · Just a Design List"
-description: "5 independent studios working in graphic design in Graz, from the Just a Design List index."
+title: "5 graphic design studios in Graz"
+description: "5 independent graphic design studios in Graz, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/graz/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Graz
 
-5 independent studios working in graphic design in Graz, from the Just a Design List index.
+5 independent graphic design studios in Graz, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Diemling](https://justadesignlist.com/studio/diemling) — Graz, Austria
 - [Studio Bruch](https://justadesignlist.com/studio/studio-bruch) — Graz, Austria

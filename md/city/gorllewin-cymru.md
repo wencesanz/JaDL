@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Gorllewin Cymru · Just a Design List"
-description: "1 independent design studio based in Gorllewin Cymru, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Gorllewin Cymru: Branding, Packaging"
+description: "1 independent design studio in Gorllewin Cymru, hand-picked: branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/gorllewin-cymru"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Gorllewin Cymru
 
-1 independent design studio based in Gorllewin Cymru, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Gorllewin Cymru, hand-picked: branding and packaging. Each with a link to its website and work.
 
 - [Smörgåsbord](https://justadesignlist.com/studio/smorgasbord) — Amsterdam, Gorllewin Cymru, The Netherlands, Wales
 

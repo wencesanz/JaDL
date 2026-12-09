@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Madrid · Just a Design List"
-description: "36 independent studios working in graphic design in Madrid, from the Just a Design List index."
+title: "36 graphic design studios in Madrid"
+description: "36 independent graphic design studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/madrid/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Madrid
 
-36 independent studios working in graphic design in Madrid, from the Just a Design List index.
+36 independent graphic design studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain

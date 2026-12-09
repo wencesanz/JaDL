@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Barcelona · Just a Design List"
-description: "32 independent studios working in interactive/digital in Barcelona, from the Just a Design List index."
+title: "32 interactive/digital design studios in Barcelona"
+description: "32 independent interactive/digital studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/barcelona/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Barcelona
 
-32 independent studios working in interactive/digital in Barcelona, from the Just a Design List index.
+32 independent interactive/digital studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bakken & Baeck](https://justadesignlist.com/studio/bakken-and-baeck) — Oslo, Amsterdam, Bonn, London, Barcelona, Norway, The Netherlands, Germany, England, Spain
 - [Blank Studio](https://justadesignlist.com/studio/blank-studio) — Barcelona, Spain

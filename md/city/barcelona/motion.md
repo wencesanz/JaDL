@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Barcelona · Just a Design List"
-description: "12 independent studios working in motion in Barcelona, from the Just a Design List index."
+title: "12 motion design studios in Barcelona"
+description: "12 independent motion studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/barcelona/motion"
 ---
 
@@ -10,7 +10,7 @@ City · Motion
 
 # Motion in Barcelona
 
-12 independent studios working in motion in Barcelona, from the Just a Design List index.
+12 independent motion studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Clim Studio](https://justadesignlist.com/studio/clim-studio) — Barcelona, Spain
 - [Crowd.Digital](https://justadesignlist.com/studio/crowd-digital) — Barcelona, Spain

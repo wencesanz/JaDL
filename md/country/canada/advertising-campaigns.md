@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in Canada · Just a Design List"
-description: "10 independent studios working in advertising/campaigns in Canada, from the Just a Design List index."
+title: "10 advertising/campaigns design studios in Canada"
+description: "10 independent advertising/campaigns studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in Canada
 
-10 independent studios working in advertising/campaigns in Canada, from the Just a Design List index.
+10 independent advertising/campaigns studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
 - [Believe In](https://justadesignlist.com/studio/believe-in) — Exeter, Mono, England, Canada

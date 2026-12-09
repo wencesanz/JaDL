@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in South Korea · Just a Design List"
-description: "5 independent studios working in interactive/digital in South Korea, from the Just a Design List index."
+title: "5 interactive/digital design studios in South Korea"
+description: "5 independent interactive/digital studios in South Korea, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/south-korea/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in South Korea
 
-5 independent studios working in interactive/digital in South Korea, from the Just a Design List index.
+5 independent interactive/digital studios in South Korea, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [HAUS ARDORYOUTH](https://justadesignlist.com/studio/haus-ardoryouth) — Seoul, South Korea
 - [Non-Objective](https://justadesignlist.com/studio/non-objective) — Seoul, New York, South Korea, USA

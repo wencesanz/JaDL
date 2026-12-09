@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Vienna · Just a Design List"
-description: "11 independent design studios based in Vienna, from the Just a Design List index. Browse by discipline."
+title: "11 design studios in Vienna: Branding, Graphic Design & more"
+description: "11 independent design studios in Vienna, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/vienna"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Vienna
 
-11 independent design studios based in Vienna, from the Just a Design List index. Browse by discipline.
+11 independent design studios in Vienna, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Vienna](https://justadesignlist.com/city/vienna/branding) (10), [Graphic Design studios in Vienna](https://justadesignlist.com/city/vienna/graphic-design) (7), [Interactive/Digital design studios in Vienna](https://justadesignlist.com/city/vienna/interactive-digital) (6)
+By discipline: [10 branding design studios in Vienna](https://justadesignlist.com/city/vienna/branding) (10), [7 graphic design studios in Vienna](https://justadesignlist.com/city/vienna/graphic-design) (7), [6 interactive/digital design studios in Vienna](https://justadesignlist.com/city/vienna/interactive-digital) (6)
 
 - [Acute](https://justadesignlist.com/studio/acute) — Vienna, Austria
 - [Afloat](https://justadesignlist.com/studio/afloat) — Vienna, Austria

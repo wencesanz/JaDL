@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Toronto · Just a Design List"
-description: "10 independent studios working in graphic design in Toronto, from the Just a Design List index."
+title: "10 graphic design studios in Toronto"
+description: "10 independent graphic design studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/toronto/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Toronto
 
-10 independent studios working in graphic design in Toronto, from the Just a Design List index.
+10 independent graphic design studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Bruce Mau Design](https://justadesignlist.com/studio/bruce-mau-design) — Toronto, Canada

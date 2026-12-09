@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Ho Chi Minh City · Just a Design List"
-description: "1 independent design studio based in Ho Chi Minh City, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Ho Chi Minh City: Branding"
+description: "1 independent design studio in Ho Chi Minh City, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/ho-chi-minh-city"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Ho Chi Minh City
 
-1 independent design studio based in Ho Chi Minh City, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Ho Chi Minh City, hand-picked: branding. Each with a link to its website and work.
 
 - [Practice Theory](https://justadesignlist.com/studio/practice-theory) — Geylang, Ho Chi Minh City, Singapore, Vietnam
 

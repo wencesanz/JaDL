@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Luzern · Just a Design List"
-description: "1 independent design studio based in Luzern, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Luzern: Graphic Design"
+description: "1 independent design studio in Luzern, hand-picked: graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/luzern"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Luzern
 
-1 independent design studio based in Luzern, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Luzern, hand-picked: graphic design. Each with a link to its website and work.
 
 - [C2F](https://justadesignlist.com/studio/c2f) — Luzern, Switzerland
 

@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Finland · Just a Design List"
-description: "19 independent studios working in branding in Finland, from the Just a Design List index."
+title: "19 branding design studios in Finland"
+description: "19 independent branding studios in Finland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/finland/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Finland
 
-19 independent studios working in branding in Finland, from the Just a Design List index.
+19 independent branding studios in Finland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [20/20](https://justadesignlist.com/studio/20-20) — Helsinki, Finland

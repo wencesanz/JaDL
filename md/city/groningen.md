@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Groningen · Just a Design List"
-description: "3 independent design studios based in Groningen, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in Groningen: Branding, Interactive/Digital & more"
+description: "3 independent design studios in Groningen, hand-picked: branding, interactive/digital and advertising/campaigns. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/groningen"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # Groningen
 
-3 independent design studios based in Groningen, from the Just a Design List index. Browse by discipline.
+3 independent design studios in Groningen, hand-picked: branding, interactive/digital and advertising/campaigns. Each with a link to its website and work.
 
 - [G2K Brand Design Agency](https://justadesignlist.com/studio/g2k-brand-design-agency) — Amsterdam, Groningen, The Netherlands
 - [Ozon Studio](https://justadesignlist.com/studio/ozon-studio) — Amsterdam, Groningen, The Netherlands

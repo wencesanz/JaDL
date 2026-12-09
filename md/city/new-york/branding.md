@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in New York · Just a Design List"
-description: "141 independent studios working in branding in New York, from the Just a Design List index."
+title: "141 branding design studios in New York"
+description: "141 independent branding studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in New York
 
-141 independent studios working in branding in New York, from the Just a Design List index.
+141 independent branding studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England

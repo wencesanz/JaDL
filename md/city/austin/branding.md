@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Austin · Just a Design List"
-description: "5 independent studios working in branding in Austin, from the Just a Design List index."
+title: "5 branding design studios in Austin"
+description: "5 independent branding studios in Austin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/austin/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Austin
 
-5 independent studios working in branding in Austin, from the Just a Design List index.
+5 independent branding studios in Austin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 - [Clay](https://justadesignlist.com/studio/clay) — San Francisco, New York, Austin, Denver, Lisbon, Belgrade, USA, Portugal, Serbia

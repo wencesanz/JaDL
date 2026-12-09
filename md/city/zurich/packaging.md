@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Zurich · Just a Design List"
-description: "6 independent studios working in packaging in Zurich, from the Just a Design List index."
+title: "6 packaging design studios in Zurich"
+description: "6 independent packaging studios in Zurich, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/zurich/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Zurich
 
-6 independent studios working in packaging in Zurich, from the Just a Design List index.
+6 independent packaging studios in Zurich, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
 - [Favorit Studio](https://justadesignlist.com/studio/favorit-studio) — Zurich, Switzerland

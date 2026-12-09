@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Helsinki · Just a Design List"
-description: "8 independent studios working in packaging in Helsinki, from the Just a Design List index."
+title: "8 packaging design studios in Helsinki"
+description: "8 independent packaging studios in Helsinki, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/helsinki/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Helsinki
 
-8 independent studios working in packaging in Helsinki, from the Just a Design List index.
+8 independent packaging studios in Helsinki, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alvan](https://justadesignlist.com/studio/alvan) — Helsinki, Finland
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA

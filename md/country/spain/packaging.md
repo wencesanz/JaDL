@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Spain · Just a Design List"
-description: "81 independent studios working in packaging in Spain, from the Just a Design List index."
+title: "81 packaging design studios in Spain"
+description: "81 independent packaging studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/spain/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Spain
 
-81 independent studios working in packaging in Spain, from the Just a Design List index.
+81 independent packaging studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain
 - [Ang Studio®](https://justadesignlist.com/studio/ang-studio) — Bilbao, Spain

@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Porto · Just a Design List"
-description: "6 independent studios working in graphic design in Porto, from the Just a Design List index."
+title: "6 graphic design studios in Porto"
+description: "6 independent graphic design studios in Porto, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/porto/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Porto
 
-6 independent studios working in graphic design in Porto, from the Just a Design List index.
+6 independent graphic design studios in Porto, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [and atelier](https://justadesignlist.com/studio/and-atelier) — Porto, Portugal

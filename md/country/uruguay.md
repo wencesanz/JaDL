@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Uruguay · Just a Design List"
-description: "2 independent design studios and practices based in Uruguay. A curated index — browse by city and discipline."
+title: "2 design studios in Uruguay: Branding, Graphic Design & more"
+description: "2 independent design studios in Uruguay, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/uruguay"
 ---
 
@@ -10,7 +10,7 @@ Country
 
 # Uruguay
 
-2 independent design studios and practices based in Uruguay. A curated index — browse by city and discipline.
+2 independent design studios in Uruguay, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [++hellohello](https://justadesignlist.com/studio/hellohello) — Montevideo, Uruguay
 - [Estudio Blende](https://justadesignlist.com/studio/estudio-blende) — Montevideo, Uruguay

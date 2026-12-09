@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Belgium · Just a Design List"
-description: "11 independent studios working in graphic design in Belgium, from the Just a Design List index."
+title: "11 graphic design studios in Belgium"
+description: "11 independent graphic design studios in Belgium, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/belgium/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Belgium
 
-11 independent studios working in graphic design in Belgium, from the Just a Design List index.
+11 independent graphic design studios in Belgium, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Celta](https://justadesignlist.com/studio/celta) — Antwerp, Belgium

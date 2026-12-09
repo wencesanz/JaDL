@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Auckland · Just a Design List"
-description: "9 independent studios working in branding in Auckland, from the Just a Design List index."
+title: "9 branding design studios in Auckland"
+description: "9 independent branding studios in Auckland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/auckland/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Auckland
 
-9 independent studios working in branding in Auckland, from the Just a Design List index.
+9 independent branding studios in Auckland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [Heart](https://justadesignlist.com/studio/heart) — Auckland, New Zealand

@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in New York · Just a Design List"
-description: "8 independent studios working in illustration in New York, from the Just a Design List index."
+title: "8 illustration design studios in New York"
+description: "8 independent illustration studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/illustration"
 ---
 
@@ -10,7 +10,7 @@ City · Illustration
 
 # Illustration in New York
 
-8 independent studios working in illustration in New York, from the Just a Design List index.
+8 independent illustration studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ayaka B. Ito](https://justadesignlist.com/studio/ayaka-b-ito) — New York, Tokyo, USA, Japan
 - [BAD Studio](https://justadesignlist.com/studio/bad-studio) — New York, USA

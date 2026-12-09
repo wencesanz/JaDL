@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Brazil · Just a Design List"
-description: "13 independent design studios and practices based in Brazil. A curated index — browse by city and discipline."
+title: "13 design studios in Brazil: Branding, Packaging & more"
+description: "13 independent design studios in Brazil, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/brazil"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Brazil
 
-13 independent design studios and practices based in Brazil. A curated index — browse by city and discipline.
+13 independent design studios in Brazil, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Brazil](https://justadesignlist.com/country/brazil/branding) (10), [Packaging design studios in Brazil](https://justadesignlist.com/country/brazil/packaging) (7), [Graphic Design studios in Brazil](https://justadesignlist.com/country/brazil/graphic-design) (6), [Interactive/Digital design studios in Brazil](https://justadesignlist.com/country/brazil/interactive-digital) (6)
+By discipline: [10 branding design studios in Brazil](https://justadesignlist.com/country/brazil/branding) (10), [7 packaging design studios in Brazil](https://justadesignlist.com/country/brazil/packaging) (7), [6 graphic design studios in Brazil](https://justadesignlist.com/country/brazil/graphic-design) (6), [6 interactive/digital design studios in Brazil](https://justadesignlist.com/country/brazil/interactive-digital) (6)
 
 - [Essentis](https://justadesignlist.com/studio/essentis) — Porto Alegre, Brazil
 - [ESTUDIO CRU](https://justadesignlist.com/studio/estudio-cru) — Rio de Janeiro, Brazil

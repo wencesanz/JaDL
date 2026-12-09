@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Japan · Just a Design List"
-description: "12 independent design studios and practices based in Japan. A curated index — browse by city and discipline."
+title: "12 design studios in Japan: Branding, Graphic Design & more"
+description: "12 independent design studios in Japan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/japan"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Japan
 
-12 independent design studios and practices based in Japan. A curated index — browse by city and discipline.
+12 independent design studios in Japan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Japan](https://justadesignlist.com/country/japan/branding) (12), [Graphic Design studios in Japan](https://justadesignlist.com/country/japan/graphic-design) (7), [Interactive/Digital design studios in Japan](https://justadesignlist.com/country/japan/interactive-digital) (6)
+By discipline: [12 branding design studios in Japan](https://justadesignlist.com/country/japan/branding) (12), [7 graphic design studios in Japan](https://justadesignlist.com/country/japan/graphic-design) (7), [6 interactive/digital design studios in Japan](https://justadesignlist.com/country/japan/interactive-digital) (6)
 
 - [AD&D](https://justadesignlist.com/studio/adandd) — Tokyo, Japan
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan

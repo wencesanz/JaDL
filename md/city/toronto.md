@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Toronto · Just a Design List"
-description: "15 independent design studios based in Toronto, from the Just a Design List index. Browse by discipline."
+title: "15 design studios in Toronto: Branding, Graphic Design & more"
+description: "15 independent design studios in Toronto, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/toronto"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Toronto
 
-15 independent design studios based in Toronto, from the Just a Design List index. Browse by discipline.
+15 independent design studios in Toronto, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Toronto](https://justadesignlist.com/city/toronto/branding) (14), [Graphic Design studios in Toronto](https://justadesignlist.com/city/toronto/graphic-design) (10), [Interactive/Digital design studios in Toronto](https://justadesignlist.com/city/toronto/interactive-digital) (8), [Packaging design studios in Toronto](https://justadesignlist.com/city/toronto/packaging) (6)
+By discipline: [14 branding design studios in Toronto](https://justadesignlist.com/city/toronto/branding) (14), [10 graphic design studios in Toronto](https://justadesignlist.com/city/toronto/graphic-design) (10), [8 interactive/digital design studios in Toronto](https://justadesignlist.com/city/toronto/interactive-digital) (8), [6 packaging design studios in Toronto](https://justadesignlist.com/city/toronto/packaging) (6)
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Bruce Mau Design](https://justadesignlist.com/studio/bruce-mau-design) — Toronto, Canada

@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Oslo · Just a Design List"
-description: "21 independent design studios based in Oslo, from the Just a Design List index. Browse by discipline."
+title: "21 design studios in Oslo: Branding, Interactive/Digital & more"
+description: "21 independent design studios in Oslo, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/oslo"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Oslo
 
-21 independent design studios based in Oslo, from the Just a Design List index. Browse by discipline.
+21 independent design studios in Oslo, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Oslo](https://justadesignlist.com/city/oslo/branding) (20), [Interactive/Digital design studios in Oslo](https://justadesignlist.com/city/oslo/interactive-digital) (12), [Graphic Design studios in Oslo](https://justadesignlist.com/city/oslo/graphic-design) (7), [Packaging design studios in Oslo](https://justadesignlist.com/city/oslo/packaging) (6)
+By discipline: [20 branding design studios in Oslo](https://justadesignlist.com/city/oslo/branding) (20), [12 interactive/digital design studios in Oslo](https://justadesignlist.com/city/oslo/interactive-digital) (12), [7 graphic design studios in Oslo](https://justadesignlist.com/city/oslo/graphic-design) (7), [6 packaging design studios in Oslo](https://justadesignlist.com/city/oslo/packaging) (6)
 
 - [Aino](https://justadesignlist.com/studio/aino) — Gothenburg, Oslo, Sweden, Norway
 - [Bakken & Baeck](https://justadesignlist.com/studio/bakken-and-baeck) — Oslo, Amsterdam, Bonn, London, Barcelona, Norway, The Netherlands, Germany, England, Spain

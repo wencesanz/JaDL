@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in England · Just a Design List"
-description: "141 independent studios working in graphic design in England, from the Just a Design List index."
+title: "141 graphic design studios in England"
+description: "141 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in England
 
-141 independent studios working in graphic design in England, from the Just a Design List index.
+141 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England

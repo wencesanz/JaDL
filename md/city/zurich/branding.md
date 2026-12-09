@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Zurich · Just a Design List"
-description: "13 independent studios working in branding in Zurich, from the Just a Design List index."
+title: "13 branding design studios in Zurich"
+description: "13 independent branding studios in Zurich, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/zurich/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Zurich
 
-13 independent studios working in branding in Zurich, from the Just a Design List index.
+13 independent branding studios in Zurich, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AHOY](https://justadesignlist.com/studio/ahoy) — New York, Zurich, USA, Switzerland
 - [Atelier Maève](https://justadesignlist.com/studio/atelier-maeve) — Zurich, Switzerland

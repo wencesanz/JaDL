@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Czech Republic · Just a Design List"
-description: "5 independent studios working in graphic design in Czech Republic, from the Just a Design List index."
+title: "5 graphic design studios in Czech Republic"
+description: "5 independent graphic design studios in Czech Republic, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/czech-republic/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Czech Republic
 
-5 independent studios working in graphic design in Czech Republic, from the Just a Design List index.
+5 independent graphic design studios in Czech Republic, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Humbleteam](https://justadesignlist.com/studio/humbleteam) — Prague, Czech Republic
 - [Jiri Mocek](https://justadesignlist.com/studio/jiri-mocek) — Prague, Czech Republic

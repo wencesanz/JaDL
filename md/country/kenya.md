@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Kenya · Just a Design List"
-description: "1 independent design studio and practices based in Kenya. A curated index — browse by city and discipline."
+title: "1 design studio in Kenya: Branding"
+description: "1 independent design studio in Kenya, hand-picked: branding. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/kenya"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ Country
 
 # Kenya
 
-1 independent design studio and practices based in Kenya. A curated index — browse by city and discipline.
+1 independent design studio in Kenya, hand-picked: branding. Each with a link to its website and work.
 
 - [ARK Africa](https://justadesignlist.com/studio/ark-africa) — Nairobi, Kenya
 

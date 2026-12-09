@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Stuttgart · Just a Design List"
-description: "8 independent studios working in graphic design in Stuttgart, from the Just a Design List index."
+title: "8 graphic design studios in Stuttgart"
+description: "8 independent graphic design studios in Stuttgart, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/stuttgart/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Stuttgart
 
-8 independent studios working in graphic design in Stuttgart, from the Just a Design List index.
+8 independent graphic design studios in Stuttgart, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany
 - [burkhardthauke](https://justadesignlist.com/studio/burkhardthauke) — Stuttgart, Germany

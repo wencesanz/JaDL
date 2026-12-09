@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in Madrid · Just a Design List"
-description: "7 independent studios working in illustration in Madrid, from the Just a Design List index."
+title: "7 illustration design studios in Madrid"
+description: "7 independent illustration studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/madrid/illustration"
 ---
 
@@ -10,7 +10,7 @@ City · Illustration
 
 # Illustration in Madrid
 
-7 independent studios working in illustration in Madrid, from the Just a Design List index.
+7 independent illustration studios in Madrid, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [dous.studio](https://justadesignlist.com/studio/dous-studio) — Madrid, Spain
 - [fagerström](https://justadesignlist.com/studio/fagerstrom) — Madrid, Spain

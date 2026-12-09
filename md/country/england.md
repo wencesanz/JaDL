@@ -1,6 +1,6 @@
 ---
-title: "Design studios in England · Just a Design List"
-description: "248 independent design studios and practices based in England. A curated index — browse by city and discipline."
+title: "248 design studios in England: Branding, Graphic Design & more"
+description: "248 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # England
 
-248 independent design studios and practices based in England. A curated index — browse by city and discipline.
+248 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in England](https://justadesignlist.com/country/england/branding) (213), [Graphic Design studios in England](https://justadesignlist.com/country/england/graphic-design) (141), [Interactive/Digital design studios in England](https://justadesignlist.com/country/england/interactive-digital) (133), [Packaging design studios in England](https://justadesignlist.com/country/england/packaging) (63), [Motion design studios in England](https://justadesignlist.com/country/england/motion) (50), [Advertising/Campaigns design studios in England](https://justadesignlist.com/country/england/advertising-campaigns) (36), [Typography design studios in England](https://justadesignlist.com/country/england/typography) (33), [Illustration design studios in England](https://justadesignlist.com/country/england/illustration) (18)
+By discipline: [213 branding design studios in England](https://justadesignlist.com/country/england/branding) (213), [141 graphic design studios in England](https://justadesignlist.com/country/england/graphic-design) (141), [133 interactive/digital design studios in England](https://justadesignlist.com/country/england/interactive-digital) (133), [63 packaging design studios in England](https://justadesignlist.com/country/england/packaging) (63), [50 motion design studios in England](https://justadesignlist.com/country/england/motion) (50), [36 advertising/campaigns design studios in England](https://justadesignlist.com/country/england/advertising-campaigns) (36), [33 typography design studios in England](https://justadesignlist.com/country/england/typography) (33), [18 illustration design studios in England](https://justadesignlist.com/country/england/illustration) (18)
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England

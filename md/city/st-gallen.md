@@ -1,6 +1,6 @@
 ---
-title: "Design studios in St.Gallen · Just a Design List"
-description: "3 independent design studios based in St.Gallen, from the Just a Design List index. Browse by discipline."
+title: "3 design studios in St.Gallen: Graphic Design, Branding & more"
+description: "3 independent design studios in St.Gallen, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/st-gallen"
 ---
 
@@ -10,7 +10,7 @@ City
 
 # St.Gallen
 
-3 independent design studios based in St.Gallen, from the Just a Design List index. Browse by discipline.
+3 independent design studios in St.Gallen, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
 - [Bureau Collective](https://justadesignlist.com/studio/bureau-collective) — St.Gallen, Switzerland
 - [Die Gestalter](https://justadesignlist.com/studio/die-gestalter) — St.Gallen, Switzerland

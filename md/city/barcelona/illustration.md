@@ -1,6 +1,6 @@
 ---
-title: "Illustration design studios in Barcelona · Just a Design List"
-description: "5 independent studios working in illustration in Barcelona, from the Just a Design List index."
+title: "5 illustration design studios in Barcelona"
+description: "5 independent illustration studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/barcelona/illustration"
 ---
 
@@ -10,7 +10,7 @@ City · Illustration
 
 # Illustration in Barcelona
 
-5 independent studios working in illustration in Barcelona, from the Just a Design List index.
+5 independent illustration studios in Barcelona, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Casamira](https://justadesignlist.com/studio/casamira) — Barcelona, Spain
 - [Esiete](https://justadesignlist.com/studio/esiete) — Barcelona, Spain

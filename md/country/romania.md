@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Romania · Just a Design List"
-description: "5 independent design studios and practices based in Romania. A curated index — browse by city and discipline."
+title: "5 design studios in Romania: Graphic Design, Branding & more"
+description: "5 independent design studios in Romania, hand-picked: graphic design, branding and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/romania"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Romania
 
-5 independent design studios and practices based in Romania. A curated index — browse by city and discipline.
+5 independent design studios in Romania, hand-picked: graphic design, branding and packaging. Each with a link to its website and work.
 
-By discipline: [Graphic Design studios in Romania](https://justadesignlist.com/country/romania/graphic-design) (5)
+By discipline: [5 graphic design studios in Romania](https://justadesignlist.com/country/romania/graphic-design) (5)
 
 - [Bogdan Ceauescu](https://justadesignlist.com/studio/bogdan-ceauescu) — Romania
 - [Brandient](https://justadesignlist.com/studio/brandient) — Bucharest, Romania

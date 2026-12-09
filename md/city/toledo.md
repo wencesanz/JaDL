@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Toledo · Just a Design List"
-description: "1 independent design studio based in Toledo, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Toledo: Branding, Graphic Design & more"
+description: "1 independent design studio in Toledo, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/toledo"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Toledo
 
-1 independent design studio based in Toledo, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Toledo, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Antonio Lajara](https://justadesignlist.com/studio/antonio-lajara) — Toledo, Madrid, Spain
 

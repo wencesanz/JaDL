@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Dubai · Just a Design List"
-description: "6 independent studios working in branding in Dubai, from the Just a Design List index."
+title: "6 branding design studios in Dubai"
+description: "6 independent branding studios in Dubai, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/dubai/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Dubai
 
-6 independent studios working in branding in Dubai, from the Just a Design List index.
+6 independent branding studios in Dubai, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Artofmany](https://justadesignlist.com/studio/artofmany) — Barcelona, Dubai, Spain, United Arab Emirates
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA

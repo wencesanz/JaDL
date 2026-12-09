@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Sweden · Just a Design List"
-description: "48 independent design studios and practices based in Sweden. A curated index — browse by city and discipline."
+title: "48 design studios in Sweden: Branding, Interactive/Digital & more"
+description: "48 independent design studios in Sweden, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/sweden"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Sweden
 
-48 independent design studios and practices based in Sweden. A curated index — browse by city and discipline.
+48 independent design studios in Sweden, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Sweden](https://justadesignlist.com/country/sweden/branding) (42), [Interactive/Digital design studios in Sweden](https://justadesignlist.com/country/sweden/interactive-digital) (25), [Graphic Design studios in Sweden](https://justadesignlist.com/country/sweden/graphic-design) (23), [Packaging design studios in Sweden](https://justadesignlist.com/country/sweden/packaging) (14), [Motion design studios in Sweden](https://justadesignlist.com/country/sweden/motion) (8), [Typography design studios in Sweden](https://justadesignlist.com/country/sweden/typography) (7)
+By discipline: [42 branding design studios in Sweden](https://justadesignlist.com/country/sweden/branding) (42), [25 interactive/digital design studios in Sweden](https://justadesignlist.com/country/sweden/interactive-digital) (25), [23 graphic design studios in Sweden](https://justadesignlist.com/country/sweden/graphic-design) (23), [14 packaging design studios in Sweden](https://justadesignlist.com/country/sweden/packaging) (14), [8 motion design studios in Sweden](https://justadesignlist.com/country/sweden/motion) (8), [7 typography design studios in Sweden](https://justadesignlist.com/country/sweden/typography) (7)
 
 - [25AH](https://justadesignlist.com/studio/25ah) — Stockholm, Sweden
 - [Add Studio](https://justadesignlist.com/studio/add-studio) — Stockholm, Sweden

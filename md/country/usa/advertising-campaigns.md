@@ -1,6 +1,6 @@
 ---
-title: "Advertising/Campaigns design studios in USA · Just a Design List"
-description: "34 independent studios working in advertising/campaigns in USA, from the Just a Design List index."
+title: "34 advertising/campaigns design studios in USA"
+description: "34 independent advertising/campaigns studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in USA
 
-34 independent studios working in advertising/campaigns in USA, from the Just a Design List index.
+34 independent advertising/campaigns studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia

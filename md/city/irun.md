@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Irun · Just a Design List"
-description: "1 independent design studio based in Irun, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Irun: Branding, Graphic Design"
+description: "1 independent design studio in Irun, hand-picked: branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/irun"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Irun
 
-1 independent design studio based in Irun, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Irun, hand-picked: branding and graphic design. Each with a link to its website and work.
 
 - [Husmee](https://justadesignlist.com/studio/husmee) — Irun, Spain
 

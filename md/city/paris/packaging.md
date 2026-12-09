@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Paris · Just a Design List"
-description: "12 independent studios working in packaging in Paris, from the Just a Design List index."
+title: "12 packaging design studios in Paris"
+description: "12 independent packaging studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/paris/packaging"
 ---
 
@@ -10,7 +10,7 @@ City · Packaging
 
 # Packaging in Paris
 
-12 independent studios working in packaging in Paris, from the Just a Design List index.
+12 independent packaging studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [Atelier César](https://justadesignlist.com/studio/atelier-cesar) — Paris, France

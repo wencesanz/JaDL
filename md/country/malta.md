@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Malta · Just a Design List"
-description: "1 independent design studio and practices based in Malta. A curated index — browse by city and discipline."
+title: "1 design studio in Malta: Branding, Graphic Design & more"
+description: "1 independent design studio in Malta, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/malta"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ Country
 
 # Malta
 
-1 independent design studio and practices based in Malta. A curated index — browse by city and discipline.
+1 independent design studio in Malta, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Hangar](https://justadesignlist.com/studio/hangar) — Hamrun, Malta
 

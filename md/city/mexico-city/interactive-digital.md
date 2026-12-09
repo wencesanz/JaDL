@@ -1,6 +1,6 @@
 ---
-title: "Interactive/Digital design studios in Mexico City · Just a Design List"
-description: "5 independent studios working in interactive/digital in Mexico City, from the Just a Design List index."
+title: "5 interactive/digital design studios in Mexico City"
+description: "5 independent interactive/digital studios in Mexico City, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/mexico-city/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Mexico City
 
-5 independent studios working in interactive/digital in Mexico City, from the Just a Design List index.
+5 independent interactive/digital studios in Mexico City, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Atla](https://justadesignlist.com/studio/atla) — Austin, Mexico City, Caracas, Lima, Tijuana, USA, Mexico, Venezuela, Peru
 - [BonTemps](https://justadesignlist.com/studio/bontemps) — Mexico City, Mexico

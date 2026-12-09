@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design studios in Argentina · Just a Design List"
-description: "5 independent studios working in graphic design in Argentina, from the Just a Design List index."
+title: "5 graphic design studios in Argentina"
+description: "5 independent graphic design studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/argentina/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Argentina
 
-5 independent studios working in graphic design in Argentina, from the Just a Design List index.
+5 independent graphic design studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Asís](https://justadesignlist.com/studio/asis) — Buenos Aires, Argentina
 - [Hueso](https://justadesignlist.com/studio/hueso) — Buenos Aires, Argentina

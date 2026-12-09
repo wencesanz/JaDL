@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Cernusco Lombardone · Just a Design List"
-description: "1 independent design studio based in Cernusco Lombardone, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Cernusco Lombardone: Branding, Graphic Design & more"
+description: "1 independent design studio in Cernusco Lombardone, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/cernusco-lombardone"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Cernusco Lombardone
 
-1 independent design studio based in Cernusco Lombardone, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Cernusco Lombardone, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Gionatan Nese](https://justadesignlist.com/studio/gionatan-nese) — Cernusco Lombardone, Italy
 

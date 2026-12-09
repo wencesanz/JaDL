@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Portugal · Just a Design List"
-description: "23 independent design studios and practices based in Portugal. A curated index — browse by city and discipline."
+title: "23 design studios in Portugal: Branding, Graphic Design & more"
+description: "23 independent design studios in Portugal, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/portugal"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Portugal
 
-23 independent design studios and practices based in Portugal. A curated index — browse by city and discipline.
+23 independent design studios in Portugal, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Portugal](https://justadesignlist.com/country/portugal/branding) (19), [Graphic Design studios in Portugal](https://justadesignlist.com/country/portugal/graphic-design) (15), [Interactive/Digital design studios in Portugal](https://justadesignlist.com/country/portugal/interactive-digital) (14), [Packaging design studios in Portugal](https://justadesignlist.com/country/portugal/packaging) (5)
+By discipline: [19 branding design studios in Portugal](https://justadesignlist.com/country/portugal/branding) (19), [15 graphic design studios in Portugal](https://justadesignlist.com/country/portugal/graphic-design) (15), [14 interactive/digital design studios in Portugal](https://justadesignlist.com/country/portugal/interactive-digital) (14), [5 packaging design studios in Portugal](https://justadesignlist.com/country/portugal/packaging) (5)
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [and atelier](https://justadesignlist.com/studio/and-atelier) — Porto, Portugal

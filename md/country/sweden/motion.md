@@ -1,6 +1,6 @@
 ---
-title: "Motion design studios in Sweden · Just a Design List"
-description: "8 independent studios working in motion in Sweden, from the Just a Design List index."
+title: "8 motion design studios in Sweden"
+description: "8 independent motion studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/sweden/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in Sweden
 
-8 independent studios working in motion in Sweden, from the Just a Design List index.
+8 independent motion studios in Sweden, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [BAS ID](https://justadesignlist.com/studio/bas-id) — Stockholm, Sweden
 - [Bold](https://justadesignlist.com/studio/bold) — Stockholm, Copenhagen, Oslo, Sweden, Denmark, Norway

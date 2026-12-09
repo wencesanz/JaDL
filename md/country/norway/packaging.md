@@ -1,6 +1,6 @@
 ---
-title: "Packaging design studios in Norway · Just a Design List"
-description: "8 independent studios working in packaging in Norway, from the Just a Design List index."
+title: "8 packaging design studios in Norway"
+description: "8 independent packaging studios in Norway, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/norway/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Norway
 
-8 independent studios working in packaging in Norway, from the Just a Design List index.
+8 independent packaging studios in Norway, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [BY NORTH™](https://justadesignlist.com/studio/by-north) — Bodø, Norway
 - [Everland](https://justadesignlist.com/studio/everland) — Copenhagen, Oslo, Denmark, Norway

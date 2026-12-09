@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Santiago de Compostela · Just a Design List"
-description: "1 independent design studio based in Santiago de Compostela, from the Just a Design List index. Browse by discipline."
+title: "1 design studio in Santiago de Compostela: Typography"
+description: "1 independent design studio in Santiago de Compostela, hand-picked: typography. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/santiago-de-compostela"
 robots: "noindex"
 ---
@@ -11,7 +11,7 @@ City
 
 # Santiago de Compostela
 
-1 independent design studio based in Santiago de Compostela, from the Just a Design List index. Browse by discipline.
+1 independent design studio in Santiago de Compostela, hand-picked: typography. Each with a link to its website and work.
 
 - [NM Type](https://justadesignlist.com/studio/nm-type) — Stockholm, Santiago de Compostela, Sweden, Spain
 

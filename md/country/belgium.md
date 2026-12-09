@@ -1,6 +1,6 @@
 ---
-title: "Design studios in Belgium · Just a Design List"
-description: "20 independent design studios and practices based in Belgium. A curated index — browse by city and discipline."
+title: "20 design studios in Belgium: Branding, Graphic Design & more"
+description: "20 independent design studios in Belgium, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/belgium"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Belgium
 
-20 independent design studios and practices based in Belgium. A curated index — browse by city and discipline.
+20 independent design studios in Belgium, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [Branding design studios in Belgium](https://justadesignlist.com/country/belgium/branding) (18), [Graphic Design studios in Belgium](https://justadesignlist.com/country/belgium/graphic-design) (11), [Interactive/Digital design studios in Belgium](https://justadesignlist.com/country/belgium/interactive-digital) (10), [Packaging design studios in Belgium](https://justadesignlist.com/country/belgium/packaging) (10), [Motion design studios in Belgium](https://justadesignlist.com/country/belgium/motion) (5), [Typography design studios in Belgium](https://justadesignlist.com/country/belgium/typography) (5)
+By discipline: [18 branding design studios in Belgium](https://justadesignlist.com/country/belgium/branding) (18), [11 graphic design studios in Belgium](https://justadesignlist.com/country/belgium/graphic-design) (11), [10 interactive/digital design studios in Belgium](https://justadesignlist.com/country/belgium/interactive-digital) (10), [10 packaging design studios in Belgium](https://justadesignlist.com/country/belgium/packaging) (10), [5 motion design studios in Belgium](https://justadesignlist.com/country/belgium/motion) (5), [5 typography design studios in Belgium](https://justadesignlist.com/country/belgium/typography) (5)
 
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Celta](https://justadesignlist.com/studio/celta) — Antwerp, Belgium

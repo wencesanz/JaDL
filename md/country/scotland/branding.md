@@ -1,6 +1,6 @@
 ---
-title: "Branding design studios in Scotland · Just a Design List"
-description: "14 independent studios working in branding in Scotland, from the Just a Design List index."
+title: "14 branding design studios in Scotland"
+description: "14 independent branding studios in Scotland, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/scotland/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Scotland
 
-14 independent studios working in branding in Scotland, from the Just a Design List index.
+14 independent branding studios in Scotland, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Classmate Studio](https://justadesignlist.com/studio/classmate-studio) — Helsinki, Budapest, Glasgow, Finland, Hungary, Scotland
 - [Covers](https://justadesignlist.com/studio/covers) — Edinburgh, Scotland
