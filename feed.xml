@@ -5,8 +5,16 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:06:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:37:38 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Animal</title>
+      <link>https://www.animal.design/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/animal</guid>
+      <pubDate>Thu, 17 Dec 2026 09:10:00 GMT</pubDate>
+      <description>Industrial Design — San Francisco, USA.</description>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Zajno</title>
       <link>https://zajno.com/</link>
@@ -287,18 +295,6 @@
       <description>Branding · Advertising/Campaigns — London, England.</description>
       <category>Branding</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Antennae Studio</title>
-      <link>https://antennae.studio</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/antennae-studio</guid>
-      <pubDate>Thu, 19 Nov 2026 09:05:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Typography · Packaging — London, Madrid, England, Spain.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Typography</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

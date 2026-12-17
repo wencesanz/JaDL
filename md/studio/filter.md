@@ -1,12 +1,12 @@
 ---
 title: "Filter — Interactive/Digital, San Francisco, USA · Just a Design List"
-description: "Filter: interactive/digital, branding and motion practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in June 2026."
+description: "Filter: interactive/digital, branding and motion practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in June 2026."
 url: "https://justadesignlist.com/studio/filter"
 ---
 
 # Filter
 
-Filter: interactive/digital, branding and motion practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in June 2026.
+Filter: interactive/digital, branding and motion practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in June 2026.
 
 - **Discipline:** Interactive/Digital, Branding, Motion
 - **City:** San Francisco, New York
@@ -23,10 +23,10 @@ Filter: interactive/digital, branding and motion practice based in San Francisco
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
-- [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
 
 ---
 

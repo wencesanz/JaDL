@@ -20,7 +20,7 @@ Browse
 - [Amsterdam](https://justadesignlist.com/city/amsterdam) (45)
 - [Berlin](https://justadesignlist.com/city/berlin) (45)
 - [Stockholm](https://justadesignlist.com/city/stockholm) (41)
-- [San Francisco](https://justadesignlist.com/city/san-francisco) (35)
+- [San Francisco](https://justadesignlist.com/city/san-francisco) (36)
 - [Copenhagen](https://justadesignlist.com/city/copenhagen) (34)
 - [Sydney](https://justadesignlist.com/city/sydney) (32)
 - [Montreal](https://justadesignlist.com/city/montreal) (28)

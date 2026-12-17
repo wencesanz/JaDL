@@ -1,6 +1,6 @@
 ---
-title: "354 design studios in North America: Branding, Graphic Design & more"
-description: "354 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "355 design studios in North America: Branding, Graphic Design & more"
+description: "355 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/north-america"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # North America
 
-354 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+355 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China
@@ -30,6 +30,7 @@ Region
 - [Anagrama](https://justadesignlist.com/studio/anagrama) — Mexico City, Monterrey, Tokyo, USA, Mexico, Japan
 - [Andre do Amaral](https://justadesignlist.com/studio/andre-do-amaral) — Los Angeles, USA
 - [Ania et Lucie](https://justadesignlist.com/studio/ania-et-lucie) — New York, USA
+- [Animal](https://justadesignlist.com/studio/animal) — San Francisco, USA
 - [ANTIANTI](https://justadesignlist.com/studio/antianti) — New York, USA
 - [Apartment One](https://justadesignlist.com/studio/apartment-one) — New York, USA
 - [Aperitif](https://justadesignlist.com/studio/aperitif) — Chicago, USA
@@ -211,7 +212,6 @@ Region
 - [Matchstic](https://justadesignlist.com/studio/matchstic) — Atlanta, USA
 - [Matey](https://justadesignlist.com/studio/matey) — Birmingham, USA
 - [Matija Gabrilo](https://justadesignlist.com/studio/matija-gabrilo) — Vancouver, Canada
-- [Matt van Leeuwen](https://justadesignlist.com/studio/matt-van-leeuwen) — New York, USA
 
 ---
 

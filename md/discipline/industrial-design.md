@@ -1,6 +1,6 @@
 ---
-title: "19 industrial design studios worldwide, by city and country"
-description: "19 independent industrial design studios and designers from 11 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "20 industrial design studios worldwide, by city and country"
+description: "20 independent industrial design studios and designers from 11 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/industrial-design"
 ---
 
@@ -10,9 +10,10 @@ Discipline
 
 # Industrial Design
 
-19 independent industrial design studios and designers from 11 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+20 independent industrial design studios and designers from 11 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
+- [Animal](https://justadesignlist.com/studio/animal) — San Francisco, USA
 - [Aruliden](https://justadesignlist.com/studio/aruliden) — New York, USA
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [Boostep](https://justadesignlist.com/studio/boostep) — Mar del Plata, Argentina

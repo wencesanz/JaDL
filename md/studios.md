@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1501 design studios and independent designers, A to Z."
+description: "Browse the full index of 1502 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1501 studios and designers
+# All 1502 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -87,6 +87,7 @@ The List
 - [Angel & Anchor](https://justadesignlist.com/studio/angel-and-anchor) — Belfast, Northern Ireland · Branding, Graphic Design, Interactive/Digital, Packaging
 - [Angelina Pischikova](https://justadesignlist.com/studio/angelina-pischikova) — London, England · Branding, Graphic Design, Packaging
 - [Ania et Lucie](https://justadesignlist.com/studio/ania-et-lucie) — New York, USA · Branding, Interactive/Digital, Packaging
+- [Animal](https://justadesignlist.com/studio/animal) — San Francisco, USA · Industrial Design
 - [Anna Bosch](https://justadesignlist.com/studio/anna-bosch) — Banyoles, Spain · Graphic Design, Motion, Interactive/Digital, Packaging
 - [Another Collective](https://justadesignlist.com/studio/another-collective) — Porto, Portugal · Branding
 - [Another Day](https://justadesignlist.com/studio/another-day) — Nijmegen, The Netherlands · Graphic Design

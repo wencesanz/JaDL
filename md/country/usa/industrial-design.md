@@ -1,6 +1,6 @@
 ---
-title: "6 industrial design studios in USA"
-description: "6 independent industrial design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "7 industrial design studios in USA"
+description: "7 independent industrial design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/industrial-design"
 ---
 
@@ -10,9 +10,10 @@ Country · Industrial Design
 
 # Industrial Design in USA
 
-6 independent industrial design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+7 independent industrial design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
+- [Animal](https://justadesignlist.com/studio/animal) — San Francisco, USA
 - [Aruliden](https://justadesignlist.com/studio/aruliden) — New York, USA
 - [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA

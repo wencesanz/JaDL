@@ -1,12 +1,12 @@
 ---
 title: "Hybrid Design — Graphic Design, San Francisco, USA · Just a Design List"
-description: "Hybrid Design: graphic design, packaging and branding practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in August 2026."
+description: "Hybrid Design: graphic design, packaging and branding practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/hybrid-design"
 ---
 
 # Hybrid Design
 
-Hybrid Design: graphic design, packaging and branding practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in August 2026.
+Hybrid Design: graphic design, packaging and branding practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in August 2026.
 
 - **Discipline:** Graphic Design, Packaging, Branding, Interactive/Digital, Illustration
 - **City:** San Francisco
@@ -23,10 +23,10 @@ Hybrid Design: graphic design, packaging and branding practice based in San Fran
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
-- [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
 
 ---
 

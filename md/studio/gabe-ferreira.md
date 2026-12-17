@@ -1,12 +1,12 @@
 ---
 title: "Gabe Ferreira — Interactive/Digital, San Francisco, USA · Just a Design List"
-description: "Gabe Ferreira: interactive/digital and graphic design practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in May 2023."
+description: "Gabe Ferreira: interactive/digital and graphic design practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/gabe-ferreira"
 ---
 
 # Gabe Ferreira
 
-Gabe Ferreira: interactive/digital and graphic design practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in May 2023.
+Gabe Ferreira: interactive/digital and graphic design practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in May 2023.
 
 - **Discipline:** Interactive/Digital, Graphic Design
 - **City:** San Francisco
@@ -23,10 +23,10 @@ Gabe Ferreira: interactive/digital and graphic design practice based in San Fran
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
-- [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Erik Jonsson — Graphic Design, San Francisco, USA · Just a Design List"
-description: "Erik Jonsson: graphic design and interactive/digital practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in May 2023."
+description: "Erik Jonsson: graphic design and interactive/digital practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/erik-jonsson"
 ---
 
 # Erik Jonsson
 
-Erik Jonsson: graphic design and interactive/digital practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in May 2023.
+Erik Jonsson: graphic design and interactive/digital practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Interactive/Digital
 - **City:** San Francisco
@@ -23,10 +23,10 @@ Erik Jonsson: graphic design and interactive/digital practice based in San Franc
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
-- [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
 
 ---
 

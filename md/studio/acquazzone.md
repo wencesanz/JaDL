@@ -1,12 +1,12 @@
 ---
 title: "Acquazzone — Branding, San Francisco, USA · Just a Design List"
-description: "Acquazzone: branding, graphic design and packaging practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in October 2026."
+description: "Acquazzone: branding, graphic design and packaging practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/acquazzone"
 ---
 
 # Acquazzone
 
-Acquazzone: branding, graphic design and packaging practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in October 2026.
+Acquazzone: branding, graphic design and packaging practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in October 2026.
 
 - **Discipline:** Branding, Graphic Design, Packaging, Typography
 - **City:** San Francisco
@@ -22,11 +22,11 @@ Acquazzone: branding, graphic design and packaging practice based in San Francis
 ## More from San Francisco
 
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
 - [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
-- [D. Kim](https://justadesignlist.com/studio/d-kim)
 
 ---
 

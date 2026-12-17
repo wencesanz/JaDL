@@ -1,12 +1,12 @@
 ---
 title: "Moment — Branding, San Francisco, USA · Just a Design List"
-description: "Moment: branding, interactive/digital and motion practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in July 2026."
+description: "Moment: branding, interactive/digital and motion practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/moment"
 ---
 
 # Moment
 
-Moment: branding, interactive/digital and motion practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in July 2026.
+Moment: branding, interactive/digital and motion practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Interactive/Digital, Motion, Packaging
 - **City:** San Francisco
@@ -23,10 +23,10 @@ Moment: branding, interactive/digital and motion practice based in San Francisco
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
-- [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
 
 ---
 

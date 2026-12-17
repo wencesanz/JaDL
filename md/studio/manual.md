@@ -1,12 +1,12 @@
 ---
 title: "Manual — Branding, San Francisco, USA · Just a Design List"
-description: "Manual: branding, graphic design and motion practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in June 2023."
+description: "Manual: branding, graphic design and motion practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/manual"
 ---
 
 # Manual
 
-Manual: branding, graphic design and motion practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in June 2023.
+Manual: branding, graphic design and motion practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Graphic Design, Motion, Typography, Interactive/Digital, Advertising/Campaigns
 - **City:** San Francisco
@@ -23,10 +23,10 @@ Manual: branding, graphic design and motion practice based in San Francisco, USA
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
-- [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
 
 ---
 

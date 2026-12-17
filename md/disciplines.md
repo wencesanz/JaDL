@@ -18,7 +18,7 @@ Browse
 - [Typography](https://justadesignlist.com/discipline/typography) (197)
 - [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (144)
 - [Illustration](https://justadesignlist.com/discipline/illustration) (115)
-- [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (19)
+- [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (20)
 
 ---
 

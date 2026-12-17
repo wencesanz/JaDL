@@ -5,8 +5,16 @@
     <link>https://justadesignlist.com/city/san-francisco</link>
     <description>New additions to Just a Design List: design studios in San Francisco.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 13 Oct 2026 20:40:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:10:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/san-francisco.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Animal</title>
+      <link>https://justadesignlist.com/studio/animal</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/animal</guid>
+      <pubDate>Thu, 17 Dec 2026 09:10:00 GMT</pubDate>
+      <description>Industrial Design — San Francisco, USA. https://www.animal.design/</description>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Acquazzone</title>
       <link>https://justadesignlist.com/studio/acquazzone</link>
@@ -298,15 +306,6 @@
       <description>Graphic Design · Interactive/Digital — San Francisco, USA. https://erikjonsson.se/</description>
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>The New Company</title>
-      <link>https://justadesignlist.com/studio/the-new-company</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/the-new-company</guid>
-      <pubDate>Tue, 30 May 2023 01:05:00 GMT</pubDate>
-      <description>Graphic Design · Branding — Los Angeles, USA. https://www.thenewcompany.com/</description>
-      <category>Graphic Design</category>
-      <category>Branding</category>
     </item>
   </channel>
 </rss>

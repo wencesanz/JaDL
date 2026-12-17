@@ -1,12 +1,12 @@
 ---
 title: "Ammunition — Industrial Design, San Francisco, USA · Just a Design List"
-description: "Ammunition: industrial design, interactive/digital and packaging practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in September 2026."
+description: "Ammunition: industrial design, interactive/digital and packaging practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/ammunition"
 ---
 
 # Ammunition
 
-Ammunition: industrial design, interactive/digital and packaging practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in September 2026.
+Ammunition: industrial design, interactive/digital and packaging practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in September 2026.
 
 - **Discipline:** Industrial Design, Interactive/Digital, Packaging, Branding
 - **City:** San Francisco, New York
@@ -22,11 +22,11 @@ Ammunition: industrial design, interactive/digital and packaging practice based 
 ## More from San Francisco
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
 - [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
-- [D. Kim](https://justadesignlist.com/studio/d-kim)
 
 ---
 

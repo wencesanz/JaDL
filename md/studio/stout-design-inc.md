@@ -1,12 +1,12 @@
 ---
 title: "Stout Design, Inc. — Branding, San Francisco, USA · Just a Design List"
-description: "Stout Design, Inc.: branding, packaging and illustration practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in May 2026."
+description: "Stout Design, Inc.: branding, packaging and illustration practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/stout-design-inc"
 ---
 
 # Stout Design, Inc.
 
-Stout Design, Inc.: branding, packaging and illustration practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in May 2026.
+Stout Design, Inc.: branding, packaging and illustration practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Packaging, Illustration, Advertising/Campaigns
 - **City:** San Francisco
@@ -23,10 +23,10 @@ Stout Design, Inc.: branding, packaging and illustration practice based in San F
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
-- [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
 
 ---
 

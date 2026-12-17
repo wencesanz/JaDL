@@ -1,12 +1,12 @@
 ---
 title: "Contrast Foundry — Typography, San Francisco, USA · Just a Design List"
-description: "Contrast Foundry: typography practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in September 2026."
+description: "Contrast Foundry: typography practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/contrast-foundry"
 ---
 
 # Contrast Foundry
 
-Contrast Foundry: typography practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in September 2026.
+Contrast Foundry: typography practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in September 2026.
 
 - **Discipline:** Typography
 - **City:** San Francisco
@@ -23,10 +23,10 @@ Contrast Foundry: typography practice based in San Francisco, USA. One of 35 stu
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
-- [D. Kim](https://justadesignlist.com/studio/d-kim)
 
 ---
 

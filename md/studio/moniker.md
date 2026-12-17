@@ -1,12 +1,12 @@
 ---
 title: "Moniker — Graphic Design, San Francisco, USA · Just a Design List"
-description: "Moniker: graphic design, branding and packaging practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in June 2023."
+description: "Moniker: graphic design, branding and packaging practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/moniker"
 ---
 
 # Moniker
 
-Moniker: graphic design, branding and packaging practice based in San Francisco, USA. One of 35 studios from San Francisco on Just a Design List, added in June 2023.
+Moniker: graphic design, branding and packaging practice based in San Francisco, USA. One of 36 studios from San Francisco on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design, Branding, Packaging, Motion
 - **City:** San Francisco
@@ -23,10 +23,10 @@ Moniker: graphic design, branding and packaging practice based in San Francisco,
 
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone)
 - [Ammunition](https://justadesignlist.com/studio/ammunition)
+- [Animal](https://justadesignlist.com/studio/animal)
 - [Bond](https://justadesignlist.com/studio/bond)
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Collins](https://justadesignlist.com/studio/collins)
-- [Contrast Foundry](https://justadesignlist.com/studio/contrast-foundry)
 
 ---
 
