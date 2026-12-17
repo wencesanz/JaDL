@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:37:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:53:23 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zach Lansdale</title>
+      <link>https://zachlansdale.me/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/zach-lansdale</guid>
+      <pubDate>Thu, 17 Dec 2026 14:22:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital — Norwalk, USA.</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Animal</title>
       <link>https://www.animal.design/</link>
@@ -286,15 +295,6 @@
       <category>Packaging</category>
       <category>Interactive/Digital</category>
       <category>Typography</category>
-    </item>
-    <item>
-      <title>FLUORO®</title>
-      <link>https://fluoro.london</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/fluoro</guid>
-      <pubDate>Thu, 19 Nov 2026 10:29:00 GMT</pubDate>
-      <description>Branding · Advertising/Campaigns — London, England.</description>
-      <category>Branding</category>
-      <category>Advertising/Campaigns</category>
     </item>
   </channel>
 </rss>

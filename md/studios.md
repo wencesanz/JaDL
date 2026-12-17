@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1502 design studios and independent designers, A to Z."
+description: "Browse the full index of 1503 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1502 studios and designers
+# All 1503 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -1504,6 +1504,7 @@ The List
 - [Yuriy Starikov](https://justadesignlist.com/studio/yuriy-starikov) — London, England · Branding, Graphic Design, Interactive/Digital
 - [Yuta Takahashi Design Studio Co.](https://justadesignlist.com/studio/yuta-takahashi-design-studio-co) — Nakamura, Japan · Graphic Design, Branding, Packaging
 - [z creative labs](https://justadesignlist.com/studio/z-creative-labs) — Zurich, Switzerland · Interactive/Digital, Motion, Typography
+- [Zach Lansdale](https://justadesignlist.com/studio/zach-lansdale) — Norwalk, USA · Branding, Interactive/Digital
 - [ZAINA](https://justadesignlist.com/studio/zaina) — Paris, France · Barcelona, Spain · Typography, Interactive/Digital, Packaging, Graphic Design
 - [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA · Interactive/Digital, Branding, Motion
 - [Zak Group](https://justadesignlist.com/studio/zak-group) — London, England · Graphic Design, Branding, Packaging

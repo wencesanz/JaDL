@@ -8,7 +8,7 @@ Browse
 
 # Cities
 
-315 cities represented across the index.
+316 cities represented across the index.
 
 - [London](https://justadesignlist.com/city/london) (199)
 - [New York](https://justadesignlist.com/city/new-york) (174)
@@ -262,6 +262,7 @@ Browse
 - [Nijmegen](https://justadesignlist.com/city/nijmegen) (1)
 - [NingBo](https://justadesignlist.com/city/ningbo) (1)
 - [Noosa](https://justadesignlist.com/city/noosa) (1)
+- [Norwalk](https://justadesignlist.com/city/norwalk) (1)
 - [Nottingham](https://justadesignlist.com/city/nottingham) (1)
 - [Oban](https://justadesignlist.com/city/oban) (1)
 - [Odense](https://justadesignlist.com/city/odense) (1)

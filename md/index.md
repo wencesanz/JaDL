@@ -1,10 +1,10 @@
 ---
 title: "Just a Design List — A curated directory of design practices"
-description: "A slow, curated index of design studios and independent designers. 1502 entries across 177 countries."
+description: "A slow, curated index of design studios and independent designers. 1503 entries across 177 countries."
 url: "https://justadesignlist.com/"
 ---
 
-# 1502 design studios and independent designers, collected without ranking.
+# 1503 design studios and independent designers, collected without ranking.
 
 A working index of studios and independent designers whose practice the editor finds worth returning to. Entries are collected slowly, without ranking, and each is kept short on purpose — a pointer, not a review. Navigate by discipline, geography, or simply read it as a list.
 
@@ -12,6 +12,7 @@ A working index of studios and independent designers whose practice the editor f
 
 ## Recent additions
 
+- [Zach Lansdale](https://justadesignlist.com/studio/zach-lansdale) — Norwalk, USA
 - [Animal](https://justadesignlist.com/studio/animal) — San Francisco, USA
 - [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA
 - [Nathan Martell Studio](https://justadesignlist.com/studio/nathan-martell-studio) — Victoria, Canada
@@ -31,13 +32,12 @@ A working index of studios and independent designers whose practice the editor f
 - [Patrick Johnson](https://justadesignlist.com/studio/patrick-johnson) — New Orleans, USA
 - [Formeta Design](https://justadesignlist.com/studio/formeta-design) — Istanbul, Turkey
 - [Jeremy Matthews design](https://justadesignlist.com/studio/jeremy-matthews-design) — Sydney, Australia
-- [Cyphr](https://justadesignlist.com/studio/cyphr) — London, England
 
 ## By discipline
 
-- [Branding](https://justadesignlist.com/discipline/branding) (1193)
+- [Branding](https://justadesignlist.com/discipline/branding) (1194)
 - [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (923)
-- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (743)
+- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (744)
 - [Packaging](https://justadesignlist.com/discipline/packaging) (473)
 - [Motion](https://justadesignlist.com/discipline/motion) (235)
 - [Typography](https://justadesignlist.com/discipline/typography) (197)
@@ -49,7 +49,7 @@ A working index of studios and independent designers whose practice the editor f
 
 - [Iberia](https://justadesignlist.com/region/iberia) (205)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (245)
-- [North America](https://justadesignlist.com/region/north-america) (355)
+- [North America](https://justadesignlist.com/region/north-america) (356)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Oceania](https://justadesignlist.com/region/oceania) (96)
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (392)
@@ -57,7 +57,7 @@ A working index of studios and independent designers whose practice the editor f
 
 ## Most represented countries
 
-- [USA](https://justadesignlist.com/country/usa) (342)
+- [USA](https://justadesignlist.com/country/usa) (343)
 - [England](https://justadesignlist.com/country/england) (248)
 - [Spain](https://justadesignlist.com/country/spain) (203)
 - [Germany](https://justadesignlist.com/country/germany) (100)

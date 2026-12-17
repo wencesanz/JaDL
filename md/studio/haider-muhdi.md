@@ -12,7 +12,7 @@ Haider Muhdi: graphic design and branding practice based in London, England. One
 - **City:** London
 - **Country:** England
 
-[Visit Haider Muhdi ↗](http://haidermuhdi.com/)
+[Visit Haider Muhdi ↗](https://haidermuhdi.com/)
 
 - [Graphic Design](https://justadesignlist.com/discipline/graphic-design)
 - [London](https://justadesignlist.com/city/london)

@@ -1,6 +1,6 @@
 ---
-title: "274 branding design studios in USA"
-description: "274 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "275 branding design studios in USA"
+description: "275 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in USA
 
-274 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+275 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -285,6 +285,7 @@ Country · Branding
 - [Your Majesty Co.](https://justadesignlist.com/studio/your-majesty-co) — Amsterdam, New York, The Netherlands, USA
 - [YummyColours](https://justadesignlist.com/studio/yummycolours) — New York, Copenhagen, USA, Denmark
 - [Yung Studio](https://justadesignlist.com/studio/yung-studio) — Oakland, USA
+- [Zach Lansdale](https://justadesignlist.com/studio/zach-lansdale) — Norwalk, USA
 - [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA
 
 ---

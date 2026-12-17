@@ -1,18 +1,18 @@
 ---
 title: "Geography · Just a Design List"
-description: "Where the studios are: 177 countries and 315 cities, on a world map and by region."
+description: "Where the studios are: 177 countries and 316 cities, on a world map and by region."
 url: "https://justadesignlist.com/geography"
 ---
 
 Geography
 
-# Studios across 64 countries and 315 cities
+# Studios across 64 countries and 316 cities
 
 ## Regions
 
 - [Iberia](https://justadesignlist.com/region/iberia) (205)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (245)
-- [North America](https://justadesignlist.com/region/north-america) (355)
+- [North America](https://justadesignlist.com/region/north-america) (356)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Oceania](https://justadesignlist.com/region/oceania) (96)
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (392)
@@ -20,7 +20,7 @@ Geography
 
 ## Countries
 
-- [USA](https://justadesignlist.com/country/usa) (342)
+- [USA](https://justadesignlist.com/country/usa) (343)
 - [England](https://justadesignlist.com/country/england) (248)
 - [Spain](https://justadesignlist.com/country/spain) (203)
 - [Germany](https://justadesignlist.com/country/germany) (100)

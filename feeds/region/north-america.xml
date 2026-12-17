@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/region/north-america</link>
     <description>New additions to Just a Design List: design studios in North America.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:22:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/north-america.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zach Lansdale</title>
+      <link>https://justadesignlist.com/studio/zach-lansdale</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/zach-lansdale</guid>
+      <pubDate>Thu, 17 Dec 2026 14:22:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital — Norwalk, USA. https://zachlansdale.me/</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Animal</title>
       <link>https://justadesignlist.com/studio/animal</link>
@@ -300,15 +309,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>Emily Klaebe</title>
-      <link>https://justadesignlist.com/studio/emily-klaebe</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/emily-klaebe</guid>
-      <pubDate>Mon, 05 Oct 2026 09:26:00 GMT</pubDate>
-      <description>Graphic Design · Typography — Portland, USA. https://emilyklaebe.com/</description>
-      <category>Graphic Design</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

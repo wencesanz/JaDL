@@ -8,9 +8,9 @@ Categories
 
 # Disciplines
 
-- [Branding](https://justadesignlist.com/discipline/branding) (1193) — Identity systems, marks, and brand architecture.
+- [Branding](https://justadesignlist.com/discipline/branding) (1194) — Identity systems, marks, and brand architecture.
 - [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (923) — Print, editorial, and graphic practices in the broadest sense.
-- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (743) — Digital product, art direction for the web, motion-led sites.
+- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (744) — Digital product, art direction for the web, motion-led sites.
 - [Packaging](https://justadesignlist.com/discipline/packaging) (473) — Form, label, and the object that leaves the shelf.
 - [Motion](https://justadesignlist.com/discipline/motion) (235) — Title sequences, loops, and design that moves.
 - [Typography](https://justadesignlist.com/discipline/typography) (197) — Type design, custom lettering, and the specimen as a medium.

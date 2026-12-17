@@ -1,6 +1,6 @@
 ---
-title: "342 design studios in USA: Branding, Graphic Design & more"
-description: "342 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "343 design studios in USA: Branding, Graphic Design & more"
+description: "343 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # USA
 
-342 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+343 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [274 branding design studios in USA](https://justadesignlist.com/country/usa/branding) (274), [183 graphic design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (183), [163 interactive/digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (163), [110 packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (110), [52 motion design studios in USA](https://justadesignlist.com/country/usa/motion) (52), [50 typography design studios in USA](https://justadesignlist.com/country/usa/typography) (50), [34 advertising/campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [30 illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30), [7 industrial design studios in USA](https://justadesignlist.com/country/usa/industrial-design) (7)
+By discipline: [275 branding design studios in USA](https://justadesignlist.com/country/usa/branding) (275), [183 graphic design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (183), [164 interactive/digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (164), [110 packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (110), [52 motion design studios in USA](https://justadesignlist.com/country/usa/motion) (52), [50 typography design studios in USA](https://justadesignlist.com/country/usa/typography) (50), [34 advertising/campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [30 illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30), [7 industrial design studios in USA](https://justadesignlist.com/country/usa/industrial-design) (7)
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
