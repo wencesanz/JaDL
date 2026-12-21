@@ -1,6 +1,6 @@
 ---
-title: "343 design studios in USA: Branding, Graphic Design & more"
-description: "343 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "344 design studios in USA: Branding, Graphic Design & more"
+description: "344 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # USA
 
-343 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+344 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [275 branding design studios in USA](https://justadesignlist.com/country/usa/branding) (275), [183 graphic design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (183), [164 interactive/digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (164), [110 packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (110), [52 motion design studios in USA](https://justadesignlist.com/country/usa/motion) (52), [50 typography design studios in USA](https://justadesignlist.com/country/usa/typography) (50), [34 advertising/campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [30 illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30), [7 industrial design studios in USA](https://justadesignlist.com/country/usa/industrial-design) (7)
+By discipline: [275 branding design studios in USA](https://justadesignlist.com/country/usa/branding) (275), [184 graphic design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (184), [164 interactive/digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (164), [110 packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (110), [52 motion design studios in USA](https://justadesignlist.com/country/usa/motion) (52), [51 typography design studios in USA](https://justadesignlist.com/country/usa/typography) (51), [34 advertising/campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [30 illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30), [7 industrial design studios in USA](https://justadesignlist.com/country/usa/industrial-design) (7)
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -52,6 +52,7 @@ By discipline: [275 branding design studios in USA](https://justadesignlist.com/
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Ben Fehrman-Lee](https://justadesignlist.com/studio/ben-fehrman-lee) — New York, USA
 - [Ben Pieratt](https://justadesignlist.com/studio/ben-pieratt) — USA
+- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA
 - [Berger & Föhr](https://justadesignlist.com/studio/berger-and-fohr) — Boulder, USA
 - [Berliner Benson](https://justadesignlist.com/studio/berliner-benson) — New York, Oxford, USA, England
 - [Bethany Heck](https://justadesignlist.com/studio/bethany-heck) — New York, USA
@@ -213,7 +214,6 @@ By discipline: [275 branding design studios in USA](https://justadesignlist.com/
 - [monopo](https://justadesignlist.com/studio/monopo) — London, Tokyo, Paris, New York, England, Japan, France, USA
 - [MoreSimple](https://justadesignlist.com/studio/moresimple) — Tampa, USA
 - [Mother Design](https://justadesignlist.com/studio/mother-design) — London, New York, England, USA
-- [Mouthwash Studio](https://justadesignlist.com/studio/mouthwash-studio) — Los Angeles, USA
 
 ---
 

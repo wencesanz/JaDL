@@ -1,6 +1,6 @@
 ---
-title: "171 branding design studios in London"
-description: "171 independent branding studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "172 branding design studios in London"
+description: "172 independent branding studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in London
 
-171 independent branding studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
+172 independent branding studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -166,6 +166,7 @@ City · Branding
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 - [Studio Nari](https://justadesignlist.com/studio/studio-nari) — London, England
 - [Studio Rejane Dal Bello](https://justadesignlist.com/studio/studio-rejane-dal-bello) — London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [STUDIO WAN](https://justadesignlist.com/studio/studio-wan) — London, England
 - [Systems Studio](https://justadesignlist.com/studio/systems-studio) — London, England
 - [Takram](https://justadesignlist.com/studio/takram) — Tokyo, New York, London, ShangHai, Japan, USA, England, China

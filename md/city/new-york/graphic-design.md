@@ -1,6 +1,6 @@
 ---
-title: "97 graphic design studios in New York"
-description: "97 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "98 graphic design studios in New York"
+description: "98 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in New York
 
-97 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
+98 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
@@ -24,6 +24,7 @@ City · Graphic Design
 - [BAD Studio](https://justadesignlist.com/studio/bad-studio) — New York, USA
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Ben Fehrman-Lee](https://justadesignlist.com/studio/ben-fehrman-lee) — New York, USA
+- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA
 - [Bethany Heck](https://justadesignlist.com/studio/bethany-heck) — New York, USA
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia

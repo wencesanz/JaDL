@@ -1,6 +1,6 @@
 ---
-title: "183 graphic design studios in USA"
-description: "183 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "184 graphic design studios in USA"
+description: "184 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in USA
 
-183 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+184 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [7D8](https://justadesignlist.com/studio/7d8) — Salt Lake City, USA
@@ -32,6 +32,7 @@ Country · Graphic Design
 - [BAD Studio](https://justadesignlist.com/studio/bad-studio) — New York, USA
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Ben Fehrman-Lee](https://justadesignlist.com/studio/ben-fehrman-lee) — New York, USA
+- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA
 - [Bethany Heck](https://justadesignlist.com/studio/bethany-heck) — New York, USA
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia

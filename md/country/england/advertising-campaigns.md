@@ -1,6 +1,6 @@
 ---
-title: "36 advertising/campaigns design studios in England"
-description: "36 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "38 advertising/campaigns design studios in England"
+description: "38 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in England
 
-36 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+38 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
 - [Airborne Studio](https://justadesignlist.com/studio/airborne-studio) — London, England
@@ -18,6 +18,7 @@ Country · Advertising/Campaigns
 - [Anatomy](https://justadesignlist.com/studio/anatomy) — London, England
 - [Atelier Dyakova](https://justadesignlist.com/studio/atelier-dyakova) — London, England
 - [Believe In](https://justadesignlist.com/studio/believe-in) — Exeter, Mono, England, Canada
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [CRV by Josiah Craven](https://justadesignlist.com/studio/crv-by-josiah-craven) — Manchester, England
 - [FLUORO®](https://justadesignlist.com/studio/fluoro) — London, England
 - [Found](https://justadesignlist.com/studio/found) — London, England
@@ -46,6 +47,7 @@ Country · Advertising/Campaigns
 - [Spy](https://justadesignlist.com/studio/spy) — London, England
 - [STUDIO DIAL](https://justadesignlist.com/studio/studio-dial) — London, England
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [The District](https://justadesignlist.com/studio/the-district) — Cambridge, England
 - [Voodoo Voodoo](https://justadesignlist.com/studio/voodoo-voodoo) — London, England
 

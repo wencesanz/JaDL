@@ -5,8 +5,45 @@
     <link>https://justadesignlist.com/discipline/branding</link>
     <description>New additions to Just a Design List: Branding studios.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/branding.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bodkin</title>
+      <link>https://justadesignlist.com/studio/bodkin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/bodkin</guid>
+      <pubDate>Mon, 21 Dec 2026 12:28:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital · Graphic Design · Packaging · Motion · Illustration · Advertising/Campaigns — Bath, England. https://www.bodkin.studio</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Motion</category>
+      <category>Illustration</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Studio Santo</title>
+      <link>https://justadesignlist.com/studio/studio-santo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-santo</guid>
+      <pubDate>Mon, 21 Dec 2026 12:20:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital · Advertising/Campaigns — London, England. https://www.studio-santo.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Local Remote</title>
+      <link>https://justadesignlist.com/studio/local-remote</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/local-remote</guid>
+      <pubDate>Mon, 21 Dec 2026 12:13:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Packaging — Taipei, Taiwan. https://localremote.co</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Packaging</category>
+    </item>
     <item>
       <title>Zach Lansdale</title>
       <link>https://justadesignlist.com/studio/zach-lansdale</link>
@@ -290,38 +327,6 @@
       <category>Interactive/Digital</category>
       <category>Advertising/Campaigns</category>
       <category>Typography</category>
-    </item>
-    <item>
-      <title>Dum Dum Studio ®</title>
-      <link>https://justadesignlist.com/studio/dum-dum-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/dum-dum-studio</guid>
-      <pubDate>Mon, 16 Nov 2026 18:55:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Typography · Packaging · Interactive/Digital — Monterrey, Mexico. https://dumdum.studio</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Typography</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Oleg Vishnevsky</title>
-      <link>https://justadesignlist.com/studio/oleg-vishnevsky</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/oleg-vishnevsky</guid>
-      <pubDate>Mon, 16 Nov 2026 11:56:00 GMT</pubDate>
-      <description>Interactive/Digital · Branding · Graphic Design — Tbilisi, Georgia. https://lovelyfriendly.com/</description>
-      <category>Interactive/Digital</category>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>adaaap</title>
-      <link>https://justadesignlist.com/studio/adaaap</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/adaaap</guid>
-      <pubDate>Mon, 16 Nov 2026 09:28:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — Bordeaux, France. https://adaaap.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

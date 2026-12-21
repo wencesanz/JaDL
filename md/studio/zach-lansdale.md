@@ -1,12 +1,12 @@
 ---
 title: "Zach Lansdale — Branding, Norwalk, USA · Just a Design List"
-description: "Zach Lansdale: branding and interactive/digital practice based in Norwalk, USA. The only studio from Norwalk, one of 343 from USA on Just a Design List, added in December 2026."
+description: "Zach Lansdale: branding and interactive/digital practice based in Norwalk, USA. The only studio from Norwalk, one of 344 from USA on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/zach-lansdale"
 ---
 
 # Zach Lansdale
 
-Zach Lansdale: branding and interactive/digital practice based in Norwalk, USA. The only studio from Norwalk, one of 343 from USA on Just a Design List, added in December 2026.
+Zach Lansdale: branding and interactive/digital practice based in Norwalk, USA. The only studio from Norwalk, one of 344 from USA on Just a Design List, added in December 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Norwalk

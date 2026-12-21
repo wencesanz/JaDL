@@ -1,6 +1,6 @@
 ---
-title: "97 design studios in the rest of the world: Branding, Graphic Design & more"
-description: "97 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
+title: "98 design studios in the rest of the world: Branding, Graphic Design & more"
+description: "98 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/rest-of-the-world"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of the world
 
-97 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
+98 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [++hellohello](https://justadesignlist.com/studio/hellohello) — Montevideo, Uruguay
@@ -65,6 +65,7 @@ Region
 - [Jaemin Lee](https://justadesignlist.com/studio/jaemin-lee) — Seoul, South Korea
 - [Joonghyun Cho](https://justadesignlist.com/studio/joonghyun-cho) — Seoul, South Korea
 - [Kinoto Studio](https://justadesignlist.com/studio/kinoto-studio) — Buenos Aires, Argentina
+- [Local Remote](https://justadesignlist.com/studio/local-remote) — Taipei, Taiwan
 - [Los Caballos Design Studio](https://justadesignlist.com/studio/los-caballos-design-studio) — Buenos Aires, Argentina
 - [LOTIPA™](https://justadesignlist.com/studio/lotipa) — Sinop, Brazil
 - [Minimalist](https://justadesignlist.com/studio/minimalist) — Seoul, South Korea

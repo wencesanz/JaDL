@@ -5,8 +5,45 @@
     <link>https://justadesignlist.com/discipline/motion</link>
     <description>New additions to Just a Design List: Motion studios.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/motion.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bodkin</title>
+      <link>https://justadesignlist.com/studio/bodkin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/bodkin</guid>
+      <pubDate>Mon, 21 Dec 2026 12:28:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital · Graphic Design · Packaging · Motion · Illustration · Advertising/Campaigns — Bath, England. https://www.bodkin.studio</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Motion</category>
+      <category>Illustration</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Studio Santo</title>
+      <link>https://justadesignlist.com/studio/studio-santo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-santo</guid>
+      <pubDate>Mon, 21 Dec 2026 12:20:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital · Advertising/Campaigns — London, England. https://www.studio-santo.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Local Remote</title>
+      <link>https://justadesignlist.com/studio/local-remote</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/local-remote</guid>
+      <pubDate>Mon, 21 Dec 2026 12:13:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Packaging — Taipei, Taiwan. https://localremote.co</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Packaging</category>
+    </item>
     <item>
       <title>Zajno</title>
       <link>https://justadesignlist.com/studio/zajno</link>
@@ -315,40 +352,6 @@
       <category>Interactive/Digital</category>
       <category>Motion</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>L²</title>
-      <link>https://justadesignlist.com/studio/l2</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/l2</guid>
-      <pubDate>Thu, 01 Oct 2026 07:50:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Motion · Typography — Budapest, Hungary. https://www.l2studio.co/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Motion</category>
-      <category>Typography</category>
-    </item>
-    <item>
-      <title>Studio Coralie Wipf</title>
-      <link>https://justadesignlist.com/studio/studio-coralie-wipf</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-coralie-wipf</guid>
-      <pubDate>Mon, 28 Sep 2026 13:15:00 GMT</pubDate>
-      <description>Graphic Design · Motion · Interactive/Digital · Branding — Zurich, Switzerland. https://www.coraliewipf.ch/</description>
-      <category>Graphic Design</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
-      <category>Branding</category>
-    </item>
-    <item>
-      <title>Studio NMW</title>
-      <link>https://justadesignlist.com/studio/studio-nmw</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-nmw</guid>
-      <pubDate>Tue, 22 Sep 2026 13:25:00 GMT</pubDate>
-      <description>Graphic Design · Branding · Interactive/Digital · Motion — New York, USA. https://nicolemillerwong.com/</description>
-      <category>Graphic Design</category>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Motion</category>
     </item>
   </channel>
 </rss>

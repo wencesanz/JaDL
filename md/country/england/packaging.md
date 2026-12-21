@@ -1,6 +1,6 @@
 ---
-title: "63 packaging design studios in England"
-description: "63 independent packaging studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "64 packaging design studios in England"
+description: "64 independent packaging studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in England
 
-63 independent packaging studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+64 independent packaging studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
@@ -24,6 +24,7 @@ Country · Packaging
 - [Bibliothèque](https://justadesignlist.com/studio/bibliotheque) — London, England
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Chris Chapman](https://justadesignlist.com/studio/chris-chapman) — London, England
 - [Colville-Walker](https://justadesignlist.com/studio/colville-walker) — London, England
 - [Commission](https://justadesignlist.com/studio/commission) — London, England

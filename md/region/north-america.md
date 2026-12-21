@@ -1,6 +1,6 @@
 ---
-title: "356 design studios in North America: Branding, Graphic Design & more"
-description: "356 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "357 design studios in North America: Branding, Graphic Design & more"
+description: "357 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/north-america"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # North America
 
-356 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+357 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China
@@ -51,6 +51,7 @@ Region
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Ben Fehrman-Lee](https://justadesignlist.com/studio/ben-fehrman-lee) — New York, USA
 - [Ben Pieratt](https://justadesignlist.com/studio/ben-pieratt) — USA
+- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA
 - [Berger & Föhr](https://justadesignlist.com/studio/berger-and-fohr) — Boulder, USA
 - [Berliner Benson](https://justadesignlist.com/studio/berliner-benson) — New York, Oxford, USA, England
 - [Bethany Heck](https://justadesignlist.com/studio/bethany-heck) — New York, USA
@@ -211,7 +212,6 @@ Region
 - [Mast](https://justadesignlist.com/studio/mast) — Denver, USA
 - [Matchstic](https://justadesignlist.com/studio/matchstic) — Atlanta, USA
 - [Matey](https://justadesignlist.com/studio/matey) — Birmingham, USA
-- [Matija Gabrilo](https://justadesignlist.com/studio/matija-gabrilo) — Vancouver, Canada
 
 ---
 

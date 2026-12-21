@@ -5,8 +5,16 @@
     <link>https://justadesignlist.com/region/oceania</link>
     <description>New additions to Just a Design List: design studios in Oceania.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:22:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/oceania.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Office of Open Systems</title>
+      <link>https://justadesignlist.com/studio/office-of-open-systems</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/office-of-open-systems</guid>
+      <pubDate>Mon, 21 Dec 2026 12:22:00 GMT</pubDate>
+      <description>Interactive/Digital — Melbourne, Australia. https://www.open-systems.co/</description>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Ortolan</title>
       <link>https://justadesignlist.com/studio/ortolan</link>
@@ -307,17 +315,6 @@
       <category>Branding</category>
       <category>Motion</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>SUB:BIO STUDIOS</title>
-      <link>https://justadesignlist.com/studio/sub-bio-studios</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/sub-bio-studios</guid>
-      <pubDate>Wed, 12 Aug 2026 14:08:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital · Advertising/Campaigns · Motion — Melbourne, Australia. https://sub-bio-studios.com.au/</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Advertising/Campaigns</category>
-      <category>Motion</category>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,6 @@
 ---
-title: "213 branding design studios in England"
-description: "213 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "215 branding design studios in England"
+description: "215 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in England
 
-213 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+215 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -42,6 +42,7 @@ Country · Branding
 - [Bibliothèque](https://justadesignlist.com/studio/bibliotheque) — London, England
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Browns](https://justadesignlist.com/studio/browns) — London, England
 - [Bruno](https://justadesignlist.com/studio/bruno) — Paris, London, France, England
 - [Bulletproof](https://justadesignlist.com/studio/bulletproof) — London, England
@@ -203,6 +204,7 @@ Country · Branding
 - [Studio Miko](https://justadesignlist.com/studio/studio-miko) — Norwich, England
 - [Studio Nari](https://justadesignlist.com/studio/studio-nari) — London, England
 - [Studio Rejane Dal Bello](https://justadesignlist.com/studio/studio-rejane-dal-bello) — London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [Studio Tyrell](https://justadesignlist.com/studio/studio-tyrell) — Brighton, England
 - [STUDIO WAN](https://justadesignlist.com/studio/studio-wan) — London, England
 - [Studio—Don](https://justadesignlist.com/studio/studio-don) — Sevenoaks, England

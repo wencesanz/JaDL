@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1503 design studios and independent designers, A to Z."
+description: "Browse the full index of 1508 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1503 studios and designers
+# All 1508 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -172,6 +172,7 @@ The List
 - [Ben Pieratt](https://justadesignlist.com/studio/ben-pieratt) — USA · Branding
 - [Bendita Gloria](https://justadesignlist.com/studio/bendita-gloria) — Barcelona, Spain · Branding, Graphic Design, Packaging
 - [Benek](https://justadesignlist.com/studio/benek) — Auckland, New Zealand · Interactive/Digital
+- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA · Typography, Graphic Design
 - [Berger & Föhr](https://justadesignlist.com/studio/berger-and-fohr) — Boulder, USA · Branding
 - [Berliner Benson](https://justadesignlist.com/studio/berliner-benson) — New York, USA · Oxford, England · Branding
 - [Bersus](https://justadesignlist.com/studio/bersus) — Bali, Indonesia · Branding, Interactive/Digital
@@ -198,6 +199,7 @@ The List
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, England · Zurich, Switzerland · Branding, Graphic Design, Interactive/Digital, Packaging
 - [Bob Studio](https://justadesignlist.com/studio/bob-studio) — Athens, Greece · Branding, Graphic Design, Interactive/Digital
 - [Boc.Studio](https://justadesignlist.com/studio/boc-studio) — Barcelona, Spain · Branding
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England · Branding, Interactive/Digital, Graphic Design, Packaging, Motion, Illustration, Advertising/Campaigns
 - [Bogdan Ceauescu](https://justadesignlist.com/studio/bogdan-ceauescu) — Romania · Graphic Design
 - [Bold](https://justadesignlist.com/studio/bold) — Stockholm, Sweden · Copenhagen, Denmark · Oslo, Norway · Branding, Motion, Interactive/Digital
 - [Bold Studio](https://justadesignlist.com/studio/bold-studio) — Constance City, Germany · Typography
@@ -738,6 +740,7 @@ The List
 - [LIT Create](https://justadesignlist.com/studio/lit-create) — Berlin, Germany · Branding, Graphic Design, Typography, Illustration, Motion, Interactive/Digital, Packaging, Advertising/Campaigns
 - [Little Troop](https://justadesignlist.com/studio/little-troop) — New York, USA · Branding
 - [Lo Siento](https://justadesignlist.com/studio/lo-siento) — Barcelona, Spain · Graphic Design, Branding, Typography, Packaging
+- [Local Remote](https://justadesignlist.com/studio/local-remote) — Taipei, Taiwan · Branding, Graphic Design, Motion, Packaging
 - [Local Studio](https://justadesignlist.com/studio/local-studio) — Paris, France · Branding, Interactive/Digital
 - [LOCO Studio](https://justadesignlist.com/studio/loco-studio) — Alicante, Spain · Branding, Interactive/Digital
 - [Loïc Altaber](https://justadesignlist.com/studio/loic-altaber) — Paris, France · Graphic Design, Motion, Interactive/Digital
@@ -941,6 +944,7 @@ The List
 - [Odd works](https://justadesignlist.com/studio/odd-works) — Lisbon, Portugal · London, England · Branding, Graphic Design, Motion, Typography
 - [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA · Branding, Graphic Design, Industrial Design
 - [Office of Joe Diver](https://justadesignlist.com/studio/office-of-joe-diver) — London, England · Branding, Interactive/Digital, Advertising/Campaigns
+- [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, Australia · London, England · Interactive/Digital
 - [Office of Overview](https://justadesignlist.com/studio/office-of-overview) — London, England · Branding, Graphic Design
 - [Ofform Studio](https://justadesignlist.com/studio/ofform-studio) — Paris, France · Branding, Graphic Design, Interactive/Digital
 - [OFFSHORE](https://justadesignlist.com/studio/offshore) — Zurich, Switzerland · Graphic Design
@@ -1318,6 +1322,7 @@ The List
 - [Studio Reko](https://justadesignlist.com/studio/studio-reko) — Stockholm, Sweden · Branding, Graphic Design, Interactive/Digital, Motion
 - [Studio Robert Holmkvist](https://justadesignlist.com/studio/studio-robert-holmkvist) — Avesta, Sweden · Branding, Typography, Graphic Design
 - [Studio Rodrigo](https://justadesignlist.com/studio/studio-rodrigo) — New York, USA · Branding, Interactive/Digital
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England · Branding, Graphic Design, Motion, Interactive/Digital, Advertising/Campaigns
 - [Studio Size](https://justadesignlist.com/studio/studio-size) — Zagreb, Croatia · Graphic Design, Motion, Branding, Packaging, Interactive/Digital
 - [Studio Sly](https://justadesignlist.com/studio/studio-sly) — Melbourne, Australia · Branding, Graphic Design, Typography, Packaging
 - [Studio Spass](https://justadesignlist.com/studio/studio-spass) — Rotterdam, The Netherlands · Graphic Design, Branding

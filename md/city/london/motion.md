@@ -1,6 +1,6 @@
 ---
-title: "43 motion design studios in London"
-description: "43 independent motion studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "44 motion design studios in London"
+description: "44 independent motion studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/motion"
 ---
 
@@ -10,7 +10,7 @@ City · Motion
 
 # Motion in London
 
-43 independent motion studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
+44 independent motion studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -52,6 +52,7 @@ City · Motion
 - [STUDIO DIAL](https://justadesignlist.com/studio/studio-dial) — London, England
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 - [Studio Rejane Dal Bello](https://justadesignlist.com/studio/studio-rejane-dal-bello) — London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [THIRD HORIZON Studios®](https://justadesignlist.com/studio/third-horizon-studios) — London, England
 - [TM — TsevdosMcNeil](https://justadesignlist.com/studio/tm-tsevdosmcneil) — London, England
 - [Village Green](https://justadesignlist.com/studio/village-green) — London, England

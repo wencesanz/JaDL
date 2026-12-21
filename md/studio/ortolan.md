@@ -1,12 +1,12 @@
 ---
 title: "Ortolan — Branding, Melbourne, Australia · Just a Design List"
-description: "Ortolan: branding, graphic design and advertising/campaigns practice based in Melbourne, Australia. One of 53 studios from Melbourne on Just a Design List, added in December 2026."
+description: "Ortolan: branding, graphic design and advertising/campaigns practice based in Melbourne, Australia. One of 54 studios from Melbourne on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/ortolan"
 ---
 
 # Ortolan
 
-Ortolan: branding, graphic design and advertising/campaigns practice based in Melbourne, Australia. One of 53 studios from Melbourne on Just a Design List, added in December 2026.
+Ortolan: branding, graphic design and advertising/campaigns practice based in Melbourne, Australia. One of 54 studios from Melbourne on Just a Design List, added in December 2026.
 
 - **Discipline:** Branding, Graphic Design, Advertising/Campaigns, Interactive/Digital, Packaging
 - **City:** Melbourne

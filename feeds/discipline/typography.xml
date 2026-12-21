@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/discipline/typography</link>
     <description>New additions to Just a Design List: Typography studios.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:14:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:15:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/typography.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Benjamin Tuttle</title>
+      <link>https://justadesignlist.com/studio/benjamin-tuttle</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/benjamin-tuttle</guid>
+      <pubDate>Mon, 21 Dec 2026 12:15:00 GMT</pubDate>
+      <description>Typography · Graphic Design — New York, USA. https://www.btuttle.com</description>
+      <category>Typography</category>
+      <category>Graphic Design</category>
+    </item>
     <item>
       <title>Jersey</title>
       <link>https://justadesignlist.com/studio/jersey</link>
@@ -327,17 +336,6 @@
       <category>Illustration</category>
       <category>Typography</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>Pitis e Associati</title>
-      <link>https://justadesignlist.com/studio/pitis-e-associati</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/pitis-e-associati</guid>
-      <pubDate>Mon, 14 Sep 2026 09:55:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Typography — Milan, Italy. https://pitis.eu/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

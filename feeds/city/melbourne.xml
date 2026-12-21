@@ -5,8 +5,16 @@
     <link>https://justadesignlist.com/city/melbourne</link>
     <description>New additions to Just a Design List: design studios in Melbourne.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:22:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/melbourne.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Office of Open Systems</title>
+      <link>https://justadesignlist.com/studio/office-of-open-systems</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/office-of-open-systems</guid>
+      <pubDate>Mon, 21 Dec 2026 12:22:00 GMT</pubDate>
+      <description>Interactive/Digital — Melbourne, Australia. https://www.open-systems.co/</description>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Ortolan</title>
       <link>https://justadesignlist.com/studio/ortolan</link>
@@ -311,16 +319,6 @@
       <pubDate>Fri, 08 May 2026 05:38:00 GMT</pubDate>
       <description>Branding — Melbourne, Australia. https://sidebyside.studio/</description>
       <category>Branding</category>
-    </item>
-    <item>
-      <title>Kallan&amp;Co</title>
-      <link>https://justadesignlist.com/studio/kallanandco</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/kallanandco</guid>
-      <pubDate>Wed, 06 May 2026 08:25:00 GMT</pubDate>
-      <description>Branding · Motion · Interactive/Digital — Helsinki, Finland. https://www.kallan.co/</description>
-      <category>Branding</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

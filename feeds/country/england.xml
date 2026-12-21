@@ -5,8 +5,42 @@
     <link>https://justadesignlist.com/country/england</link>
     <description>New additions to Just a Design List: design studios in England.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:36:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/england.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bodkin</title>
+      <link>https://justadesignlist.com/studio/bodkin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/bodkin</guid>
+      <pubDate>Mon, 21 Dec 2026 12:28:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital · Graphic Design · Packaging · Motion · Illustration · Advertising/Campaigns — Bath, England. https://www.bodkin.studio</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Motion</category>
+      <category>Illustration</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Office of Open Systems</title>
+      <link>https://justadesignlist.com/studio/office-of-open-systems</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/office-of-open-systems</guid>
+      <pubDate>Mon, 21 Dec 2026 12:22:00 GMT</pubDate>
+      <description>Interactive/Digital — Melbourne, Australia. https://www.open-systems.co/</description>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Studio Santo</title>
+      <link>https://justadesignlist.com/studio/studio-santo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-santo</guid>
+      <pubDate>Mon, 21 Dec 2026 12:20:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital · Advertising/Campaigns — London, England. https://www.studio-santo.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Casey Roarty Studio</title>
       <link>https://justadesignlist.com/studio/casey-roarty-studio</link>
@@ -284,38 +318,6 @@
       <description>Graphic Design · Advertising/Campaigns — London, England. https://softpower.global/</description>
       <category>Graphic Design</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Sofia Pusa</title>
-      <link>https://justadesignlist.com/studio/sofia-pusa</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/sofia-pusa</guid>
-      <pubDate>Mon, 21 Sep 2026 15:46:00 GMT</pubDate>
-      <description>Branding · Illustration — London, England. https://www.sofiapusa.com/</description>
-      <category>Branding</category>
-      <category>Illustration</category>
-    </item>
-    <item>
-      <title>Smiling Wolf</title>
-      <link>https://justadesignlist.com/studio/smiling-wolf</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/smiling-wolf</guid>
-      <pubDate>Mon, 21 Sep 2026 11:02:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Advertising/Campaigns · Motion · Illustration — Liverpool, England. https://www.smilingwolf.co.uk/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Advertising/Campaigns</category>
-      <category>Motion</category>
-      <category>Illustration</category>
-    </item>
-    <item>
-      <title>Nomis Creative</title>
-      <link>https://justadesignlist.com/studio/nomis-creative</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/nomis-creative</guid>
-      <pubDate>Fri, 18 Sep 2026 09:59:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — London, England. https://nomiscreative.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

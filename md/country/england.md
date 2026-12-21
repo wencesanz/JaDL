@@ -1,6 +1,6 @@
 ---
-title: "248 design studios in England: Branding, Graphic Design & more"
-description: "248 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "251 design studios in England: Branding, Graphic Design & more"
+description: "251 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # England
 
-248 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+251 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [213 branding design studios in England](https://justadesignlist.com/country/england/branding) (213), [141 graphic design studios in England](https://justadesignlist.com/country/england/graphic-design) (141), [133 interactive/digital design studios in England](https://justadesignlist.com/country/england/interactive-digital) (133), [63 packaging design studios in England](https://justadesignlist.com/country/england/packaging) (63), [50 motion design studios in England](https://justadesignlist.com/country/england/motion) (50), [36 advertising/campaigns design studios in England](https://justadesignlist.com/country/england/advertising-campaigns) (36), [33 typography design studios in England](https://justadesignlist.com/country/england/typography) (33), [18 illustration design studios in England](https://justadesignlist.com/country/england/illustration) (18)
+By discipline: [215 branding design studios in England](https://justadesignlist.com/country/england/branding) (215), [143 graphic design studios in England](https://justadesignlist.com/country/england/graphic-design) (143), [136 interactive/digital design studios in England](https://justadesignlist.com/country/england/interactive-digital) (136), [64 packaging design studios in England](https://justadesignlist.com/country/england/packaging) (64), [52 motion design studios in England](https://justadesignlist.com/country/england/motion) (52), [38 advertising/campaigns design studios in England](https://justadesignlist.com/country/england/advertising-campaigns) (38), [33 typography design studios in England](https://justadesignlist.com/country/england/typography) (33), [19 illustration design studios in England](https://justadesignlist.com/country/england/illustration) (19)
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -49,6 +49,7 @@ By discipline: [213 branding design studios in England](https://justadesignlist.
 - [Big Active](https://justadesignlist.com/studio/big-active) — London, England
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Brad Mead](https://justadesignlist.com/studio/brad-mead) — Norwich, England
 - [Browns](https://justadesignlist.com/studio/browns) — London, England
 - [Bruno](https://justadesignlist.com/studio/bruno) — Paris, London, France, England
@@ -178,6 +179,7 @@ By discipline: [213 branding design studios in England](https://justadesignlist.
 - [North](https://justadesignlist.com/studio/north) — London, England
 - [Odd works](https://justadesignlist.com/studio/odd-works) — Lisbon, London, Portugal, England
 - [Office of Joe Diver](https://justadesignlist.com/studio/office-of-joe-diver) — London, England
+- [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, London, Australia, England
 - [Office of Overview](https://justadesignlist.com/studio/office-of-overview) — London, England
 - [OHMY](https://justadesignlist.com/studio/ohmy) — Leamington Spa, England
 - [Oil Studio](https://justadesignlist.com/studio/oil-studio) — Amsterdam, London, The Netherlands, England
@@ -212,8 +214,6 @@ By discipline: [213 branding design studios in England](https://justadesignlist.
 - [Shaz Madani Studio](https://justadesignlist.com/studio/shaz-madani-studio) — London, England
 - [Shoreditch Design](https://justadesignlist.com/studio/shoreditch-design) — London, Los Angeles, Melbourne, England, USA, Australia
 - [Significant](https://justadesignlist.com/studio/significant) — London, England
-- [Six](https://justadesignlist.com/studio/six) — Leicester, England
-- [Smiling Wolf](https://justadesignlist.com/studio/smiling-wolf) — Liverpool, England
 
 ---
 

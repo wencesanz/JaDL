@@ -1,6 +1,6 @@
 ---
-title: "28 typography design studios in New York"
-description: "28 independent typography studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "29 typography design studios in New York"
+description: "29 independent typography studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/typography"
 ---
 
@@ -10,13 +10,14 @@ City · Typography
 
 # Typography in New York
 
-28 independent typography studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
+29 independent typography studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
 - [Ayaka B. Ito](https://justadesignlist.com/studio/ayaka-b-ito) — New York, Tokyo, USA, Japan
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Ben Fehrman-Lee](https://justadesignlist.com/studio/ben-fehrman-lee) — New York, USA
+- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA
 - [Bethany Heck](https://justadesignlist.com/studio/bethany-heck) — New York, USA
 - [Craig Ward](https://justadesignlist.com/studio/craig-ward) — New York, USA
 - [Domino New York](https://justadesignlist.com/studio/domino-new-york) — New York, USA

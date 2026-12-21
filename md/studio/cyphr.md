@@ -1,12 +1,12 @@
 ---
 title: "Cyphr — Branding, London, England · Just a Design List"
-description: "Cyphr: branding and interactive/digital practice based in London, England. One of 199 studios from London on Just a Design List, added in November 2026."
+description: "Cyphr: branding and interactive/digital practice based in London, England. One of 201 studios from London on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/cyphr"
 ---
 
 # Cyphr
 
-Cyphr: branding and interactive/digital practice based in London, England. One of 199 studios from London on Just a Design List, added in November 2026.
+Cyphr: branding and interactive/digital practice based in London, England. One of 201 studios from London on Just a Design List, added in November 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** London

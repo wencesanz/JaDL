@@ -5,8 +5,22 @@
     <link>https://justadesignlist.com/discipline/illustration</link>
     <description>New additions to Just a Design List: Illustration studios.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 17 Nov 2026 16:11:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/illustration.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bodkin</title>
+      <link>https://justadesignlist.com/studio/bodkin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/bodkin</guid>
+      <pubDate>Mon, 21 Dec 2026 12:28:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital · Graphic Design · Packaging · Motion · Illustration · Advertising/Campaigns — Bath, England. https://www.bodkin.studio</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Motion</category>
+      <category>Illustration</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Peltan-Brosz Studio</title>
       <link>https://justadesignlist.com/studio/peltan-brosz-studio</link>
@@ -350,18 +364,6 @@
       <category>Branding</category>
       <category>Interactive/Digital</category>
       <category>Graphic Design</category>
-      <category>Illustration</category>
-    </item>
-    <item>
-      <title>Hybrid Design</title>
-      <link>https://justadesignlist.com/studio/hybrid-design</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/hybrid-design</guid>
-      <pubDate>Tue, 25 Aug 2026 14:29:00 GMT</pubDate>
-      <description>Graphic Design · Packaging · Branding · Interactive/Digital · Illustration — San Francisco, USA. https://www.hybrid-design.com/</description>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
       <category>Illustration</category>
     </item>
   </channel>

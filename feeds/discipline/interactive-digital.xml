@@ -5,8 +5,42 @@
     <link>https://justadesignlist.com/discipline/interactive-digital</link>
     <description>New additions to Just a Design List: Interactive/Digital studios.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/interactive-digital.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bodkin</title>
+      <link>https://justadesignlist.com/studio/bodkin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/bodkin</guid>
+      <pubDate>Mon, 21 Dec 2026 12:28:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital · Graphic Design · Packaging · Motion · Illustration · Advertising/Campaigns — Bath, England. https://www.bodkin.studio</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Motion</category>
+      <category>Illustration</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Office of Open Systems</title>
+      <link>https://justadesignlist.com/studio/office-of-open-systems</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/office-of-open-systems</guid>
+      <pubDate>Mon, 21 Dec 2026 12:22:00 GMT</pubDate>
+      <description>Interactive/Digital — Melbourne, Australia. https://www.open-systems.co/</description>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Studio Santo</title>
+      <link>https://justadesignlist.com/studio/studio-santo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-santo</guid>
+      <pubDate>Mon, 21 Dec 2026 12:20:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital · Advertising/Campaigns — London, England. https://www.studio-santo.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Zach Lansdale</title>
       <link>https://justadesignlist.com/studio/zach-lansdale</link>
@@ -290,44 +324,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Michael Verze</title>
-      <link>https://justadesignlist.com/studio/michael-verze</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/michael-verze</guid>
-      <pubDate>Fri, 13 Nov 2026 09:46:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Illustration · Motion · Packaging · Interactive/Digital — Sydney, Australia. https://www.micheleverze.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Illustration</category>
-      <category>Motion</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>STUDIO WAN</title>
-      <link>https://justadesignlist.com/studio/studio-wan</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-wan</guid>
-      <pubDate>Fri, 13 Nov 2026 09:43:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Packaging — London, England. https://www.studiowan.uk/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Hispánica</title>
-      <link>https://justadesignlist.com/studio/hispanica</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/hispanica</guid>
-      <pubDate>Fri, 13 Nov 2026 09:07:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Motion · Illustration · Interactive/Digital · Advertising/Campaigns — Mexico City, Mexico. https://www.hispanica.mx/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Motion</category>
-      <category>Illustration</category>
-      <category>Interactive/Digital</category>
-      <category>Advertising/Campaigns</category>
     </item>
   </channel>
 </rss>

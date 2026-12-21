@@ -1,6 +1,6 @@
 ---
 title: "Geography · Just a Design List"
-description: "Where the studios are: 177 countries and 316 cities, on a world map and by region."
+description: "Where the studios are: 178 countries and 316 cities, on a world map and by region."
 url: "https://justadesignlist.com/geography"
 ---
 
@@ -11,20 +11,20 @@ Geography
 ## Regions
 
 - [Iberia](https://justadesignlist.com/region/iberia) (205)
-- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (245)
-- [North America](https://justadesignlist.com/region/north-america) (356)
+- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (247)
+- [North America](https://justadesignlist.com/region/north-america) (357)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
-- [Oceania](https://justadesignlist.com/region/oceania) (96)
+- [Oceania](https://justadesignlist.com/region/oceania) (97)
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (392)
-- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (97)
+- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (98)
 
 ## Countries
 
-- [USA](https://justadesignlist.com/country/usa) (343)
-- [England](https://justadesignlist.com/country/england) (248)
+- [USA](https://justadesignlist.com/country/usa) (344)
+- [England](https://justadesignlist.com/country/england) (251)
 - [Spain](https://justadesignlist.com/country/spain) (203)
 - [Germany](https://justadesignlist.com/country/germany) (100)
-- [Australia](https://justadesignlist.com/country/australia) (94)
+- [Australia](https://justadesignlist.com/country/australia) (95)
 - [France](https://justadesignlist.com/country/france) (88)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)
 - [Canada](https://justadesignlist.com/country/canada) (59)
@@ -69,6 +69,7 @@ Geography
 - [Lithuania](https://justadesignlist.com/country/lithuania) (2)
 - [Peru](https://justadesignlist.com/country/peru) (2)
 - [Slovenia](https://justadesignlist.com/country/slovenia) (2)
+- [Taiwan](https://justadesignlist.com/country/taiwan) (2)
 - [Uruguay](https://justadesignlist.com/country/uruguay) (2)
 - [French Polynesia](https://justadesignlist.com/country/french-polynesia) (1)
 - [Georgia](https://justadesignlist.com/country/georgia) (1)
@@ -81,19 +82,18 @@ Geography
 - [San Marino](https://justadesignlist.com/country/san-marino) (1)
 - [Serbia](https://justadesignlist.com/country/serbia) (1)
 - [Slovakia](https://justadesignlist.com/country/slovakia) (1)
-- [Taiwan](https://justadesignlist.com/country/taiwan) (1)
 - [Venezuela](https://justadesignlist.com/country/venezuela) (1)
 - [Wales](https://justadesignlist.com/country/wales) (1)
 
 ## Cities
 
-- [London](https://justadesignlist.com/city/london) (199)
-- [New York](https://justadesignlist.com/city/new-york) (174)
+- [London](https://justadesignlist.com/city/london) (201)
+- [New York](https://justadesignlist.com/city/new-york) (175)
 - [Barcelona](https://justadesignlist.com/city/barcelona) (95)
 - [Paris](https://justadesignlist.com/city/paris) (75)
 - [Los Angeles](https://justadesignlist.com/city/los-angeles) (59)
+- [Melbourne](https://justadesignlist.com/city/melbourne) (54)
 - [Madrid](https://justadesignlist.com/city/madrid) (53)
-- [Melbourne](https://justadesignlist.com/city/melbourne) (53)
 - [Amsterdam](https://justadesignlist.com/city/amsterdam) (45)
 - [Berlin](https://justadesignlist.com/city/berlin) (45)
 - [Stockholm](https://justadesignlist.com/city/stockholm) (41)

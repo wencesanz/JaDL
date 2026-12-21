@@ -1,6 +1,6 @@
 ---
-title: "1194 branding design studios worldwide, by city and country"
-description: "1194 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "1197 branding design studios worldwide, by city and country"
+description: "1197 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/branding"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Branding
 
-1194 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+1197 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -168,6 +168,7 @@ Discipline
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
 - [Bob Studio](https://justadesignlist.com/studio/bob-studio) — Athens, Greece
 - [Boc.Studio](https://justadesignlist.com/studio/boc-studio) — Barcelona, Spain
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Bold](https://justadesignlist.com/studio/bold) — Stockholm, Copenhagen, Oslo, Sweden, Denmark, Norway
 - [Bolden](https://justadesignlist.com/studio/bolden) — Amsterdam, The Netherlands
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA
@@ -211,7 +212,6 @@ Discipline
 - [Cartlidge Levene](https://justadesignlist.com/studio/cartlidge-levene) — London, England
 - [Casamira](https://justadesignlist.com/studio/casamira) — Barcelona, Spain
 - [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA
-- [Caserne](https://justadesignlist.com/studio/caserne) — Montreal, Canada
 
 ---
 

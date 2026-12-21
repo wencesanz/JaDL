@@ -1,6 +1,6 @@
 ---
-title: "141 graphic design studios in England"
-description: "141 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "143 graphic design studios in England"
+description: "143 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in England
 
-141 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+143 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England
@@ -30,6 +30,7 @@ Country · Graphic Design
 - [Bibliothèque](https://justadesignlist.com/studio/bibliotheque) — London, England
 - [Big Active](https://justadesignlist.com/studio/big-active) — London, England
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Brad Mead](https://justadesignlist.com/studio/brad-mead) — Norwich, England
 - [Browns](https://justadesignlist.com/studio/browns) — London, England
 - [Bureau Antoine Roux](https://justadesignlist.com/studio/bureau-antoine-roux) — Paris, London, England, France
@@ -137,6 +138,7 @@ Country · Graphic Design
 - [Studio Miko](https://justadesignlist.com/studio/studio-miko) — Norwich, England
 - [Studio Nari](https://justadesignlist.com/studio/studio-nari) — London, England
 - [Studio Rejane Dal Bello](https://justadesignlist.com/studio/studio-rejane-dal-bello) — London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [Studio Tyrell](https://justadesignlist.com/studio/studio-tyrell) — Brighton, England
 - [STUDIO WAN](https://justadesignlist.com/studio/studio-wan) — London, England
 - [Studio.Build](https://justadesignlist.com/studio/studio-build) — Leeds, England

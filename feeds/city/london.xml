@@ -5,8 +5,28 @@
     <link>https://justadesignlist.com/city/london</link>
     <description>New additions to Just a Design List: design studios in London.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 22:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:22:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/london.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Office of Open Systems</title>
+      <link>https://justadesignlist.com/studio/office-of-open-systems</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/office-of-open-systems</guid>
+      <pubDate>Mon, 21 Dec 2026 12:22:00 GMT</pubDate>
+      <description>Interactive/Digital — Melbourne, Australia. https://www.open-systems.co/</description>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Studio Santo</title>
+      <link>https://justadesignlist.com/studio/studio-santo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-santo</guid>
+      <pubDate>Mon, 21 Dec 2026 12:20:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital · Advertising/Campaigns — London, England. https://www.studio-santo.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Cyphr</title>
       <link>https://justadesignlist.com/studio/cyphr</link>
@@ -296,26 +316,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>Grebban</title>
-      <link>https://justadesignlist.com/studio/grebban</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/grebban</guid>
-      <pubDate>Thu, 17 Sep 2026 13:28:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital · Graphic Design — Stockholm, Sweden. https://www.grebban.com/</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>B.A.M</title>
-      <link>https://justadesignlist.com/studio/b-a-m</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/b-a-m</guid>
-      <pubDate>Sun, 13 Sep 2026 14:57:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — London, England. https://bamlondon.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

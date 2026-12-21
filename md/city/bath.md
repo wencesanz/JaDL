@@ -1,6 +1,6 @@
 ---
-title: "2 design studios in Bath: Interactive/Digital, Branding & more"
-description: "2 independent design studios in Bath, hand-picked: interactive/digital, branding and graphic design. Each with a link to its website and work."
+title: "3 design studios in Bath: Interactive/Digital, Branding & more"
+description: "3 independent design studios in Bath, hand-picked: interactive/digital, branding and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/bath"
 ---
 
@@ -10,8 +10,9 @@ City
 
 # Bath
 
-2 independent design studios in Bath, hand-picked: interactive/digital, branding and graphic design. Each with a link to its website and work.
+3 independent design studios in Bath, hand-picked: interactive/digital, branding and graphic design. Each with a link to its website and work.
 
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Construct London](https://justadesignlist.com/studio/construct-london) — London, Bath, England
 - [International Magic](https://justadesignlist.com/studio/international-magic) — Bath, Munich, England, Germany
 

@@ -1,6 +1,6 @@
 ---
-title: "133 interactive/digital design studios in England"
-description: "133 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "136 interactive/digital design studios in England"
+description: "136 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in England
 
-133 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+136 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [ACRE](https://justadesignlist.com/studio/acre) — London, England
@@ -34,6 +34,7 @@ Country · Interactive/Digital
 - [Big Active](https://justadesignlist.com/studio/big-active) — London, England
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Bruno](https://justadesignlist.com/studio/bruno) — Paris, London, France, England
 - [Bureau for Visual Affairs](https://justadesignlist.com/studio/bureau-for-visual-affairs) — London, Berlin, England, Germany
 - [Chris Chapman](https://justadesignlist.com/studio/chris-chapman) — London, England
@@ -105,6 +106,7 @@ Country · Interactive/Digital
 - [Nonoia](https://justadesignlist.com/studio/nonoia) — London, England
 - [North](https://justadesignlist.com/studio/north) — London, England
 - [Office of Joe Diver](https://justadesignlist.com/studio/office-of-joe-diver) — London, England
+- [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, London, Australia, England
 - [OHMY](https://justadesignlist.com/studio/ohmy) — Leamington Spa, England
 - [Oil Studio](https://justadesignlist.com/studio/oil-studio) — Amsterdam, London, The Netherlands, England
 - [OPX Studio](https://justadesignlist.com/studio/opx-studio) — London, England
@@ -130,6 +132,7 @@ Country · Interactive/Digital
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 - [Studio Miko](https://justadesignlist.com/studio/studio-miko) — Norwich, England
 - [Studio Rejane Dal Bello](https://justadesignlist.com/studio/studio-rejane-dal-bello) — London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [Studio Tyrell](https://justadesignlist.com/studio/studio-tyrell) — Brighton, England
 - [STUDIO WAN](https://justadesignlist.com/studio/studio-wan) — London, England
 - [Studio—Don](https://justadesignlist.com/studio/studio-don) — Sevenoaks, England

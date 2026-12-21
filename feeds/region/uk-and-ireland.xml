@@ -5,8 +5,34 @@
     <link>https://justadesignlist.com/region/uk-and-ireland</link>
     <description>New additions to Just a Design List: design studios in UK &amp; Ireland.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:36:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/uk-and-ireland.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bodkin</title>
+      <link>https://justadesignlist.com/studio/bodkin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/bodkin</guid>
+      <pubDate>Mon, 21 Dec 2026 12:28:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital · Graphic Design · Packaging · Motion · Illustration · Advertising/Campaigns — Bath, England. https://www.bodkin.studio</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Motion</category>
+      <category>Illustration</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Studio Santo</title>
+      <link>https://justadesignlist.com/studio/studio-santo</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-santo</guid>
+      <pubDate>Mon, 21 Dec 2026 12:20:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital · Advertising/Campaigns — London, England. https://www.studio-santo.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Casey Roarty Studio</title>
       <link>https://justadesignlist.com/studio/casey-roarty-studio</link>
@@ -295,30 +321,6 @@
       <category>Interactive/Digital</category>
       <category>Advertising/Campaigns</category>
       <category>Motion</category>
-      <category>Illustration</category>
-    </item>
-    <item>
-      <title>Nomis Creative</title>
-      <link>https://justadesignlist.com/studio/nomis-creative</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/nomis-creative</guid>
-      <pubDate>Fri, 18 Sep 2026 09:59:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — London, England. https://nomiscreative.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>NB</title>
-      <link>https://justadesignlist.com/studio/nb</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/nb</guid>
-      <pubDate>Fri, 18 Sep 2026 09:24:00 GMT</pubDate>
-      <description>Graphic Design · Branding · Packaging · Advertising/Campaigns · Motion · Interactive/Digital · Illustration — London, England. https://nbstudio.co.uk/</description>
-      <category>Graphic Design</category>
-      <category>Branding</category>
-      <category>Packaging</category>
-      <category>Advertising/Campaigns</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
       <category>Illustration</category>
     </item>
   </channel>

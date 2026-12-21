@@ -1,6 +1,6 @@
 ---
-title: "473 packaging design studios worldwide, by city and country"
-description: "473 independent packaging studios and designers from 47 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "475 packaging design studios worldwide, by city and country"
+description: "475 independent packaging studios and designers from 48 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/packaging"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Packaging
 
-473 independent packaging studios and designers from 47 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+475 independent packaging studios and designers from 48 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -76,6 +76,7 @@ Discipline
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [Blow](https://justadesignlist.com/studio/blow) — Hong Kong, China
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA
 - [Bonita](https://justadesignlist.com/studio/bonita) — Pamplona, Spain
 - [Boris Gautier](https://justadesignlist.com/studio/boris-gautier) — Paris, France
@@ -211,7 +212,6 @@ Discipline
 - [Indego design](https://justadesignlist.com/studio/indego-design) — Macau, China
 - [Infinito](https://justadesignlist.com/studio/infinito) — Lima, Madrid, Stockholm, Peru, Spain, Sweden
 - [Ingrid Picanyol Studio](https://justadesignlist.com/studio/ingrid-picanyol-studio) — Barcelona, Spain
-- [Inhouse](https://justadesignlist.com/studio/inhouse) — Auckland, New Zealand
 
 ---
 

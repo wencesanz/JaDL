@@ -1,6 +1,6 @@
 ---
-title: "52 interactive/digital design studios in Australia"
-description: "52 independent interactive/digital studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "53 interactive/digital design studios in Australia"
+description: "53 independent interactive/digital studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/australia/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Australia
 
-52 independent interactive/digital studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work.
+53 independent interactive/digital studios in Australia, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
@@ -37,6 +37,7 @@ Country · Interactive/Digital
 - [Monolog](https://justadesignlist.com/studio/monolog) — Hanoi, Melbourne, Vietnam, Australia
 - [Never Sit Still](https://justadesignlist.com/studio/never-sit-still) — Sydney, Australia
 - [New Association](https://justadesignlist.com/studio/new-association) — Melbourne, Australia
+- [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, London, Australia, England
 - [OIlver Grace](https://justadesignlist.com/studio/oilver-grace) — Melbourne, Australia
 - [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [Parallax Design](https://justadesignlist.com/studio/parallax-design) — Adelaide, Australia

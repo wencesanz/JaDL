@@ -1,6 +1,6 @@
 ---
-title: "110 interactive/digital design studios in London"
-description: "110 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "112 interactive/digital design studios in London"
+description: "112 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in London
 
-110 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
+112 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [ACRE](https://justadesignlist.com/studio/acre) — London, England
@@ -91,6 +91,7 @@ City · Interactive/Digital
 - [Nonoia](https://justadesignlist.com/studio/nonoia) — London, England
 - [North](https://justadesignlist.com/studio/north) — London, England
 - [Office of Joe Diver](https://justadesignlist.com/studio/office-of-joe-diver) — London, England
+- [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, London, Australia, England
 - [Oil Studio](https://justadesignlist.com/studio/oil-studio) — Amsterdam, London, The Netherlands, England
 - [OPX Studio](https://justadesignlist.com/studio/opx-studio) — London, England
 - [Output](https://justadesignlist.com/studio/output) — London, England
@@ -111,6 +112,7 @@ City · Interactive/Digital
 - [Studio FAX](https://justadesignlist.com/studio/studio-fax) — London, England
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 - [Studio Rejane Dal Bello](https://justadesignlist.com/studio/studio-rejane-dal-bello) — London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [STUDIO WAN](https://justadesignlist.com/studio/studio-wan) — London, England
 - [Systems Studio](https://justadesignlist.com/studio/systems-studio) — London, England
 - [Takram](https://justadesignlist.com/studio/takram) — Tokyo, New York, London, ShangHai, Japan, USA, England, China

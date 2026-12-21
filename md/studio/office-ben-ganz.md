@@ -1,12 +1,12 @@
 ---
 title: "Office Ben Ganz — Branding, New York, USA · Just a Design List"
-description: "Office Ben Ganz: branding, graphic design and industrial design practice based in New York, USA. One of 174 studios from New York on Just a Design List, added in November 2026."
+description: "Office Ben Ganz: branding, graphic design and industrial design practice based in New York, USA. One of 175 studios from New York on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/office-ben-ganz"
 ---
 
 # Office Ben Ganz
 
-Office Ben Ganz: branding, graphic design and industrial design practice based in New York, USA. One of 174 studios from New York on Just a Design List, added in November 2026.
+Office Ben Ganz: branding, graphic design and industrial design practice based in New York, USA. One of 175 studios from New York on Just a Design List, added in November 2026.
 
 - **Discipline:** Branding, Graphic Design, Industrial Design
 - **City:** New York

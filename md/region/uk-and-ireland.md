@@ -1,6 +1,6 @@
 ---
-title: "245 design studios in the UK & Ireland: Branding, Graphic Design & more"
-description: "245 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "247 design studios in the UK & Ireland: Branding, Graphic Design & more"
+description: "247 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/uk-and-ireland"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # UK & Ireland
 
-245 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+247 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -45,6 +45,7 @@ Region
 - [Big Active](https://justadesignlist.com/studio/big-active) — London, England
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Brad Mead](https://justadesignlist.com/studio/brad-mead) — Norwich, England
 - [Browns](https://justadesignlist.com/studio/browns) — London, England
 - [Bulletproof](https://justadesignlist.com/studio/bulletproof) — London, England
@@ -211,7 +212,6 @@ Region
 - [Sofia Pusa](https://justadesignlist.com/studio/sofia-pusa) — London, Helsinki, England, Finland
 - [Soft Power](https://justadesignlist.com/studio/soft-power) — London, England
 - [Something](https://justadesignlist.com/studio/something) — London, New South Wales, England, Australia
-- [Sophie O’Connor](https://justadesignlist.com/studio/sophie-o-connor) — Manchester, England
 
 ---
 

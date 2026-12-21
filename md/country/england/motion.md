@@ -1,6 +1,6 @@
 ---
-title: "50 motion design studios in England"
-description: "50 independent motion studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "52 motion design studios in England"
+description: "52 independent motion studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in England
 
-50 independent motion studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+52 independent motion studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -19,6 +19,7 @@ Country · Motion
 - [Alphabetical](https://justadesignlist.com/studio/alphabetical) — London, England
 - [Atelier Dyakova](https://justadesignlist.com/studio/atelier-dyakova) — London, England
 - [BD85BD85](https://justadesignlist.com/studio/bd85bd85) — Hong Kong, London, China, England
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [BUCK](https://justadesignlist.com/studio/buck) — Los Angeles, New York, London, Amsterdam, Sydney, USA, England, The Netherlands, Australia
 - [Commplicated.Design](https://justadesignlist.com/studio/commplicated-design) — Copenhagen, London, Denmark, England
 - [Confederation Studio](https://justadesignlist.com/studio/confederation-studio) — London, England
@@ -59,6 +60,7 @@ Country · Motion
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 - [Studio Miko](https://justadesignlist.com/studio/studio-miko) — Norwich, England
 - [Studio Rejane Dal Bello](https://justadesignlist.com/studio/studio-rejane-dal-bello) — London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [THIRD HORIZON Studios®](https://justadesignlist.com/studio/third-horizon-studios) — London, England
 - [TM — TsevdosMcNeil](https://justadesignlist.com/studio/tm-tsevdosmcneil) — London, England
 - [Village Green](https://justadesignlist.com/studio/village-green) — London, England

@@ -1,6 +1,6 @@
 ---
-title: "113 graphic design studios in London"
-description: "113 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "114 graphic design studios in London"
+description: "114 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in London
 
-113 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
+114 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England
@@ -113,6 +113,7 @@ City · Graphic Design
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 - [Studio Nari](https://justadesignlist.com/studio/studio-nari) — London, England
 - [Studio Rejane Dal Bello](https://justadesignlist.com/studio/studio-rejane-dal-bello) — London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [STUDIO WAN](https://justadesignlist.com/studio/studio-wan) — London, England
 - [THIRD HORIZON Studios®](https://justadesignlist.com/studio/third-horizon-studios) — London, England
 - [TM — TsevdosMcNeil](https://justadesignlist.com/studio/tm-tsevdosmcneil) — London, England

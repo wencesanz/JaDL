@@ -1,8 +1,7 @@
 ---
-title: "1 design studio in Taiwan: Branding, Graphic Design & more"
-description: "1 independent design studio in Taiwan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "2 design studios in Taiwan: Branding, Graphic Design & more"
+description: "2 independent design studios in Taiwan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/taiwan"
-robots: "noindex"
 ---
 
 [All countries](https://justadesignlist.com/countries)
@@ -11,9 +10,10 @@ Country
 
 # Taiwan
 
-1 independent design studio in Taiwan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+2 independent design studios in Taiwan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [Bito](https://justadesignlist.com/studio/bito) — Taipei, Taiwan
+- [Local Remote](https://justadesignlist.com/studio/local-remote) — Taipei, Taiwan
 
 ---
 

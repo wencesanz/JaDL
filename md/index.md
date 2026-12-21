@@ -1,10 +1,10 @@
 ---
 title: "Just a Design List — A curated directory of design practices"
-description: "A slow, curated index of design studios and independent designers. 1503 entries across 177 countries."
+description: "A slow, curated index of design studios and independent designers. 1508 entries across 178 countries."
 url: "https://justadesignlist.com/"
 ---
 
-# 1503 design studios and independent designers, collected without ranking.
+# 1508 design studios and independent designers, collected without ranking.
 
 A working index of studios and independent designers whose practice the editor finds worth returning to. Entries are collected slowly, without ranking, and each is kept short on purpose — a pointer, not a review. Navigate by discipline, geography, or simply read it as a list.
 
@@ -12,6 +12,11 @@ A working index of studios and independent designers whose practice the editor f
 
 ## Recent additions
 
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
+- [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, Australia · London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
+- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA
+- [Local Remote](https://justadesignlist.com/studio/local-remote) — Taipei, Taiwan
 - [Zach Lansdale](https://justadesignlist.com/studio/zach-lansdale) — Norwalk, USA
 - [Animal](https://justadesignlist.com/studio/animal) — San Francisco, USA
 - [Zajno](https://justadesignlist.com/studio/zajno) — Los Angeles, USA
@@ -27,41 +32,36 @@ A working index of studios and independent designers whose practice the editor f
 - [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA
 - [Heim+Viladrich](https://justadesignlist.com/studio/heim-viladrich) — Fabrègues, France
 - [Folder](https://justadesignlist.com/studio/folder) — Los Angeles, USA
-- [Studio Erimus](https://justadesignlist.com/studio/studio-erimus) — Bordeaux, France
-- [Studio Klass](https://justadesignlist.com/studio/studio-klass) — Milan, Italy
-- [Patrick Johnson](https://justadesignlist.com/studio/patrick-johnson) — New Orleans, USA
-- [Formeta Design](https://justadesignlist.com/studio/formeta-design) — Istanbul, Turkey
-- [Jeremy Matthews design](https://justadesignlist.com/studio/jeremy-matthews-design) — Sydney, Australia
 
 ## By discipline
 
-- [Branding](https://justadesignlist.com/discipline/branding) (1194)
-- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (923)
-- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (744)
-- [Packaging](https://justadesignlist.com/discipline/packaging) (473)
-- [Motion](https://justadesignlist.com/discipline/motion) (235)
-- [Typography](https://justadesignlist.com/discipline/typography) (197)
-- [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (144)
-- [Illustration](https://justadesignlist.com/discipline/illustration) (115)
+- [Branding](https://justadesignlist.com/discipline/branding) (1197)
+- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (927)
+- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (747)
+- [Packaging](https://justadesignlist.com/discipline/packaging) (475)
+- [Motion](https://justadesignlist.com/discipline/motion) (238)
+- [Typography](https://justadesignlist.com/discipline/typography) (198)
+- [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (146)
+- [Illustration](https://justadesignlist.com/discipline/illustration) (116)
 - [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (20)
 
 ## By region
 
 - [Iberia](https://justadesignlist.com/region/iberia) (205)
-- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (245)
-- [North America](https://justadesignlist.com/region/north-america) (356)
+- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (247)
+- [North America](https://justadesignlist.com/region/north-america) (357)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
-- [Oceania](https://justadesignlist.com/region/oceania) (96)
+- [Oceania](https://justadesignlist.com/region/oceania) (97)
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (392)
-- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (97)
+- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (98)
 
 ## Most represented countries
 
-- [USA](https://justadesignlist.com/country/usa) (343)
-- [England](https://justadesignlist.com/country/england) (248)
+- [USA](https://justadesignlist.com/country/usa) (344)
+- [England](https://justadesignlist.com/country/england) (251)
 - [Spain](https://justadesignlist.com/country/spain) (203)
 - [Germany](https://justadesignlist.com/country/germany) (100)
-- [Australia](https://justadesignlist.com/country/australia) (94)
+- [Australia](https://justadesignlist.com/country/australia) (95)
 - [France](https://justadesignlist.com/country/france) (88)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)
 - [Canada](https://justadesignlist.com/country/canada) (59)

@@ -5,8 +5,62 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:41:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:35:31 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bodkin</title>
+      <link>https://www.bodkin.studio</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/bodkin</guid>
+      <pubDate>Mon, 21 Dec 2026 12:28:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital · Graphic Design · Packaging · Motion · Illustration · Advertising/Campaigns — Bath, England.</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Motion</category>
+      <category>Illustration</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Office of Open Systems</title>
+      <link>https://www.open-systems.co/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/office-of-open-systems</guid>
+      <pubDate>Mon, 21 Dec 2026 12:22:00 GMT</pubDate>
+      <description>Interactive/Digital — Melbourne, London, Australia, England.</description>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Studio Santo</title>
+      <link>https://www.studio-santo.com/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/studio-santo</guid>
+      <pubDate>Mon, 21 Dec 2026 12:20:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital · Advertising/Campaigns — London, England.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Benjamin Tuttle</title>
+      <link>https://www.btuttle.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/benjamin-tuttle</guid>
+      <pubDate>Mon, 21 Dec 2026 12:15:00 GMT</pubDate>
+      <description>Typography · Graphic Design — New York, USA.</description>
+      <category>Typography</category>
+      <category>Graphic Design</category>
+    </item>
+    <item>
+      <title>Local Remote</title>
+      <link>https://localremote.co</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/local-remote</guid>
+      <pubDate>Mon, 21 Dec 2026 12:13:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Packaging — Taipei, Taiwan.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Packaging</category>
+    </item>
     <item>
       <title>Zach Lansdale</title>
       <link>https://zachlansdale.me/</link>
@@ -246,55 +300,6 @@
       <category>Graphic Design</category>
       <category>Packaging</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>TERMS</title>
-      <link>https://www.terms.world</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/terms</guid>
-      <pubDate>Sat, 21 Nov 2026 10:21:00 GMT</pubDate>
-      <description>Industrial Design — Melbourne, Australia.</description>
-      <category>Industrial Design</category>
-    </item>
-    <item>
-      <title>LOCO Studio</title>
-      <link>https://loco.studio</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/loco-studio</guid>
-      <pubDate>Fri, 20 Nov 2026 14:37:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital — Alicante, Spain.</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Massive</title>
-      <link>https://www.massive.work/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/massive</guid>
-      <pubDate>Fri, 20 Nov 2026 14:09:00 GMT</pubDate>
-      <description>Branding · Advertising/Campaigns · Motion — Los Angeles, USA.</description>
-      <category>Branding</category>
-      <category>Advertising/Campaigns</category>
-      <category>Motion</category>
-    </item>
-    <item>
-      <title>Tom Mussak</title>
-      <link>https://tommu.services/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/tom-mussak</guid>
-      <pubDate>Fri, 20 Nov 2026 09:34:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — England.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Pifarré–Vallejo Studio</title>
-      <link>https://www.pifarrevallejo.com/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/pifarre-vallejo-studio</guid>
-      <pubDate>Thu, 19 Nov 2026 10:52:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Interactive/Digital · Typography — Barcelona, Spain.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

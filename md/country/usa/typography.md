@@ -1,6 +1,6 @@
 ---
-title: "50 typography design studios in USA"
-description: "50 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "51 typography design studios in USA"
+description: "51 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/typography"
 ---
 
@@ -10,7 +10,7 @@ Country · Typography
 
 # Typography in USA
 
-50 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+51 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA
@@ -18,6 +18,7 @@ Country · Typography
 - [Ayaka B. Ito](https://justadesignlist.com/studio/ayaka-b-ito) — New York, Tokyo, USA, Japan
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Ben Fehrman-Lee](https://justadesignlist.com/studio/ben-fehrman-lee) — New York, USA
+- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA
 - [Bethany Heck](https://justadesignlist.com/studio/bethany-heck) — New York, USA
 - [Christopher A. Ritter](https://justadesignlist.com/studio/christopher-a-ritter) — Covington, USA
 - [Cina Associates](https://justadesignlist.com/studio/cina-associates) — Minneapolis, USA

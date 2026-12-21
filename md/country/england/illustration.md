@@ -1,6 +1,6 @@
 ---
-title: "18 illustration design studios in England"
-description: "18 independent illustration studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "19 illustration design studios in England"
+description: "19 independent illustration studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/illustration"
 ---
 
@@ -10,9 +10,10 @@ Country · Illustration
 
 # Illustration in England
 
-18 independent illustration studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+19 independent illustration studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Believe In](https://justadesignlist.com/studio/believe-in) — Exeter, Mono, England, Canada
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Crown Creative](https://justadesignlist.com/studio/crown-creative) — New York, London, Belfast, USA, England, Northern Ireland
 - [Duzi Studio](https://justadesignlist.com/studio/duzi-studio) — London, England
 - [Emma Dragovic](https://justadesignlist.com/studio/emma-dragovic) — London, England

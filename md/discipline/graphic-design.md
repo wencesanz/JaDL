@@ -1,6 +1,6 @@
 ---
-title: "923 graphic design studios worldwide, by city and country"
-description: "923 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "927 graphic design studios worldwide, by city and country"
+description: "927 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Graphic Design
 
-923 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+927 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
@@ -111,6 +111,7 @@ Discipline
 - [Ben K. Wallace](https://justadesignlist.com/studio/ben-k-wallace) — Oslo, Norway
 - [Ben Longden](https://justadesignlist.com/studio/ben-longden) — London, England
 - [Bendita Gloria](https://justadesignlist.com/studio/bendita-gloria) — Barcelona, Spain
+- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA
 - [Bethany Heck](https://justadesignlist.com/studio/bethany-heck) — New York, USA
 - [Beton](https://justadesignlist.com/studio/beton) — Zagreb, Croatia
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
@@ -124,6 +125,7 @@ Discipline
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
 - [Bob Studio](https://justadesignlist.com/studio/bob-studio) — Athens, Greece
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Bogdan Ceauescu](https://justadesignlist.com/studio/bogdan-ceauescu) — Romania
 - [Bonita](https://justadesignlist.com/studio/bonita) — Pamplona, Spain
 - [BonTemps](https://justadesignlist.com/studio/bontemps) — Mexico City, Mexico
@@ -210,8 +212,6 @@ Discipline
 - [Crowd.Digital](https://justadesignlist.com/studio/crowd-digital) — Barcelona, Spain
 - [Crown Creative](https://justadesignlist.com/studio/crown-creative) — New York, London, Belfast, USA, England, Northern Ireland
 - [CRV by Josiah Craven](https://justadesignlist.com/studio/crv-by-josiah-craven) — Manchester, England
-- [Crystal Zapata](https://justadesignlist.com/studio/crystal-zapata) — Chicago, USA
-- [Cuchillo©](https://justadesignlist.com/studio/cuchillo) — Bilbao, Spain
 
 ---
 

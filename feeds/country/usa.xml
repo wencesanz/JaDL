@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/country/usa</link>
     <description>New additions to Just a Design List: design studios in USA.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:15:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/usa.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Benjamin Tuttle</title>
+      <link>https://justadesignlist.com/studio/benjamin-tuttle</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/benjamin-tuttle</guid>
+      <pubDate>Mon, 21 Dec 2026 12:15:00 GMT</pubDate>
+      <description>Typography · Graphic Design — New York, USA. https://www.btuttle.com</description>
+      <category>Typography</category>
+      <category>Graphic Design</category>
+    </item>
     <item>
       <title>Zach Lansdale</title>
       <link>https://justadesignlist.com/studio/zach-lansdale</link>
@@ -301,16 +310,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Feel For</title>
-      <link>https://justadesignlist.com/studio/feel-for</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/feel-for</guid>
-      <pubDate>Fri, 02 Oct 2026 20:56:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging — San Diego, USA. https://www.feelfor.co/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
       <category>Packaging</category>
     </item>
   </channel>

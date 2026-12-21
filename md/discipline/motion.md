@@ -1,6 +1,6 @@
 ---
-title: "235 motion design studios worldwide, by city and country"
-description: "235 independent motion studios and designers from 42 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "238 motion design studios worldwide, by city and country"
+description: "238 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/motion"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Motion
 
-235 independent motion studios and designers from 42 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+238 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -45,6 +45,7 @@ Discipline
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
 - [Bilal Sebei](https://justadesignlist.com/studio/bilal-sebei) — Lausanne, Switzerland
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Bold](https://justadesignlist.com/studio/bold) — Stockholm, Copenhagen, Oslo, Sweden, Denmark, Norway
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA
 - [BonTemps](https://justadesignlist.com/studio/bontemps) — Mexico City, Mexico
@@ -119,6 +120,7 @@ Discipline
 - [Laundry](https://justadesignlist.com/studio/laundry) — Los Angeles, San Francisco, New York, USA
 - [Le Séisme](https://justadesignlist.com/studio/le-seisme) — Montreal, Canada
 - [LIT Create](https://justadesignlist.com/studio/lit-create) — Berlin, Germany
+- [Local Remote](https://justadesignlist.com/studio/local-remote) — Taipei, Taiwan
 - [Loïc Altaber](https://justadesignlist.com/studio/loic-altaber) — Paris, France
 - [Lome Studio](https://justadesignlist.com/studio/lome-studio) — Paris, France
 - [Los York](https://justadesignlist.com/studio/los-york) — Los Angeles, USA
@@ -210,8 +212,6 @@ Discipline
 - [Studio Indice](https://justadesignlist.com/studio/studio-indice) — Paris, France
 - [Studio JAM](https://justadesignlist.com/studio/studio-jam) — San Marino, San Marino
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
-- [studio marcus kraft](https://justadesignlist.com/studio/studio-marcus-kraft) — Zurich, Switzerland
-- [Studio Miko](https://justadesignlist.com/studio/studio-miko) — Norwich, England
 
 ---
 

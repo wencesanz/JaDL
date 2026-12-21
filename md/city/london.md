@@ -1,6 +1,6 @@
 ---
-title: "199 design studios in London: Branding, Graphic Design & more"
-description: "199 independent design studios in London, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "201 design studios in London: Branding, Graphic Design & more"
+description: "201 independent design studios in London, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # London
 
-199 independent design studios in London, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+201 independent design studios in London, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [171 branding design studios in London](https://justadesignlist.com/city/london/branding) (171), [113 graphic design studios in London](https://justadesignlist.com/city/london/graphic-design) (113), [110 interactive/digital design studios in London](https://justadesignlist.com/city/london/interactive-digital) (110), [51 packaging design studios in London](https://justadesignlist.com/city/london/packaging) (51), [43 motion design studios in London](https://justadesignlist.com/city/london/motion) (43), [29 advertising/campaigns design studios in London](https://justadesignlist.com/city/london/advertising-campaigns) (29), [27 typography design studios in London](https://justadesignlist.com/city/london/typography) (27), [14 illustration design studios in London](https://justadesignlist.com/city/london/illustration) (14)
+By discipline: [172 branding design studios in London](https://justadesignlist.com/city/london/branding) (172), [114 graphic design studios in London](https://justadesignlist.com/city/london/graphic-design) (114), [112 interactive/digital design studios in London](https://justadesignlist.com/city/london/interactive-digital) (112), [51 packaging design studios in London](https://justadesignlist.com/city/london/packaging) (51), [44 motion design studios in London](https://justadesignlist.com/city/london/motion) (44), [30 advertising/campaigns design studios in London](https://justadesignlist.com/city/london/advertising-campaigns) (30), [27 typography design studios in London](https://justadesignlist.com/city/london/typography) (27), [14 illustration design studios in London](https://justadesignlist.com/city/london/illustration) (14)
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -146,6 +146,7 @@ By discipline: [171 branding design studios in London](https://justadesignlist.c
 - [North](https://justadesignlist.com/studio/north) — London, England
 - [Odd works](https://justadesignlist.com/studio/odd-works) — Lisbon, London, Portugal, England
 - [Office of Joe Diver](https://justadesignlist.com/studio/office-of-joe-diver) — London, England
+- [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, London, Australia, England
 - [Office of Overview](https://justadesignlist.com/studio/office-of-overview) — London, England
 - [Oil Studio](https://justadesignlist.com/studio/oil-studio) — Amsterdam, London, The Netherlands, England
 - [OK-RM](https://justadesignlist.com/studio/ok-rm) — London, England
@@ -195,6 +196,7 @@ By discipline: [171 branding design studios in London](https://justadesignlist.c
 - [Studio Matter](https://justadesignlist.com/studio/studio-matter) — London, England
 - [Studio Nari](https://justadesignlist.com/studio/studio-nari) — London, England
 - [Studio Rejane Dal Bello](https://justadesignlist.com/studio/studio-rejane-dal-bello) — London, England
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [STUDIO WAN](https://justadesignlist.com/studio/studio-wan) — London, England
 - [Systems Studio](https://justadesignlist.com/studio/systems-studio) — London, England
 - [Takram](https://justadesignlist.com/studio/takram) — Tokyo, New York, London, ShangHai, Japan, USA, England, China
@@ -212,7 +214,6 @@ By discipline: [171 branding design studios in London](https://justadesignlist.c
 - [William Lyall](https://justadesignlist.com/studio/william-lyall) — London, Marseille, England, France
 - [Yarza Twins](https://justadesignlist.com/studio/yarza-twins) — London, Paris, Madrid, England, France, Spain
 - [Yuriy Starikov](https://justadesignlist.com/studio/yuriy-starikov) — London, England
-- [Zak Group](https://justadesignlist.com/studio/zak-group) — London, England
 
 ---
 

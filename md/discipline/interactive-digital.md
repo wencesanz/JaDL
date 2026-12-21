@@ -1,6 +1,6 @@
 ---
-title: "744 interactive/digital design studios worldwide, by city and country"
-description: "744 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "747 interactive/digital design studios worldwide, by city and country"
+description: "747 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Interactive/Digital
 
-744 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+747 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -108,6 +108,7 @@ Discipline
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
 - [Bob Studio](https://justadesignlist.com/studio/bob-studio) — Athens, Greece
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Bold](https://justadesignlist.com/studio/bold) — Stockholm, Copenhagen, Oslo, Sweden, Denmark, Norway
 - [Bolden](https://justadesignlist.com/studio/bolden) — Amsterdam, The Netherlands
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA
@@ -211,7 +212,6 @@ Discipline
 - [Erretres](https://justadesignlist.com/studio/erretres) — Madrid, Brussels, Spain, Belgium
 - [Esiete](https://justadesignlist.com/studio/esiete) — Barcelona, Spain
 - [Essen](https://justadesignlist.com/studio/essen) — Amsterdam, New York, San Francisco, Stockholm, The Netherlands, USA, Sweden
-- [Essentis](https://justadesignlist.com/studio/essentis) — Porto Alegre, Brazil
 
 ---
 

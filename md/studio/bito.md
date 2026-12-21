@@ -1,12 +1,12 @@
 ---
 title: "Bito — Branding, Taipei, Taiwan · Just a Design List"
-description: "Bito: branding, graphic design and interactive/digital practice based in Taipei, Taiwan. On Just a Design List, added in September 2026."
+description: "Bito: branding, graphic design and interactive/digital practice based in Taipei, Taiwan. One of 2 studios from Taipei on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/bito"
 ---
 
 # Bito
 
-Bito: branding, graphic design and interactive/digital practice based in Taipei, Taiwan. On Just a Design List, added in September 2026.
+Bito: branding, graphic design and interactive/digital practice based in Taipei, Taiwan. One of 2 studios from Taipei on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Taipei
@@ -18,6 +18,10 @@ Bito: branding, graphic design and interactive/digital practice based in Taipei,
 - [Taipei](https://justadesignlist.com/city/taipei)
 - [Taiwan](https://justadesignlist.com/country/taiwan)
 - [Rest of the world](https://justadesignlist.com/region/rest-of-the-world)
+
+## More from Taipei
+
+- [Local Remote](https://justadesignlist.com/studio/local-remote)
 
 ---
 

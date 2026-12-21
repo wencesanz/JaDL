@@ -1,12 +1,12 @@
 ---
 title: "Amanda Guo — Branding, New York, USA · Just a Design List"
-description: "Amanda Guo: branding, graphic design and typography practice based in New York, USA. One of 174 studios from New York on Just a Design List, added in November 2026."
+description: "Amanda Guo: branding, graphic design and typography practice based in New York, USA. One of 175 studios from New York on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/amanda-guo"
 ---
 
 # Amanda Guo
 
-Amanda Guo: branding, graphic design and typography practice based in New York, USA. One of 174 studios from New York on Just a Design List, added in November 2026.
+Amanda Guo: branding, graphic design and typography practice based in New York, USA. One of 175 studios from New York on Just a Design List, added in November 2026.
 
 - **Discipline:** Branding, Graphic Design, Typography, Motion, Interactive/Digital
 - **City:** New York

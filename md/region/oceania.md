@@ -1,6 +1,6 @@
 ---
-title: "96 design studios in Oceania: Branding, Interactive/Digital & more"
-description: "96 independent design studios in Oceania, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
+title: "97 design studios in Oceania: Branding, Interactive/Digital & more"
+description: "97 independent design studios in Oceania, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/oceania"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Oceania
 
-96 independent design studios in Oceania, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
+97 independent design studios in Oceania, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
 - [1 of 1 Studio](https://justadesignlist.com/studio/1-of-1-studio) — Auckland, New Zealand
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
@@ -65,6 +65,7 @@ Region
 - [Never Now](https://justadesignlist.com/studio/never-now) — Melbourne, Australia
 - [Never Sit Still](https://justadesignlist.com/studio/never-sit-still) — Sydney, Australia
 - [New Association](https://justadesignlist.com/studio/new-association) — Melbourne, Australia
+- [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, London, Australia, England
 - [OIlver Grace](https://justadesignlist.com/studio/oilver-grace) — Melbourne, Australia
 - [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [Parallax Design](https://justadesignlist.com/studio/parallax-design) — Adelaide, Australia

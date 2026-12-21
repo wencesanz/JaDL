@@ -1,6 +1,6 @@
 ---
-title: "144 advertising/campaigns design studios worldwide, by city and country"
-description: "144 independent advertising/campaigns studios and designers from 27 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "146 advertising/campaigns design studios worldwide, by city and country"
+description: "146 independent advertising/campaigns studios and designers from 27 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Advertising/Campaigns
 
-144 independent advertising/campaigns studios and designers from 27 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+146 independent advertising/campaigns studios and designers from 27 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -26,6 +26,7 @@ Discipline
 - [Believe In](https://justadesignlist.com/studio/believe-in) — Exeter, Mono, England, Canada
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [BonTemps](https://justadesignlist.com/studio/bontemps) — Mexico City, Mexico
 - [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA
 - [Caserne](https://justadesignlist.com/studio/caserne) — Montreal, Canada
@@ -138,6 +139,7 @@ Discipline
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 - [Studio Odea](https://justadesignlist.com/studio/studio-odea) — Sydney, Brisbane, Australia
 - [Studio Ongarato](https://justadesignlist.com/studio/studio-ongarato) — Melbourne, Australia
+- [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
 - [Studio Tempo](https://justadesignlist.com/studio/studio-tempo) — Sao Paulo, Brazil
 - [Studio, Lisa Fessl](https://justadesignlist.com/studio/studio-lisa-fessl) — Berlin, Germany
 - [SUB:BIO STUDIOS](https://justadesignlist.com/studio/sub-bio-studios) — Melbourne, Australia

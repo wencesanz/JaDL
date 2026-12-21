@@ -5,8 +5,33 @@
     <link>https://justadesignlist.com/discipline/packaging</link>
     <description>New additions to Just a Design List: Packaging studios.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/packaging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bodkin</title>
+      <link>https://justadesignlist.com/studio/bodkin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/bodkin</guid>
+      <pubDate>Mon, 21 Dec 2026 12:28:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital · Graphic Design · Packaging · Motion · Illustration · Advertising/Campaigns — Bath, England. https://www.bodkin.studio</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Motion</category>
+      <category>Illustration</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Local Remote</title>
+      <link>https://justadesignlist.com/studio/local-remote</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/local-remote</guid>
+      <pubDate>Mon, 21 Dec 2026 12:13:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Packaging — Taipei, Taiwan. https://localremote.co</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Packaging</category>
+    </item>
     <item>
       <title>Kaer Studio</title>
       <link>https://justadesignlist.com/studio/kaer-studio</link>
@@ -324,27 +349,6 @@
       <category>Graphic Design</category>
       <category>Illustration</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>Paul Belford Ltd</title>
-      <link>https://justadesignlist.com/studio/paul-belford-ltd</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/paul-belford-ltd</guid>
-      <pubDate>Fri, 23 Oct 2026 08:46:00 GMT</pubDate>
-      <description>Branding · Packaging · Graphic Design · Advertising/Campaigns — London, England. https://paulbelford.com/</description>
-      <category>Branding</category>
-      <category>Packaging</category>
-      <category>Graphic Design</category>
-      <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>View Source</title>
-      <link>https://justadesignlist.com/studio/view-source</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/view-source</guid>
-      <pubDate>Fri, 23 Oct 2026 07:50:00 GMT</pubDate>
-      <description>Branding · Packaging · Interactive/Digital — New York, USA. https://view-source.com/</description>
-      <category>Branding</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

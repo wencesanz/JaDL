@@ -10,11 +10,11 @@ Browse
 
 64 countries represented across the index.
 
-- [USA](https://justadesignlist.com/country/usa) (343)
-- [England](https://justadesignlist.com/country/england) (248)
+- [USA](https://justadesignlist.com/country/usa) (344)
+- [England](https://justadesignlist.com/country/england) (251)
 - [Spain](https://justadesignlist.com/country/spain) (203)
 - [Germany](https://justadesignlist.com/country/germany) (100)
-- [Australia](https://justadesignlist.com/country/australia) (94)
+- [Australia](https://justadesignlist.com/country/australia) (95)
 - [France](https://justadesignlist.com/country/france) (88)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)
 - [Canada](https://justadesignlist.com/country/canada) (59)
@@ -59,6 +59,7 @@ Browse
 - [Lithuania](https://justadesignlist.com/country/lithuania) (2)
 - [Peru](https://justadesignlist.com/country/peru) (2)
 - [Slovenia](https://justadesignlist.com/country/slovenia) (2)
+- [Taiwan](https://justadesignlist.com/country/taiwan) (2)
 - [Uruguay](https://justadesignlist.com/country/uruguay) (2)
 - [French Polynesia](https://justadesignlist.com/country/french-polynesia) (1)
 - [Georgia](https://justadesignlist.com/country/georgia) (1)
@@ -71,7 +72,6 @@ Browse
 - [San Marino](https://justadesignlist.com/country/san-marino) (1)
 - [Serbia](https://justadesignlist.com/country/serbia) (1)
 - [Slovakia](https://justadesignlist.com/country/slovakia) (1)
-- [Taiwan](https://justadesignlist.com/country/taiwan) (1)
 - [Venezuela](https://justadesignlist.com/country/venezuela) (1)
 - [Wales](https://justadesignlist.com/country/wales) (1)
 

@@ -1,6 +1,6 @@
 ---
-title: "115 illustration design studios worldwide, by city and country"
-description: "115 independent illustration studios and designers from 26 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "116 illustration design studios worldwide, by city and country"
+description: "116 independent illustration studios and designers from 26 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/illustration"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Illustration
 
-115 independent illustration studios and designers from 26 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+116 independent illustration studios and designers from 26 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
@@ -25,6 +25,7 @@ Discipline
 - [BAD Studio](https://justadesignlist.com/studio/bad-studio) — New York, USA
 - [Bareis + Nicolaus](https://justadesignlist.com/studio/bareis-nicolaus) — Hamburg, Stuttgart, Germany
 - [Believe In](https://justadesignlist.com/studio/believe-in) — Exeter, Mono, England, Canada
+- [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Boris Gautier](https://justadesignlist.com/studio/boris-gautier) — Paris, France
 - [Break Maiden](https://justadesignlist.com/studio/break-maiden) — St. Petersburg, USA
 - [Buddy-Buddy](https://justadesignlist.com/studio/buddy-buddy) — Minneapolis, USA

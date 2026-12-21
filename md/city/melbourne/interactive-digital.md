@@ -1,6 +1,6 @@
 ---
-title: "32 interactive/digital design studios in Melbourne"
-description: "32 independent interactive/digital studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "33 interactive/digital design studios in Melbourne"
+description: "33 independent interactive/digital studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/melbourne/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Melbourne
 
-32 independent interactive/digital studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work.
+33 independent interactive/digital studios in Melbourne, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
 - [AKLR](https://justadesignlist.com/studio/aklr) — Melbourne, Australia
@@ -27,6 +27,7 @@ City · Interactive/Digital
 - [Michael Longton](https://justadesignlist.com/studio/michael-longton) — Melbourne, Australia
 - [Monolog](https://justadesignlist.com/studio/monolog) — Hanoi, Melbourne, Vietnam, Australia
 - [New Association](https://justadesignlist.com/studio/new-association) — Melbourne, Australia
+- [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, London, Australia, England
 - [OIlver Grace](https://justadesignlist.com/studio/oilver-grace) — Melbourne, Australia
 - [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia
