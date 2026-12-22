@@ -12,7 +12,7 @@ StudioWMW: branding and packaging practice based in Hong Kong, China. One of 7 s
 - **City:** Hong Kong
 - **Country:** China
 
-[Visit StudioWMW ↗](http://www.studiowmw.com/)
+[Visit StudioWMW ↗](https://www.studiowmw.com/)
 
 - [Branding](https://justadesignlist.com/discipline/branding)
 - [Hong Kong](https://justadesignlist.com/city/hong-kong)
