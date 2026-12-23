@@ -46,7 +46,8 @@ function StudioHero({ s, col }) {
   const [loaded, setLoaded] = usePdState(false);
   const [srcIdx, setSrcIdx] = usePdState(0);
   const own = s.url && window.jadlShot ? window.jadlShot(s, 1600, 1200) : null;
-  const sources = s.url ? [own && own.indexOf("mshots") < 0 ? own : null, `/api/ogimage?url=${encodeURIComponent(s.url)}`, `https://s.wordpress.com/mshots/v1/${encodeURIComponent(s.url)}?w=1600&h=1200`].filter(Boolean) : [];
+  const blocked = window.jadlShotBlocked ? window.jadlShotBlocked(s) : false;
+  const sources = s.url ? [own && own.indexOf("mshots") < 0 ? own : null, `/api/ogimage?url=${encodeURIComponent(s.url)}`, blocked ? null : `https://s.wordpress.com/mshots/v1/${encodeURIComponent(s.url)}?w=1600&h=1200`].filter(Boolean) : [];
   usePdEffect(() => {
     setLoaded(false);
     setSrcIdx(0);

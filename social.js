@@ -158,8 +158,16 @@
     if (!s || !s.url) return null;
     var m = window.JADL_SHOTS;
     var slug = window.studioSlug ? window.studioSlug(s) : "";
+    if (m && slug && m.manual && m.manual[slug]) return "/shots-manual/" + slug + ".webp";
+    // The site blocks screenshot robots: no picture (name on the region colour)
+    // rather than a "verify you are human" screen. mshots would hit the same wall.
+    if (m && slug && m.blocked && m.blocked[slug]) return null;
     if (m && m.ref && slug && m.has && m.has[slug]) return "https://cdn.jsdelivr.net/gh/wencesanz/JaDL@" + m.ref + "/s/" + slug + ".webp";
     return "https://s.wordpress.com/mshots/v1/" + encodeURIComponent(s.url) + "?w=" + (w || 800) + "&h=" + (h || 600);
+  };
+  window.jadlShotBlocked = function (s) {
+    var m = window.JADL_SHOTS, slug = s && window.studioSlug ? window.studioSlug(s) : "";
+    return !!(m && slug && m.blocked && m.blocked[slug] && !(m.manual && m.manual[slug]));
   };
   window.jadlMshot = function (s, w, h) {
     return s && s.url ? "https://s.wordpress.com/mshots/v1/" + encodeURIComponent(s.url) + "?w=" + (w || 800) + "&h=" + (h || 600) : null;

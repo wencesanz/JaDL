@@ -59,7 +59,7 @@ jobs:
 
       - name: Point the site at the new screenshots
         run: |
-          node -e "const m=require('./shots/manifest.json');require('fs').writeFileSync('shots.json',JSON.stringify({ref:'${{ steps.publish.outputs.sha }}',at:m.at,slugs:m.slugs})+'\n')"
+          node -e "const m=require('./shots/manifest.json');require('fs').writeFileSync('shots.json',JSON.stringify({ref:'${{ steps.publish.outputs.sha }}',at:m.at,slugs:m.slugs,manual:m.manual||[],blocked:m.blocked||[]})+'\n')"
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add shots.json

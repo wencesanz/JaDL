@@ -7,6 +7,12 @@
  * Sites that fail keep last month's image if there is one; images of studios
  * no longer in the list are removed.
  *
+ * Sites that only show a bot check ("Verify you are human", Cloudflare, Vercel…)
+ * or an error page get no image and are listed as "blocked", so the site shows
+ * the studio name on its region colour instead of that screen. A hand-made
+ * capture in shots-manual/<slug>.webp (on main) always wins: those studios are
+ * not visited and are listed as "manual".
+ *
  * Used by .github/workflows/capture-shots.yml, which publishes the images on
  * the "shots" branch (served by jsDelivr) and commits shots.json to main.
  *
@@ -23,6 +29,13 @@ const CONCURRENCY = Number(process.env.CONCURRENCY || 4);
 const LIMIT = Number(process.env.LIMIT || 0);
 const W = 800, H = 600, QUALITY = 50;
 const MIN_BYTES = 2500; // smaller than this is a blank page
+const MANUAL_DIR = process.env.MANUAL_DIR || 'shots-manual';
+// Bot checks and error screens: never worth a screenshot.
+const BLOCKED = /performing security verification|verify(ing)? you are (a )?human|confirm you are human|checking (if the site connection is secure|your browser)|just a moment\.\.\.|failed to verify your browser|you have been blocked|attention required|access denied|enable javascript and cookies to continue|ddos protection by|application error: a client-side exception|this page (doesn.t|does not) exist|404 (page )?not found|site (is )?(not found|unavailable|suspended)/i;
+async function looksBlocked(page) {
+  const txt = await page.evaluate(() => (document.title + ' ' + (document.body ? document.body.innerText : '')).slice(0, 3000)).catch(() => '');
+  return BLOCKED.test(txt);
+}
 
 function slugify(s) {
   return String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
@@ -57,6 +70,11 @@ async function shoot(browser, s, out) {
   try {
     await page.goto(s.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
     await page.waitForLoadState('networkidle', { timeout: 12000 }).catch(() => {});
+    // Some checks clear on their own after a few seconds; give them one chance.
+    if (await looksBlocked(page)) {
+      await sleep(8000);
+      if (await looksBlocked(page)) return 'blocked';
+    }
     await page.addStyleTag({ content: HIDE_CSS }).catch(() => {});
     await sleep(2500); // intro animations, lazy images
     const png = await page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: 1280, height: 960 } });
@@ -81,7 +99,9 @@ async function shoot(browser, s, out) {
   await mkdir(OUT_DIR, { recursive: true });
 
   const browser = await chromium.launch();
-  const tally = { ok: 0, kept: 0, blank: 0, error: 0, nourl: 0 };
+  const tally = { ok: 0, kept: 0, blank: 0, error: 0, nourl: 0, blocked: 0, manual: 0 };
+  const manual = new Set((await readdir(MANUAL_DIR).catch(() => [])).filter((f) => f.endsWith('.webp')).map((f) => f.replace(/\.webp$/, '')));
+  const blocked = new Set();
   let i = 0, done = 0;
   await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
     while (i < studios.length) {
@@ -89,8 +109,10 @@ async function shoot(browser, s, out) {
       const slug = studioSlug(s, all);
       const out = `${OUT_DIR}/${slug}.webp`;
       if (!s.url) { tally.nourl++; continue; }
+      if (manual.has(slug)) { tally.manual++; continue; }
       const r = await shoot(browser, s, out);
       if (r === 'ok') tally.ok++;
+      else if (r === 'blocked') { tally.blocked++; blocked.add(slug); await rm(out, { force: true }); }
       else {
         tally[r]++;
         try { await stat(out); tally.kept++; } catch {}
@@ -108,6 +130,8 @@ async function shoot(browser, s, out) {
   let bytes = 0;
   for (const s of slugs) bytes += (await stat(`${OUT_DIR}/${s}.webp`)).size;
   console.log(`Total size ${(bytes / 1048576).toFixed(1)} MB${bytes > 45 * 1048576 ? ' — WARNING: close to the 50 MB jsDelivr limit, lower QUALITY' : ''}.`);
-  await writeFile(`${OUT_DIR}/../manifest.json`, JSON.stringify({ at: new Date().toISOString(), slugs }) + '\n');
-  console.log(`New ${tally.ok} · failed ${tally.error} · blank ${tally.blank} (kept last month's for ${tally.kept}) · no website ${tally.nourl}. ${slugs.length} images in total.`);
+  const inList = (x) => keep.has(x);
+  await writeFile(`${OUT_DIR}/../manifest.json`, JSON.stringify({ at: new Date().toISOString(), slugs, manual: [...manual].filter(inList).sort(), blocked: [...blocked].filter(inList).sort() }) + '\n');
+  console.log(`New ${tally.ok} · failed ${tally.error} · blank ${tally.blank} (kept last month's for ${tally.kept}) · blocked by a bot check ${tally.blocked} · hand-made ${tally.manual} · no website ${tally.nourl}. ${slugs.length} images in total.`);
+  if (blocked.size) console.log('Blocked (add a capture to shots-manual/ to show one): ' + [...blocked].sort().join(', '));
 })().catch((e) => { console.error('CAPTURE FAILED:', e); process.exit(1); });

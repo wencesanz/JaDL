@@ -49,9 +49,13 @@ const JADL_SHOTS_READY = fetch("/shots.json")
   .then((r) => (r.ok ? r.json() : null))
   .then((j) => {
     if (j && j.ref && Array.isArray(j.slugs)) {
-      const has = {};
+      const has = {}, manual = {}, blocked = {};
       j.slugs.forEach((x) => { has[x] = 1; });
-      window.JADL_SHOTS = { ref: j.ref, has };
+      // manual: hand-made captures in /shots-manual/ (sites that block robots).
+      // blocked: the robot only got a "verify you are human" or error page.
+      (j.manual || []).forEach((x) => { manual[x] = 1; });
+      (j.blocked || []).forEach((x) => { blocked[x] = 1; });
+      window.JADL_SHOTS = { ref: j.ref, has, manual, blocked };
     }
   })
   .catch(() => {});
