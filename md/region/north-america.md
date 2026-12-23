@@ -1,6 +1,6 @@
 ---
-title: "357 design studios in North America: Branding, Graphic Design & more"
-description: "357 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "358 design studios in North America: Branding, Graphic Design & more"
+description: "358 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/north-america"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # North America
 
-357 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+358 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China
@@ -58,6 +58,7 @@ Region
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
 - [Big Spaceship](https://justadesignlist.com/studio/big-spaceship) — New York, Seattle, USA
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
+- [BNPNE](https://justadesignlist.com/studio/bnpne) — San Diego, USA
 - [Brand New School](https://justadesignlist.com/studio/brand-new-school) — New York, Los Angeles, USA
 - [Break Maiden](https://justadesignlist.com/studio/break-maiden) — St. Petersburg, USA
 - [Brooklyn Digital Foundry](https://justadesignlist.com/studio/brooklyn-digital-foundry) — New York, USA
@@ -211,7 +212,6 @@ Region
 - [Massive](https://justadesignlist.com/studio/massive) — Los Angeles, USA
 - [Mast](https://justadesignlist.com/studio/mast) — Denver, USA
 - [Matchstic](https://justadesignlist.com/studio/matchstic) — Atlanta, USA
-- [Matey](https://justadesignlist.com/studio/matey) — Birmingham, USA
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Redkroft. — Branding, Warsaw, Poland · Just a Design List"
-description: "Redkroft.: branding, interactive/digital and packaging practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in November 2024."
+description: "Redkroft.: branding, interactive/digital and packaging practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in November 2024."
 url: "https://justadesignlist.com/studio/redkroft"
 ---
 
 # Redkroft.
 
-Redkroft.: branding, interactive/digital and packaging practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in November 2024.
+Redkroft.: branding, interactive/digital and packaging practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in November 2024.
 
 - **Discipline:** Branding, Interactive/Digital, Packaging
 - **City:** Warsaw
@@ -21,12 +21,12 @@ Redkroft.: branding, interactive/digital and packaging practice based in Warsaw,
 
 ## More from Warsaw
 
+- [BRIGHT](https://justadesignlist.com/studio/bright)
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco)
 - [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski)
 - [hopa studio](https://justadesignlist.com/studio/hopa-studio)
 - [Huncwot](https://justadesignlist.com/studio/huncwot)
 - [Liam Creed Studio](https://justadesignlist.com/studio/liam-creed-studio)
-- [Obys Agency](https://justadesignlist.com/studio/obys-agency)
 
 ---
 

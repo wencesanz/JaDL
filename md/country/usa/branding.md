@@ -1,6 +1,6 @@
 ---
-title: "275 branding design studios in USA"
-description: "275 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "276 branding design studios in USA"
+description: "276 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in USA
 
-275 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+276 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -46,6 +46,7 @@ Country · Branding
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
 - [Big Spaceship](https://justadesignlist.com/studio/big-spaceship) — New York, Seattle, USA
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
+- [BNPNE](https://justadesignlist.com/studio/bnpne) — San Diego, USA
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA
 - [Brand New School](https://justadesignlist.com/studio/brand-new-school) — New York, Los Angeles, USA
 - [Break Maiden](https://justadesignlist.com/studio/break-maiden) — St. Petersburg, USA

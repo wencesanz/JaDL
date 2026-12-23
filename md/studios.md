@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1508 design studios and independent designers, A to Z."
+description: "Browse the full index of 1510 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1508 studios and designers
+# All 1510 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -196,6 +196,7 @@ The List
 - [Bloom Type](https://justadesignlist.com/studio/bloom-type) — Stockholm, Sweden · Typography
 - [Blow](https://justadesignlist.com/studio/blow) — Hong Kong, China · Branding, Packaging
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, USA · Melbourne, Australia · Branding, Graphic Design, Interactive/Digital, Motion, Advertising/Campaigns
+- [BNPNE](https://justadesignlist.com/studio/bnpne) — San Diego, USA · Branding, Interactive/Digital
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, England · Zurich, Switzerland · Branding, Graphic Design, Interactive/Digital, Packaging
 - [Bob Studio](https://justadesignlist.com/studio/bob-studio) — Athens, Greece · Branding, Graphic Design, Interactive/Digital
 - [Boc.Studio](https://justadesignlist.com/studio/boc-studio) — Barcelona, Spain · Branding
@@ -220,6 +221,7 @@ The List
 - [Brandson Digital Studio](https://justadesignlist.com/studio/brandson-digital-studio) — Barcelona, Spain · Branding, Graphic Design, Interactive/Digital, Packaging
 - [Break Maiden](https://justadesignlist.com/studio/break-maiden) — St. Petersburg, USA · Branding, Packaging, Illustration
 - [bRIDA®](https://justadesignlist.com/studio/brida) — Malaga, Spain · Branding
+- [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland · Branding, Interactive/Digital
 - [Brooklyn Digital Foundry](https://justadesignlist.com/studio/brooklyn-digital-foundry) — New York, USA · Branding, Interactive/Digital
 - [Browns](https://justadesignlist.com/studio/browns) — London, England · Branding, Graphic Design
 - [Bruce Mau Design](https://justadesignlist.com/studio/bruce-mau-design) — Toronto, Canada · Branding, Graphic Design, Interactive/Digital

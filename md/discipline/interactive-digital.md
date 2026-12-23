@@ -1,6 +1,6 @@
 ---
-title: "747 interactive/digital design studios worldwide, by city and country"
-description: "747 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "749 interactive/digital design studios worldwide, by city and country"
+description: "749 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Interactive/Digital
 
-747 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+749 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -106,6 +106,7 @@ Discipline
 - [Blank Studio](https://justadesignlist.com/studio/blank-studio) — Barcelona, Spain
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
+- [BNPNE](https://justadesignlist.com/studio/bnpne) — San Diego, USA
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
 - [Bob Studio](https://justadesignlist.com/studio/bob-studio) — Athens, Greece
 - [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
@@ -117,6 +118,7 @@ Discipline
 - [Boris Gautier](https://justadesignlist.com/studio/boris-gautier) — Paris, France
 - [Brand Apart](https://justadesignlist.com/studio/brand-apart) — Paris, France
 - [Brandson Digital Studio](https://justadesignlist.com/studio/brandson-digital-studio) — Barcelona, Spain
+- [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland
 - [Brooklyn Digital Foundry](https://justadesignlist.com/studio/brooklyn-digital-foundry) — New York, USA
 - [Bruce Mau Design](https://justadesignlist.com/studio/bruce-mau-design) — Toronto, Canada
 - [Bruno](https://justadesignlist.com/studio/bruno) — Paris, London, France, England
@@ -210,8 +212,6 @@ Discipline
 - [Eremo](https://justadesignlist.com/studio/eremo) — Milan, Italy
 - [Erik Jonsson](https://justadesignlist.com/studio/erik-jonsson) — San Francisco, USA
 - [Erretres](https://justadesignlist.com/studio/erretres) — Madrid, Brussels, Spain, Belgium
-- [Esiete](https://justadesignlist.com/studio/esiete) — Barcelona, Spain
-- [Essen](https://justadesignlist.com/studio/essen) — Amsterdam, New York, San Francisco, Stockholm, The Netherlands, USA, Sweden
 
 ---
 

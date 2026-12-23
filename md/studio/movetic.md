@@ -1,12 +1,12 @@
 ---
 title: "Movetic — Branding, San Diego, USA · Just a Design List"
-description: "Movetic: branding, graphic design and interactive/digital practice based in San Diego, USA. One of 3 studios from San Diego on Just a Design List, added in June 2026."
+description: "Movetic: branding, graphic design and interactive/digital practice based in San Diego, USA. One of 4 studios from San Diego on Just a Design List, added in June 2026."
 url: "https://justadesignlist.com/studio/movetic"
 ---
 
 # Movetic
 
-Movetic: branding, graphic design and interactive/digital practice based in San Diego, USA. One of 3 studios from San Diego on Just a Design List, added in June 2026.
+Movetic: branding, graphic design and interactive/digital practice based in San Diego, USA. One of 4 studios from San Diego on Just a Design List, added in June 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital, Packaging
 - **City:** San Diego
@@ -21,6 +21,7 @@ Movetic: branding, graphic design and interactive/digital practice based in San 
 
 ## More from San Diego
 
+- [BNPNE](https://justadesignlist.com/studio/bnpne)
 - [Feel For](https://justadesignlist.com/studio/feel-for)
 - [MiresBall](https://justadesignlist.com/studio/miresball)
 

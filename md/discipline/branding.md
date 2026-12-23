@@ -1,6 +1,6 @@
 ---
-title: "1197 branding design studios worldwide, by city and country"
-description: "1197 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "1199 branding design studios worldwide, by city and country"
+description: "1199 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/branding"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Branding
 
-1197 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+1199 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -165,6 +165,7 @@ Discipline
 - [BLOND](https://justadesignlist.com/studio/blond) — London, England
 - [Blow](https://justadesignlist.com/studio/blow) — Hong Kong, China
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
+- [BNPNE](https://justadesignlist.com/studio/bnpne) — San Diego, USA
 - [BOB Design](https://justadesignlist.com/studio/bob-design) — London, Zurich, England, Switzerland
 - [Bob Studio](https://justadesignlist.com/studio/bob-studio) — Athens, Greece
 - [Boc.Studio](https://justadesignlist.com/studio/boc-studio) — Barcelona, Spain
@@ -185,6 +186,7 @@ Discipline
 - [Brandson Digital Studio](https://justadesignlist.com/studio/brandson-digital-studio) — Barcelona, Spain
 - [Break Maiden](https://justadesignlist.com/studio/break-maiden) — St. Petersburg, USA
 - [bRIDA®](https://justadesignlist.com/studio/brida) — Malaga, Spain
+- [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland
 - [Brooklyn Digital Foundry](https://justadesignlist.com/studio/brooklyn-digital-foundry) — New York, USA
 - [Browns](https://justadesignlist.com/studio/browns) — London, England
 - [Bruce Mau Design](https://justadesignlist.com/studio/bruce-mau-design) — Toronto, Canada
@@ -210,8 +212,6 @@ Discipline
 - [Carles Rodrigo](https://justadesignlist.com/studio/carles-rodrigo) — Valencia, Spain
 - [Carpenter Collective](https://justadesignlist.com/studio/carpenter-collective) — Kansas City, USA
 - [Cartlidge Levene](https://justadesignlist.com/studio/cartlidge-levene) — London, England
-- [Casamira](https://justadesignlist.com/studio/casamira) — Barcelona, Spain
-- [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA
 
 ---
 

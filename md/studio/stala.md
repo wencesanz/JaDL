@@ -1,12 +1,12 @@
 ---
 title: "STALA — Branding, Poland · Just a Design List"
-description: "STALA: branding, motion and interactive/digital practice based in Poland. One of 15 from Poland on Just a Design List, added in July 2026."
+description: "STALA: branding, motion and interactive/digital practice based in Poland. One of 16 from Poland on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/stala"
 ---
 
 # STALA
 
-STALA: branding, motion and interactive/digital practice based in Poland. One of 15 from Poland on Just a Design List, added in July 2026.
+STALA: branding, motion and interactive/digital practice based in Poland. One of 16 from Poland on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Motion, Interactive/Digital
 - **Country:** Poland

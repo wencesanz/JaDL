@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/country/usa</link>
     <description>New additions to Just a Design List: design studios in USA.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:26:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/usa.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BNPNE</title>
+      <link>https://justadesignlist.com/studio/bnpne</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/bnpne</guid>
+      <pubDate>Wed, 23 Dec 2026 06:26:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital — San Diego, USA. https://www.bnpne.com</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Benjamin Tuttle</title>
       <link>https://justadesignlist.com/studio/benjamin-tuttle</link>
@@ -300,17 +309,6 @@
       <description>Graphic Design · Typography — Portland, USA. https://emilyklaebe.com/</description>
       <category>Graphic Design</category>
       <category>Typography</category>
-    </item>
-    <item>
-      <title>Cold Cuts</title>
-      <link>https://justadesignlist.com/studio/cold-cuts</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/cold-cuts</guid>
-      <pubDate>Sun, 04 Oct 2026 10:19:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Packaging — New York, USA. https://www.coldcuts.co/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

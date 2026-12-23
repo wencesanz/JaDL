@@ -1,12 +1,12 @@
 ---
 title: "Dmowski&Co. — Branding, Warsaw, Poland · Just a Design List"
-description: "Dmowski&Co.: branding, packaging and interactive/digital practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in August 2026."
+description: "Dmowski&Co.: branding, packaging and interactive/digital practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/dmowskiandco"
 ---
 
 # Dmowski&Co.
 
-Dmowski&Co.: branding, packaging and interactive/digital practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in August 2026.
+Dmowski&Co.: branding, packaging and interactive/digital practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in August 2026.
 
 - **Discipline:** Branding, Packaging, Interactive/Digital
 - **City:** Warsaw, Lublin
@@ -21,12 +21,12 @@ Dmowski&Co.: branding, packaging and interactive/digital practice based in Warsa
 
 ## More from Warsaw
 
+- [BRIGHT](https://justadesignlist.com/studio/bright)
 - [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski)
 - [hopa studio](https://justadesignlist.com/studio/hopa-studio)
 - [Huncwot](https://justadesignlist.com/studio/huncwot)
 - [Liam Creed Studio](https://justadesignlist.com/studio/liam-creed-studio)
 - [Obys Agency](https://justadesignlist.com/studio/obys-agency)
-- [Redkroft.](https://justadesignlist.com/studio/redkroft)
 
 ---
 

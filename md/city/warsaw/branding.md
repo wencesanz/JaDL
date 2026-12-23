@@ -1,6 +1,6 @@
 ---
-title: "8 branding design studios in Warsaw"
-description: "8 independent branding studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "9 branding design studios in Warsaw"
+description: "9 independent branding studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/warsaw/branding"
 ---
 
@@ -10,8 +10,9 @@ City · Branding
 
 # Branding in Warsaw
 
-8 independent branding studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work.
+9 independent branding studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work.
 
+- [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
 - [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski) — Warsaw, Poland
 - [hopa studio](https://justadesignlist.com/studio/hopa-studio) — Warsaw, Poland

@@ -1,12 +1,12 @@
 ---
 title: "Synonime Studio — Graphic Design, Poland · Just a Design List"
-description: "Synonime Studio: graphic design, interactive/digital and packaging practice based in Poland. One of 15 from Poland on Just a Design List, added in July 2026."
+description: "Synonime Studio: graphic design, interactive/digital and packaging practice based in Poland. One of 16 from Poland on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/synonime-studio"
 ---
 
 # Synonime Studio
 
-Synonime Studio: graphic design, interactive/digital and packaging practice based in Poland. One of 15 from Poland on Just a Design List, added in July 2026.
+Synonime Studio: graphic design, interactive/digital and packaging practice based in Poland. One of 16 from Poland on Just a Design List, added in July 2026.
 
 - **Discipline:** Graphic Design, Interactive/Digital, Packaging
 - **Country:** Poland

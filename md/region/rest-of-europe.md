@@ -1,6 +1,6 @@
 ---
-title: "392 design studios in the rest of Europe: Branding, Graphic Design & more"
-description: "392 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "393 design studios in the rest of Europe: Branding, Graphic Design & more"
+description: "393 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/rest-of-europe"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of Europe
 
-392 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+393 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
@@ -64,6 +64,7 @@ Region
 - [Brand Brothers](https://justadesignlist.com/studio/brand-brothers) — Paris, Toulouse, France
 - [Brandient](https://justadesignlist.com/studio/brandient) — Bucharest, Romania
 - [Brando Corradini](https://justadesignlist.com/studio/brando-corradini) — Rome, Italy
+- [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland
 - [Bruno](https://justadesignlist.com/studio/bruno) — Paris, London, France, England
 - [Bruno Arizio](https://justadesignlist.com/studio/bruno-arizio) — Amsterdam, The Netherlands
 - [buero ®S](https://justadesignlist.com/studio/buero-s) — Düsseldorf, Germany
@@ -211,7 +212,6 @@ Region
 - [Markwald Neusitzer Identity](https://justadesignlist.com/studio/markwald-neusitzer-identity) — Düsseldorf, Frankfurt, Germany
 - [Marmite Defontes](https://justadesignlist.com/studio/marmite-defontes) — Lausanne, Switzerland
 - [Matteo Gualandris](https://justadesignlist.com/studio/matteo-gualandris) — Milan, Italy
-- [Matter Of](https://justadesignlist.com/studio/matter-of) — Stuttgart, Germany
 
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "3 design studios in San Diego: Branding, Packaging & more"
-description: "3 independent design studios in San Diego, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
+title: "4 design studios in San Diego: Branding, Packaging & more"
+description: "4 independent design studios in San Diego, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/san-diego"
 ---
 
@@ -10,8 +10,9 @@ City
 
 # San Diego
 
-3 independent design studios in San Diego, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
+4 independent design studios in San Diego, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
+- [BNPNE](https://justadesignlist.com/studio/bnpne) — San Diego, USA
 - [Feel For](https://justadesignlist.com/studio/feel-for) — San Diego, USA
 - [MiresBall](https://justadesignlist.com/studio/miresball) — San Diego, USA
 - [Movetic](https://justadesignlist.com/studio/movetic) — San Diego, USA

@@ -1,12 +1,12 @@
 ---
 title: "Liam Creed Studio — Branding, Warsaw, Poland · Just a Design List"
-description: "Liam Creed Studio: branding and graphic design practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in June 2026."
+description: "Liam Creed Studio: branding and graphic design practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in June 2026."
 url: "https://justadesignlist.com/studio/liam-creed-studio"
 ---
 
 # Liam Creed Studio
 
-Liam Creed Studio: branding and graphic design practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in June 2026.
+Liam Creed Studio: branding and graphic design practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in June 2026.
 
 - **Discipline:** Branding, Graphic Design
 - **City:** Warsaw
@@ -21,12 +21,12 @@ Liam Creed Studio: branding and graphic design practice based in Warsaw, Poland.
 
 ## More from Warsaw
 
+- [BRIGHT](https://justadesignlist.com/studio/bright)
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco)
 - [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski)
 - [hopa studio](https://justadesignlist.com/studio/hopa-studio)
 - [Huncwot](https://justadesignlist.com/studio/huncwot)
 - [Obys Agency](https://justadesignlist.com/studio/obys-agency)
-- [Redkroft.](https://justadesignlist.com/studio/redkroft)
 
 ---
 

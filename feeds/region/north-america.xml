@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/region/north-america</link>
     <description>New additions to Just a Design List: design studios in North America.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:26:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/north-america.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BNPNE</title>
+      <link>https://justadesignlist.com/studio/bnpne</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/bnpne</guid>
+      <pubDate>Wed, 23 Dec 2026 06:26:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital — San Diego, USA. https://www.bnpne.com</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Benjamin Tuttle</title>
       <link>https://justadesignlist.com/studio/benjamin-tuttle</link>
@@ -296,17 +305,6 @@
       <description>Graphic Design · Branding · Packaging — Minneapolis, USA. https://www.studioanthonylane.com/</description>
       <category>Graphic Design</category>
       <category>Branding</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Marc Atlan Design</title>
-      <link>https://justadesignlist.com/studio/marc-atlan-design</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/marc-atlan-design</guid>
-      <pubDate>Mon, 12 Oct 2026 14:39:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Advertising/Campaigns · Packaging — Los Angeles, USA. https://www.marcatlan.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Advertising/Campaigns</category>
       <category>Packaging</category>
     </item>
   </channel>

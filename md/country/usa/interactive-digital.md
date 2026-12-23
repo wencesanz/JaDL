@@ -1,6 +1,6 @@
 ---
-title: "164 interactive/digital design studios in USA"
-description: "164 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "165 interactive/digital design studios in USA"
+description: "165 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in USA
 
-164 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+165 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
 - [All True](https://justadesignlist.com/studio/all-true) — Springfield, USA
@@ -28,6 +28,7 @@ Country · Interactive/Digital
 - [Base](https://justadesignlist.com/studio/base) — New York, Brussels, Genève, Melbourne, Saigon, USA, Belgium, Switzerland, Australia, Vietnam
 - [Big Spaceship](https://justadesignlist.com/studio/big-spaceship) — New York, Seattle, USA
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
+- [BNPNE](https://justadesignlist.com/studio/bnpne) — San Diego, USA
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA
 - [Brooklyn Digital Foundry](https://justadesignlist.com/studio/brooklyn-digital-foundry) — New York, USA
 - [CASE Agency](https://justadesignlist.com/studio/case-agency) — New York, Los Angeles, USA

@@ -1,12 +1,12 @@
 ---
 title: "MiresBall — Branding, San Diego, USA · Just a Design List"
-description: "MiresBall: branding and packaging practice based in San Diego, USA. One of 3 studios from San Diego on Just a Design List, added in May 2026."
+description: "MiresBall: branding and packaging practice based in San Diego, USA. One of 4 studios from San Diego on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/miresball"
 ---
 
 # MiresBall
 
-MiresBall: branding and packaging practice based in San Diego, USA. One of 3 studios from San Diego on Just a Design List, added in May 2026.
+MiresBall: branding and packaging practice based in San Diego, USA. One of 4 studios from San Diego on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Packaging
 - **City:** San Diego
@@ -21,6 +21,7 @@ MiresBall: branding and packaging practice based in San Diego, USA. One of 3 stu
 
 ## More from San Diego
 
+- [BNPNE](https://justadesignlist.com/studio/bnpne)
 - [Feel For](https://justadesignlist.com/studio/feel-for)
 - [Movetic](https://justadesignlist.com/studio/movetic)
 

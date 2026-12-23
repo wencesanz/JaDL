@@ -1,6 +1,6 @@
 ---
-title: "344 design studios in USA: Branding, Graphic Design & more"
-description: "344 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "345 design studios in USA: Branding, Graphic Design & more"
+description: "345 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # USA
 
-344 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+345 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [275 branding design studios in USA](https://justadesignlist.com/country/usa/branding) (275), [184 graphic design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (184), [164 interactive/digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (164), [110 packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (110), [52 motion design studios in USA](https://justadesignlist.com/country/usa/motion) (52), [51 typography design studios in USA](https://justadesignlist.com/country/usa/typography) (51), [34 advertising/campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [30 illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30), [7 industrial design studios in USA](https://justadesignlist.com/country/usa/industrial-design) (7)
+By discipline: [276 branding design studios in USA](https://justadesignlist.com/country/usa/branding) (276), [184 graphic design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (184), [165 interactive/digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (165), [110 packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (110), [52 motion design studios in USA](https://justadesignlist.com/country/usa/motion) (52), [51 typography design studios in USA](https://justadesignlist.com/country/usa/typography) (51), [34 advertising/campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [30 illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30), [7 industrial design studios in USA](https://justadesignlist.com/country/usa/industrial-design) (7)
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -59,6 +59,7 @@ By discipline: [275 branding design studios in USA](https://justadesignlist.com/
 - [Better Half](https://justadesignlist.com/studio/better-half) — New York, USA
 - [Big Spaceship](https://justadesignlist.com/studio/big-spaceship) — New York, Seattle, USA
 - [Blurr Bureau](https://justadesignlist.com/studio/blurr-bureau) — New York, Melbourne, USA, Australia
+- [BNPNE](https://justadesignlist.com/studio/bnpne) — San Diego, USA
 - [Bond](https://justadesignlist.com/studio/bond) — Helsinki, Dubai, New York, San Francisco, Finland, United Arab Emirates, USA
 - [Brand New School](https://justadesignlist.com/studio/brand-new-school) — New York, Los Angeles, USA
 - [Break Maiden](https://justadesignlist.com/studio/break-maiden) — St. Petersburg, USA
@@ -213,7 +214,6 @@ By discipline: [275 branding design studios in USA](https://justadesignlist.com/
 - [Moniker](https://justadesignlist.com/studio/moniker) — San Francisco, USA
 - [monopo](https://justadesignlist.com/studio/monopo) — London, Tokyo, Paris, New York, England, Japan, France, USA
 - [MoreSimple](https://justadesignlist.com/studio/moresimple) — Tampa, USA
-- [Mother Design](https://justadesignlist.com/studio/mother-design) — London, New York, England, USA
 
 ---
 

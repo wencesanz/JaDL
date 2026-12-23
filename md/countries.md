@@ -10,7 +10,7 @@ Browse
 
 64 countries represented across the index.
 
-- [USA](https://justadesignlist.com/country/usa) (344)
+- [USA](https://justadesignlist.com/country/usa) (345)
 - [England](https://justadesignlist.com/country/england) (251)
 - [Spain](https://justadesignlist.com/country/spain) (203)
 - [Germany](https://justadesignlist.com/country/germany) (100)
@@ -31,7 +31,7 @@ Browse
 - [New Zealand](https://justadesignlist.com/country/new-zealand) (18)
 - [Greece](https://justadesignlist.com/country/greece) (16)
 - [Mexico](https://justadesignlist.com/country/mexico) (16)
-- [Poland](https://justadesignlist.com/country/poland) (15)
+- [Poland](https://justadesignlist.com/country/poland) (16)
 - [Scotland](https://justadesignlist.com/country/scotland) (15)
 - [Argentina](https://justadesignlist.com/country/argentina) (13)
 - [Brazil](https://justadesignlist.com/country/brazil) (13)

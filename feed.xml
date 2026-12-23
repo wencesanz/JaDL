@@ -5,8 +5,26 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:18:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:19:50 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BRIGHT</title>
+      <link>https://wearebright.studio/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/bright</guid>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital — Warsaw, Poland.</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>BNPNE</title>
+      <link>https://www.bnpne.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/bnpne</guid>
+      <pubDate>Wed, 23 Dec 2026 06:26:00 GMT</pubDate>
+      <description>Branding · Interactive/Digital — San Diego, USA.</description>
+      <category>Branding</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Bodkin</title>
       <link>https://www.bodkin.studio</link>
@@ -281,25 +299,6 @@
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
       <category>Motion</category>
-    </item>
-    <item>
-      <title>Callum Abbott</title>
-      <link>https://callumabbott.info/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/callum-abbott</guid>
-      <pubDate>Mon, 23 Nov 2026 09:41:00 GMT</pubDate>
-      <description>Graphic Design — New York, USA.</description>
-      <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>Studio Chapeaux</title>
-      <link>https://studiochapeaux.com</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/studio-chapeaux</guid>
-      <pubDate>Mon, 23 Nov 2026 08:29:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Interactive/Digital — Hamburg, Germany.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

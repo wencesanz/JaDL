@@ -1,12 +1,12 @@
 ---
 title: "UNFOUND Studio — Branding, Warsaw, Poland · Just a Design List"
-description: "UNFOUND Studio: branding, graphic design and motion practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in July 2026."
+description: "UNFOUND Studio: branding, graphic design and motion practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/unfound-studio"
 ---
 
 # UNFOUND Studio
 
-UNFOUND Studio: branding, graphic design and motion practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in July 2026.
+UNFOUND Studio: branding, graphic design and motion practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Graphic Design, Motion, Interactive/Digital
 - **City:** Warsaw, Athens
@@ -21,12 +21,12 @@ UNFOUND Studio: branding, graphic design and motion practice based in Warsaw, Po
 
 ## More from Warsaw
 
+- [BRIGHT](https://justadesignlist.com/studio/bright)
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco)
 - [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski)
 - [hopa studio](https://justadesignlist.com/studio/hopa-studio)
 - [Huncwot](https://justadesignlist.com/studio/huncwot)
 - [Liam Creed Studio](https://justadesignlist.com/studio/liam-creed-studio)
-- [Obys Agency](https://justadesignlist.com/studio/obys-agency)
 
 ---
 

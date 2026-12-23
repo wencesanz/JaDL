@@ -1,6 +1,6 @@
 ---
-title: "5 interactive/digital design studios in Warsaw"
-description: "5 independent interactive/digital studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "6 interactive/digital design studios in Warsaw"
+description: "6 independent interactive/digital studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/warsaw/interactive-digital"
 ---
 
@@ -10,8 +10,9 @@ City · Interactive/Digital
 
 # Interactive/Digital in Warsaw
 
-5 independent interactive/digital studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work.
+6 independent interactive/digital studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work.
 
+- [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
 - [Huncwot](https://justadesignlist.com/studio/huncwot) — Warsaw, Poland
 - [Obys Agency](https://justadesignlist.com/studio/obys-agency) — Amsterdam, Warsaw, Berlin, The Netherlands, Poland, Germany

@@ -1,6 +1,6 @@
 ---
-title: "15 design studios in Poland: Branding, Interactive/Digital & more"
-description: "15 independent design studios in Poland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
+title: "16 design studios in Poland: Branding, Interactive/Digital & more"
+description: "16 independent design studios in Poland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/poland"
 ---
 
@@ -10,10 +10,11 @@ Country
 
 # Poland
 
-15 independent design studios in Poland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
+16 independent design studios in Poland, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
 
-By discipline: [13 branding design studios in Poland](https://justadesignlist.com/country/poland/branding) (13), [9 interactive/digital design studios in Poland](https://justadesignlist.com/country/poland/interactive-digital) (9), [7 graphic design studios in Poland](https://justadesignlist.com/country/poland/graphic-design) (7), [5 packaging design studios in Poland](https://justadesignlist.com/country/poland/packaging) (5)
+By discipline: [14 branding design studios in Poland](https://justadesignlist.com/country/poland/branding) (14), [10 interactive/digital design studios in Poland](https://justadesignlist.com/country/poland/interactive-digital) (10), [7 graphic design studios in Poland](https://justadesignlist.com/country/poland/graphic-design) (7), [5 packaging design studios in Poland](https://justadesignlist.com/country/poland/packaging) (5)
 
+- [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
 - [For brands](https://justadesignlist.com/studio/for-brands) — Poznan, Genève, Poland, Switzerland
 - [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski) — Warsaw, Poland

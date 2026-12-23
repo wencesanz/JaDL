@@ -1,12 +1,12 @@
 ---
 title: "Grzegorz Sołowiński — Branding, Warsaw, Poland · Just a Design List"
-description: "Grzegorz Sołowiński: branding, graphic design and packaging practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in November 2026."
+description: "Grzegorz Sołowiński: branding, graphic design and packaging practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/grzegorz-so-owinski"
 ---
 
 # Grzegorz Sołowiński
 
-Grzegorz Sołowiński: branding, graphic design and packaging practice based in Warsaw, Poland. One of 8 studios from Warsaw on Just a Design List, added in November 2026.
+Grzegorz Sołowiński: branding, graphic design and packaging practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in November 2026.
 
 - **Discipline:** Branding, Graphic Design, Packaging, Typography
 - **City:** Warsaw
@@ -21,12 +21,12 @@ Grzegorz Sołowiński: branding, graphic design and packaging practice based in 
 
 ## More from Warsaw
 
+- [BRIGHT](https://justadesignlist.com/studio/bright)
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco)
 - [hopa studio](https://justadesignlist.com/studio/hopa-studio)
 - [Huncwot](https://justadesignlist.com/studio/huncwot)
 - [Liam Creed Studio](https://justadesignlist.com/studio/liam-creed-studio)
 - [Obys Agency](https://justadesignlist.com/studio/obys-agency)
-- [Redkroft.](https://justadesignlist.com/studio/redkroft)
 
 ---
 
