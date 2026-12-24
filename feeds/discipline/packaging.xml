@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/discipline/packaging</link>
     <description>New additions to Just a Design List: Packaging studios.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:54:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/packaging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Podpunkt</title>
+      <link>https://justadesignlist.com/studio/podpunkt</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/podpunkt</guid>
+      <pubDate>Thu, 24 Dec 2026 16:54:00 GMT</pubDate>
+      <description>Branding · Packaging · Interactive/Digital — Warsaw, Poland. https://www.podpunkt.pl</description>
+      <category>Branding</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Bodkin</title>
       <link>https://justadesignlist.com/studio/bodkin</link>
@@ -338,16 +348,6 @@
       <pubDate>Tue, 27 Oct 2026 06:46:00 GMT</pubDate>
       <description>Branding · Packaging — Copenhagen, Denmark. https://everland.dk/</description>
       <category>Branding</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Estudio Republica</title>
-      <link>https://justadesignlist.com/studio/estudio-republica</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/estudio-republica</guid>
-      <pubDate>Mon, 26 Oct 2026 16:22:00 GMT</pubDate>
-      <description>Graphic Design · Illustration · Packaging — Malaga, Spain. https://republica.work/</description>
-      <category>Graphic Design</category>
-      <category>Illustration</category>
       <category>Packaging</category>
     </item>
   </channel>

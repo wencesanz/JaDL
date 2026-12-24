@@ -1,12 +1,12 @@
 ---
 title: "BRIGHT — Branding, Warsaw, Poland · Just a Design List"
-description: "BRIGHT: branding and interactive/digital practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in December 2026."
+description: "BRIGHT: branding and interactive/digital practice based in Warsaw, Poland. One of 10 studios from Warsaw on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/bright"
 ---
 
 # BRIGHT
 
-BRIGHT: branding and interactive/digital practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in December 2026.
+BRIGHT: branding and interactive/digital practice based in Warsaw, Poland. One of 10 studios from Warsaw on Just a Design List, added in December 2026.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Warsaw

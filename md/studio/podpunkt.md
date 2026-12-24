@@ -1,0 +1,33 @@
+---
+title: "Podpunkt — Branding, Warsaw, Poland · Just a Design List"
+description: "Podpunkt: branding, packaging and interactive/digital practice based in Warsaw, Poland. One of 10 studios from Warsaw on Just a Design List, added in December 2026."
+url: "https://justadesignlist.com/studio/podpunkt"
+---
+
+# Podpunkt
+
+Podpunkt: branding, packaging and interactive/digital practice based in Warsaw, Poland. One of 10 studios from Warsaw on Just a Design List, added in December 2026.
+
+- **Discipline:** Branding, Packaging, Interactive/Digital
+- **City:** Warsaw
+- **Country:** Poland
+
+[Visit Podpunkt ↗](https://www.podpunkt.pl)
+
+- [Branding](https://justadesignlist.com/discipline/branding)
+- [Warsaw](https://justadesignlist.com/city/warsaw)
+- [Poland](https://justadesignlist.com/country/poland)
+- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe)
+
+## More from Warsaw
+
+- [BRIGHT](https://justadesignlist.com/studio/bright)
+- [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco)
+- [Grzegorz Sołowiński](https://justadesignlist.com/studio/grzegorz-so-owinski)
+- [hopa studio](https://justadesignlist.com/studio/hopa-studio)
+- [Huncwot](https://justadesignlist.com/studio/huncwot)
+- [Liam Creed Studio](https://justadesignlist.com/studio/liam-creed-studio)
+
+---
+
+From [Just a Design List](https://justadesignlist.com/), a hand-edited index of design studios. All entries as JSON: https://justadesignlist.com/studios.json

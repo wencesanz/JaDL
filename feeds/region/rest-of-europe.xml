@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/region/rest-of-europe</link>
     <description>New additions to Just a Design List: design studios in Rest of Europe.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:54:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/rest-of-europe.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Podpunkt</title>
+      <link>https://justadesignlist.com/studio/podpunkt</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/podpunkt</guid>
+      <pubDate>Thu, 24 Dec 2026 16:54:00 GMT</pubDate>
+      <description>Branding · Packaging · Interactive/Digital — Warsaw, Poland. https://www.podpunkt.pl</description>
+      <category>Branding</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>BRIGHT</title>
       <link>https://justadesignlist.com/studio/bright</link>
@@ -303,18 +313,6 @@
       <description>Interactive/Digital · Graphic Design — Paris, France. https://rxkstudio.com/</description>
       <category>Interactive/Digital</category>
       <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>Nicolás Gloazzo</title>
-      <link>https://justadesignlist.com/studio/nicolas-gloazzo</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/nicolas-gloazzo</guid>
-      <pubDate>Wed, 07 Oct 2026 06:07:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Motion · Interactive/Digital · Advertising/Campaigns — Paris, France. https://nicolasgloazzo.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
-      <category>Advertising/Campaigns</category>
     </item>
   </channel>
 </rss>

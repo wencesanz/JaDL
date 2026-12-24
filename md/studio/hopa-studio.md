@@ -1,12 +1,12 @@
 ---
 title: "hopa studio — Graphic Design, Warsaw, Poland · Just a Design List"
-description: "hopa studio: graphic design, branding and packaging practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in May 2023."
+description: "hopa studio: graphic design, branding and packaging practice based in Warsaw, Poland. One of 10 studios from Warsaw on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/hopa-studio"
 ---
 
 # hopa studio
 
-hopa studio: graphic design, branding and packaging practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in May 2023.
+hopa studio: graphic design, branding and packaging practice based in Warsaw, Poland. One of 10 studios from Warsaw on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Branding, Packaging
 - **City:** Warsaw

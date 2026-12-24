@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1510 design studios and independent designers, A to Z."
+description: "Browse the full index of 1511 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1510 studios and designers
+# All 1511 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -1044,6 +1044,7 @@ The List
 - [Plus Trente Trois](https://justadesignlist.com/studio/plus-trente-trois) — Paris, France · Branding, Graphic Design
 - [POC & PAC](https://justadesignlist.com/studio/poc-and-pac) — Melbourne, Australia · Branding, Graphic Design, Interactive/Digital, Illustration, Packaging
 - [Pocull](https://justadesignlist.com/studio/pocull) — Lausanne, Switzerland · Motion
+- [Podpunkt](https://justadesignlist.com/studio/podpunkt) — Warsaw, Poland · Branding, Packaging, Interactive/Digital
 - [Point Of Reference](https://justadesignlist.com/studio/point-of-reference) — Madrid, Spain · Branding, Graphic Design
 - [Polar, Ltda.](https://justadesignlist.com/studio/polar-ltda) — Sao Paulo, Brazil · Branding, Motion, Interactive/Digital, Packaging
 - [Polytechnic](https://justadesignlist.com/studio/polytechnic) — London, England · Graphic Design, Interactive/Digital, Typography

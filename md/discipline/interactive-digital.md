@@ -1,6 +1,6 @@
 ---
-title: "749 interactive/digital design studios worldwide, by city and country"
-description: "749 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "750 interactive/digital design studios worldwide, by city and country"
+description: "750 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Interactive/Digital
 
-749 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+750 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France

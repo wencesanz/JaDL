@@ -1,6 +1,6 @@
 ---
-title: "9 design studios in Warsaw: Branding, Interactive/Digital & more"
-description: "9 independent design studios in Warsaw, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work."
+title: "10 design studios in Warsaw: Branding, Interactive/Digital & more"
+description: "10 independent design studios in Warsaw, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/warsaw"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Warsaw
 
-9 independent design studios in Warsaw, hand-picked: branding, interactive/digital and graphic design. Each with a link to its website and work.
+10 independent design studios in Warsaw, hand-picked: branding, interactive/digital and packaging. Each with a link to its website and work.
 
-By discipline: [9 branding design studios in Warsaw](https://justadesignlist.com/city/warsaw/branding) (9), [6 interactive/digital design studios in Warsaw](https://justadesignlist.com/city/warsaw/interactive-digital) (6)
+By discipline: [10 branding design studios in Warsaw](https://justadesignlist.com/city/warsaw/branding) (10), [7 interactive/digital design studios in Warsaw](https://justadesignlist.com/city/warsaw/interactive-digital) (7), [5 packaging design studios in Warsaw](https://justadesignlist.com/city/warsaw/packaging) (5)
 
 - [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
@@ -21,6 +21,7 @@ By discipline: [9 branding design studios in Warsaw](https://justadesignlist.com
 - [Huncwot](https://justadesignlist.com/studio/huncwot) — Warsaw, Poland
 - [Liam Creed Studio](https://justadesignlist.com/studio/liam-creed-studio) — Warsaw, Poland
 - [Obys Agency](https://justadesignlist.com/studio/obys-agency) — Amsterdam, Warsaw, Berlin, The Netherlands, Poland, Germany
+- [Podpunkt](https://justadesignlist.com/studio/podpunkt) — Warsaw, Poland
 - [Redkroft.](https://justadesignlist.com/studio/redkroft) — Warsaw, Poland
 - [UNFOUND Studio](https://justadesignlist.com/studio/unfound-studio) — Warsaw, Athens, Poland, Greece
 

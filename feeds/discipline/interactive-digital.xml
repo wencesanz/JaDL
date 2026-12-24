@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/discipline/interactive-digital</link>
     <description>New additions to Just a Design List: Interactive/Digital studios.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:54:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/interactive-digital.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Podpunkt</title>
+      <link>https://justadesignlist.com/studio/podpunkt</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/podpunkt</guid>
+      <pubDate>Thu, 24 Dec 2026 16:54:00 GMT</pubDate>
+      <description>Branding · Packaging · Interactive/Digital — Warsaw, Poland. https://www.podpunkt.pl</description>
+      <category>Branding</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>BRIGHT</title>
       <link>https://justadesignlist.com/studio/bright</link>
@@ -310,18 +320,6 @@
       <category>Interactive/Digital</category>
       <category>Advertising/Campaigns</category>
       <category>Typography</category>
-    </item>
-    <item>
-      <title>Dum Dum Studio ®</title>
-      <link>https://justadesignlist.com/studio/dum-dum-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/dum-dum-studio</guid>
-      <pubDate>Mon, 16 Nov 2026 18:55:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Typography · Packaging · Interactive/Digital — Monterrey, Mexico. https://dumdum.studio</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Typography</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

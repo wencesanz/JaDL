@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/city/warsaw</link>
     <description>New additions to Just a Design List: design studios in Warsaw.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:54:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/warsaw.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Podpunkt</title>
+      <link>https://justadesignlist.com/studio/podpunkt</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/podpunkt</guid>
+      <pubDate>Thu, 24 Dec 2026 16:54:00 GMT</pubDate>
+      <description>Branding · Packaging · Interactive/Digital — Warsaw, Poland. https://www.podpunkt.pl</description>
+      <category>Branding</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>BRIGHT</title>
       <link>https://justadesignlist.com/studio/bright</link>

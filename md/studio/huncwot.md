@@ -1,12 +1,12 @@
 ---
 title: "Huncwot — Branding, Warsaw, Poland · Just a Design List"
-description: "Huncwot: branding and interactive/digital practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in May 2023."
+description: "Huncwot: branding and interactive/digital practice based in Warsaw, Poland. One of 10 studios from Warsaw on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/huncwot"
 ---
 
 # Huncwot
 
-Huncwot: branding and interactive/digital practice based in Warsaw, Poland. One of 9 studios from Warsaw on Just a Design List, added in May 2023.
+Huncwot: branding and interactive/digital practice based in Warsaw, Poland. One of 10 studios from Warsaw on Just a Design List, added in May 2023.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Warsaw

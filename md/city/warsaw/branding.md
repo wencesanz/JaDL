@@ -1,6 +1,6 @@
 ---
-title: "9 branding design studios in Warsaw"
-description: "9 independent branding studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "10 branding design studios in Warsaw"
+description: "10 independent branding studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/warsaw/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Warsaw
 
-9 independent branding studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work.
+10 independent branding studios in Warsaw, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland
 - [Dmowski&Co.](https://justadesignlist.com/studio/dmowskiandco) — Warsaw, Lublin, Poland
@@ -19,6 +19,7 @@ City · Branding
 - [Huncwot](https://justadesignlist.com/studio/huncwot) — Warsaw, Poland
 - [Liam Creed Studio](https://justadesignlist.com/studio/liam-creed-studio) — Warsaw, Poland
 - [Obys Agency](https://justadesignlist.com/studio/obys-agency) — Amsterdam, Warsaw, Berlin, The Netherlands, Poland, Germany
+- [Podpunkt](https://justadesignlist.com/studio/podpunkt) — Warsaw, Poland
 - [Redkroft.](https://justadesignlist.com/studio/redkroft) — Warsaw, Poland
 - [UNFOUND Studio](https://justadesignlist.com/studio/unfound-studio) — Warsaw, Athens, Poland, Greece
 
