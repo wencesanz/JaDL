@@ -1,6 +1,6 @@
 ---
-title: "29 typography design studios in New York"
-description: "29 independent typography studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "30 typography design studios in New York"
+description: "30 independent typography studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/typography"
 ---
 
@@ -10,7 +10,7 @@ City · Typography
 
 # Typography in New York
 
-29 independent typography studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
+30 independent typography studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
@@ -36,6 +36,7 @@ City · Typography
 - [Sasha Denisova](https://justadesignlist.com/studio/sasha-denisova) — New York, USA
 - [Super Keen](https://justadesignlist.com/studio/super-keen) — New York, USA
 - [The Collected Works](https://justadesignlist.com/studio/the-collected-works) — New York, New Orleans, USA
+- [Under After](https://justadesignlist.com/studio/under-after) — New York, USA
 - [Violet Office](https://justadesignlist.com/studio/violet-office) — Los Angeles, New York, USA
 - [Virgile Flores](https://justadesignlist.com/studio/virgile-flores) — New York, USA
 - [Ward](https://justadesignlist.com/studio/ward) — New York, USA

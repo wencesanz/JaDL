@@ -1,6 +1,6 @@
 ---
-title: "238 motion design studios worldwide, by city and country"
-description: "238 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "239 motion design studios worldwide, by city and country"
+description: "239 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/motion"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Motion
 
-238 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+239 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -195,6 +195,7 @@ Discipline
 - [Sebastian Onufszak](https://justadesignlist.com/studio/sebastian-onufszak) — Augsburg, Germany
 - [seele.studio](https://justadesignlist.com/studio/seele-studio) — Madrid, Murcia, Spain
 - [SEVEN](https://justadesignlist.com/studio/seven) — Auckland, New Zealand
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Sydney, Almaty, Germany, Australia, Kazakhstan
 - [Significant](https://justadesignlist.com/studio/significant) — London, England
 - [Smack Bang](https://justadesignlist.com/studio/smack-bang) — Sydney, Australia
@@ -211,7 +212,6 @@ Discipline
 - [Studio GD](https://justadesignlist.com/studio/studio-gd) — Copenhagen, Denmark
 - [Studio Indice](https://justadesignlist.com/studio/studio-indice) — Paris, France
 - [Studio JAM](https://justadesignlist.com/studio/studio-jam) — San Marino, San Marino
-- [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 
 ---
 

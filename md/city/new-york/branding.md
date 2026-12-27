@@ -1,6 +1,6 @@
 ---
-title: "141 branding design studios in New York"
-description: "141 independent branding studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "142 branding design studios in New York"
+description: "142 independent branding studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in New York
 
-141 independent branding studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
+142 independent branding studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -140,6 +140,7 @@ City · Branding
 - [Times Two](https://justadesignlist.com/studio/times-two) — San Francisco, New York, USA
 - [Triboro](https://justadesignlist.com/studio/triboro) — New York, USA
 - [Turner Duckworth](https://justadesignlist.com/studio/turner-duckworth) — London, New York, San Francisco, England, USA
+- [Under After](https://justadesignlist.com/studio/under-after) — New York, USA
 - [Verena Michelitsch](https://justadesignlist.com/studio/verena-michelitsch) — New York, USA
 - [View Source](https://justadesignlist.com/studio/view-source) — New York, USA
 - [Violet Office](https://justadesignlist.com/studio/violet-office) — Los Angeles, New York, USA

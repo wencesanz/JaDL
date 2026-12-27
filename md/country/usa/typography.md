@@ -1,6 +1,6 @@
 ---
-title: "51 typography design studios in USA"
-description: "51 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "52 typography design studios in USA"
+description: "52 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/typography"
 ---
 
@@ -10,7 +10,7 @@ Country · Typography
 
 # Typography in USA
 
-51 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+52 independent typography studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA
@@ -57,6 +57,7 @@ Country · Typography
 - [Study Hall](https://justadesignlist.com/studio/study-hall) — Oakland, USA
 - [Super Keen](https://justadesignlist.com/studio/super-keen) — New York, USA
 - [The Collected Works](https://justadesignlist.com/studio/the-collected-works) — New York, New Orleans, USA
+- [Under After](https://justadesignlist.com/studio/under-after) — New York, USA
 - [Violet Office](https://justadesignlist.com/studio/violet-office) — Los Angeles, New York, USA
 - [Virgile Flores](https://justadesignlist.com/studio/virgile-flores) — New York, USA
 - [Ward](https://justadesignlist.com/studio/ward) — New York, USA

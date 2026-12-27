@@ -1,6 +1,6 @@
 ---
-title: "45 design studios in Berlin: Branding, Graphic Design & more"
-description: "45 independent design studios in Berlin, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "46 design studios in Berlin: Branding, Graphic Design & more"
+description: "46 independent design studios in Berlin, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Berlin
 
-45 independent design studios in Berlin, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+46 independent design studios in Berlin, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [33 branding design studios in Berlin](https://justadesignlist.com/city/berlin/branding) (33), [28 graphic design studios in Berlin](https://justadesignlist.com/city/berlin/graphic-design) (28), [24 interactive/digital design studios in Berlin](https://justadesignlist.com/city/berlin/interactive-digital) (24), [10 packaging design studios in Berlin](https://justadesignlist.com/city/berlin/packaging) (10), [9 typography design studios in Berlin](https://justadesignlist.com/city/berlin/typography) (9), [6 advertising/campaigns design studios in Berlin](https://justadesignlist.com/city/berlin/advertising-campaigns) (6), [5 motion design studios in Berlin](https://justadesignlist.com/city/berlin/motion) (5), [5 illustration design studios in Berlin](https://justadesignlist.com/city/berlin/illustration) (5)
+By discipline: [34 branding design studios in Berlin](https://justadesignlist.com/city/berlin/branding) (34), [29 graphic design studios in Berlin](https://justadesignlist.com/city/berlin/graphic-design) (29), [25 interactive/digital design studios in Berlin](https://justadesignlist.com/city/berlin/interactive-digital) (25), [11 packaging design studios in Berlin](https://justadesignlist.com/city/berlin/packaging) (11), [9 typography design studios in Berlin](https://justadesignlist.com/city/berlin/typography) (9), [6 advertising/campaigns design studios in Berlin](https://justadesignlist.com/city/berlin/advertising-campaigns) (6), [6 motion design studios in Berlin](https://justadesignlist.com/city/berlin/motion) (6), [5 illustration design studios in Berlin](https://justadesignlist.com/city/berlin/illustration) (5)
 
 - [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt) — Berlin, Germany
 - [Autostrada Studios](https://justadesignlist.com/studio/autostrada-studios) — Berlin, Germany
@@ -45,6 +45,7 @@ By discipline: [33 branding design studios in Berlin](https://justadesignlist.co
 - [PDB](https://justadesignlist.com/studio/pdb) — Berlin, Germany
 - [Ruska Martín Associates](https://justadesignlist.com/studio/ruska-martin-associates) — Berlin, Valencia, Germany, Spain
 - [Sam Taylor](https://justadesignlist.com/studio/sam-taylor) — London, Berlin, England, Germany
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Sydney, Almaty, Germany, Australia, Kazakhstan
 - [Sometimes Always](https://justadesignlist.com/studio/sometimes-always) — Berlin, Germany
 - [Spark Studio](https://justadesignlist.com/studio/spark-studio) — Berlin, Germany

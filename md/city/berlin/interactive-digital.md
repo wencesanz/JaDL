@@ -1,6 +1,6 @@
 ---
-title: "24 interactive/digital design studios in Berlin"
-description: "24 independent interactive/digital studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "25 interactive/digital design studios in Berlin"
+description: "25 independent interactive/digital studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Berlin
 
-24 independent interactive/digital studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
+25 independent interactive/digital studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt) — Berlin, Germany
 - [Autostrada Studios](https://justadesignlist.com/studio/autostrada-studios) — Berlin, Germany
@@ -28,6 +28,7 @@ City · Interactive/Digital
 - [Obby & Jappari](https://justadesignlist.com/studio/obby-and-jappari) — Frankfurt, Berlin, Germany
 - [Obys Agency](https://justadesignlist.com/studio/obys-agency) — Amsterdam, Warsaw, Berlin, The Netherlands, Poland, Germany
 - [Sam Taylor](https://justadesignlist.com/studio/sam-taylor) — London, Berlin, England, Germany
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Sydney, Almaty, Germany, Australia, Kazakhstan
 - [Stan Hema](https://justadesignlist.com/studio/stan-hema) — Berlin, Germany
 - [Studio Jacob Lindblad](https://justadesignlist.com/studio/studio-jacob-lindblad) — Berlin, Germany

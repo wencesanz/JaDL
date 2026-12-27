@@ -1,6 +1,6 @@
 ---
-title: "98 graphic design studios in New York"
-description: "98 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "99 graphic design studios in New York"
+description: "99 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in New York
 
-98 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
+99 independent graphic design studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
@@ -98,6 +98,7 @@ City · Graphic Design
 - [Team](https://justadesignlist.com/studio/team) — New York, USA
 - [The Collected Works](https://justadesignlist.com/studio/the-collected-works) — New York, New Orleans, USA
 - [Triboro](https://justadesignlist.com/studio/triboro) — New York, USA
+- [Under After](https://justadesignlist.com/studio/under-after) — New York, USA
 - [unfun](https://justadesignlist.com/studio/unfun) — Berlin, New York, Germany, USA
 - [Verena Michelitsch](https://justadesignlist.com/studio/verena-michelitsch) — New York, USA
 - [Violet Office](https://justadesignlist.com/studio/violet-office) — Los Angeles, New York, USA

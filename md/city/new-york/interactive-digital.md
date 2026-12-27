@@ -1,6 +1,6 @@
 ---
-title: "85 interactive/digital design studios in New York"
-description: "85 independent interactive/digital studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "86 interactive/digital design studios in New York"
+description: "86 independent interactive/digital studios in New York, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/new-york/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in New York
 
-85 independent interactive/digital studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
+86 independent interactive/digital studios in New York, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
 - [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
@@ -88,6 +88,7 @@ City · Interactive/Digital
 - [The Design Office of David McGillivray](https://justadesignlist.com/studio/the-design-office-of-david-mcgillivray) — New York, USA
 - [The Future Forward](https://justadesignlist.com/studio/the-future-forward) — New York, Miami, USA
 - [Times Two](https://justadesignlist.com/studio/times-two) — San Francisco, New York, USA
+- [Under After](https://justadesignlist.com/studio/under-after) — New York, USA
 - [View Source](https://justadesignlist.com/studio/view-source) — New York, USA
 - [Violet Office](https://justadesignlist.com/studio/violet-office) — Los Angeles, New York, USA
 - [W—E studio](https://justadesignlist.com/studio/w-e-studio) — Zurich, New York, Switzerland, USA

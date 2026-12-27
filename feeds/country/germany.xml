@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/country/germany</link>
     <description>New additions to Just a Design List: design studios in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 08:29:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:52:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/germany.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SHIO</title>
+      <link>https://justadesignlist.com/studio/shio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/shio</guid>
+      <pubDate>Sun, 27 Dec 2026 17:52:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Interactive/Digital · Motion — Berlin, Germany. https://shioinc.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+      <category>Motion</category>
+    </item>
     <item>
       <title>Studio Chapeaux</title>
       <link>https://justadesignlist.com/studio/studio-chapeaux</link>
@@ -309,16 +321,6 @@
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
       <category>Typography</category>
-    </item>
-    <item>
-      <title>JUNO</title>
-      <link>https://justadesignlist.com/studio/juno</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/juno</guid>
-      <pubDate>Sun, 16 Aug 2026 13:43:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital · Advertising/Campaigns — Hamburg, Germany. https://juno-hamburg.com/</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Advertising/Campaigns</category>
     </item>
   </channel>
 </rss>

@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1511 design studios and independent designers, A to Z."
+description: "Browse the full index of 1513 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1511 studios and designers
+# All 1513 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -1179,6 +1179,7 @@ The List
 - [Shannon Lim](https://justadesignlist.com/studio/shannon-lim) — Singapore · Branding, Graphic Design
 - [Shaz Madani Studio](https://justadesignlist.com/studio/shaz-madani-studio) — London, England · Graphic Design
 - [Shine](https://justadesignlist.com/studio/shine) — Glasgow, Scotland · Branding, Interactive/Digital, Graphic Design
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany · Branding, Graphic Design, Packaging, Interactive/Digital, Motion
 - [SHORE](https://justadesignlist.com/studio/shore) — Seattle, USA · Branding, Interactive/Digital
 - [Shoreditch Design](https://justadesignlist.com/studio/shoreditch-design) — London, England · Los Angeles, USA · Melbourne, Australia · Branding, Interactive/Digital
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Germany · Sydney, Australia · Almaty, Kazakhstan · Branding, Graphic Design, Motion, Interactive/Digital
@@ -1438,6 +1439,7 @@ The List
 - [U–P](https://justadesignlist.com/studio/u-p) — Melbourne, Australia · Graphic Design, Branding, Interactive/Digital
 - [U.I.WD.](https://justadesignlist.com/studio/u-i-wd) — Sao Paulo, Brazil · Branding, Packaging
 - [Ufficio](https://justadesignlist.com/studio/ufficio) — Buenos Aires, Argentina · Branding, Graphic Design, Illustration, Packaging, Interactive/Digital
+- [Under After](https://justadesignlist.com/studio/under-after) — New York, USA · Branding, Graphic Design, Typography, Interactive/Digital
 - [underbau](https://justadesignlist.com/studio/underbau) — Madrid, Spain · Graphic Design
 - [Underline](https://justadesignlist.com/studio/underline) — Toronto, Canada · Branding
 - [UNFOUND Studio](https://justadesignlist.com/studio/unfound-studio) — Warsaw, Poland · Athens, Greece · Branding, Graphic Design, Motion, Interactive/Digital

@@ -1,6 +1,6 @@
 ---
-title: "52 interactive/digital design studios in Germany"
-description: "52 independent interactive/digital studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "53 interactive/digital design studios in Germany"
+description: "53 independent interactive/digital studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Germany
 
-52 independent interactive/digital studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
+53 independent interactive/digital studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
@@ -54,6 +54,7 @@ Country · Interactive/Digital
 - [Schwarz+Matt](https://justadesignlist.com/studio/schwarz-matt) — Dortmund, Germany
 - [SERIOUS.BUSINESS](https://justadesignlist.com/studio/serious-business) — Munich, Germany
 - [Serve and Volley](https://justadesignlist.com/studio/serve-and-volley) — Cologne, Germany
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Sydney, Almaty, Germany, Australia, Kazakhstan
 - [Stan Hema](https://justadesignlist.com/studio/stan-hema) — Berlin, Germany
 - [Studio Chapeaux](https://justadesignlist.com/studio/studio-chapeaux) — Hamburg, Germany

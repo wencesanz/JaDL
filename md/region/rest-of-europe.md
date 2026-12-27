@@ -1,6 +1,6 @@
 ---
-title: "394 design studios in the rest of Europe: Branding, Graphic Design & more"
-description: "394 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "395 design studios in the rest of Europe: Branding, Graphic Design & more"
+description: "395 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/rest-of-europe"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of Europe
 
-394 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+395 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany

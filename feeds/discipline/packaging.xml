@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/discipline/packaging</link>
     <description>New additions to Just a Design List: Packaging studios.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:54:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:52:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/packaging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SHIO</title>
+      <link>https://justadesignlist.com/studio/shio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/shio</guid>
+      <pubDate>Sun, 27 Dec 2026 17:52:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Interactive/Digital · Motion — Berlin, Germany. https://shioinc.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+      <category>Motion</category>
+    </item>
     <item>
       <title>Podpunkt</title>
       <link>https://justadesignlist.com/studio/podpunkt</link>
@@ -340,15 +352,6 @@
       <category>Branding</category>
       <category>Packaging</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Everland</title>
-      <link>https://justadesignlist.com/studio/everland</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/everland</guid>
-      <pubDate>Tue, 27 Oct 2026 06:46:00 GMT</pubDate>
-      <description>Branding · Packaging — Copenhagen, Denmark. https://everland.dk/</description>
-      <category>Branding</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,6 @@
 ---
-title: "22 packaging design studios in Germany"
-description: "22 independent packaging studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "23 packaging design studios in Germany"
+description: "23 independent packaging studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in Germany
 
-22 independent packaging studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
+23 independent packaging studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [buero ®S](https://justadesignlist.com/studio/buero-s) — Düsseldorf, Germany
@@ -30,6 +30,7 @@ Country · Packaging
 - [Rocket & Wing](https://justadesignlist.com/studio/rocket-and-wing) — Hamburg, Germany
 - [Rogge und Pott Design](https://justadesignlist.com/studio/rogge-und-pott-design) — Hamburg, Germany
 - [Ruska Martín Associates](https://justadesignlist.com/studio/ruska-martin-associates) — Berlin, Valencia, Germany, Spain
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Stan Hema](https://justadesignlist.com/studio/stan-hema) — Berlin, Germany
 - [Studio Chapeaux](https://justadesignlist.com/studio/studio-chapeaux) — Hamburg, Germany
 - [Studio Jacob Lindblad](https://justadesignlist.com/studio/studio-jacob-lindblad) — Berlin, Germany

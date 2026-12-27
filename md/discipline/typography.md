@@ -1,6 +1,6 @@
 ---
-title: "198 typography design studios worldwide, by city and country"
-description: "198 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "199 typography design studios worldwide, by city and country"
+description: "199 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/typography"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Typography
 
-198 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+199 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -195,6 +195,7 @@ Discipline
 - [Turbo™](https://justadesignlist.com/studio/turbo) — Poznan, Berlin, Poland, Germany
 - [TwoPoints.Net](https://justadesignlist.com/studio/twopoints-net) — Barcelona, Hamburg, Spain, Germany
 - [TYPO72TYPO](https://justadesignlist.com/studio/typo72typo) — Oxfordshire, England
+- [Under After](https://justadesignlist.com/studio/under-after) — New York, USA
 - [Vasava](https://justadesignlist.com/studio/vasava) — Barcelona, Spain
 - [Velvele](https://justadesignlist.com/studio/velvele) — Milan, Italy
 - [Violaine et Jérémy](https://justadesignlist.com/studio/violaine-et-jeremy) — Paris, France

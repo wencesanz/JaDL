@@ -5,8 +5,19 @@
     <link>https://justadesignlist.com/discipline/typography</link>
     <description>New additions to Just a Design List: Typography studios.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:57:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/typography.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Under After</title>
+      <link>https://justadesignlist.com/studio/under-after</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/under-after</guid>
+      <pubDate>Sun, 27 Dec 2026 17:57:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Interactive/Digital — New York, USA. https://underafter.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Benjamin Tuttle</title>
       <link>https://justadesignlist.com/studio/benjamin-tuttle</link>
@@ -324,18 +335,6 @@
       <category>Typography</category>
       <category>Packaging</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Redo Bureau</title>
-      <link>https://justadesignlist.com/studio/redo-bureau</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/redo-bureau</guid>
-      <pubDate>Tue, 15 Sep 2026 15:31:00 GMT</pubDate>
-      <description>Graphic Design · Interactive/Digital · Illustration · Typography · Packaging — Buenos Aires, Argentina. https://redobureau.com/</description>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Illustration</category>
-      <category>Typography</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

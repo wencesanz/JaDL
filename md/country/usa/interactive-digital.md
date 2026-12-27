@@ -1,6 +1,6 @@
 ---
-title: "165 interactive/digital design studios in USA"
-description: "165 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "166 interactive/digital design studios in USA"
+description: "166 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in USA
 
-165 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+166 independent interactive/digital studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Adam Ho, I.S.P.](https://justadesignlist.com/studio/adam-ho-i-s-p) — New York, USA
 - [All True](https://justadesignlist.com/studio/all-true) — Springfield, USA
@@ -163,6 +163,7 @@ Country · Interactive/Digital
 - [TinyWins](https://justadesignlist.com/studio/tinywins) — Santa Monica, USA
 - [Tolleson](https://justadesignlist.com/studio/tolleson) — Sausalito, USA
 - [Tractorbeam](https://justadesignlist.com/studio/tractorbeam) — Dallas, USA
+- [Under After](https://justadesignlist.com/studio/under-after) — New York, USA
 - [View Source](https://justadesignlist.com/studio/view-source) — New York, USA
 - [Violet Office](https://justadesignlist.com/studio/violet-office) — Los Angeles, New York, USA
 - [W—E studio](https://justadesignlist.com/studio/w-e-studio) — Zurich, New York, Switzerland, USA

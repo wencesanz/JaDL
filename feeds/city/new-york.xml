@@ -5,8 +5,19 @@
     <link>https://justadesignlist.com/city/new-york</link>
     <description>New additions to Just a Design List: design studios in New York.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:57:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/new-york.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Under After</title>
+      <link>https://justadesignlist.com/studio/under-after</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/under-after</guid>
+      <pubDate>Sun, 27 Dec 2026 17:57:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Interactive/Digital — New York, USA. https://underafter.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Benjamin Tuttle</title>
       <link>https://justadesignlist.com/studio/benjamin-tuttle</link>
@@ -304,17 +315,6 @@
       <category>Interactive/Digital</category>
       <category>Motion</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Better Half</title>
-      <link>https://justadesignlist.com/studio/better-half</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/better-half</guid>
-      <pubDate>Tue, 01 Sep 2026 10:18:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Advertising/Campaigns · Motion — New York, USA. https://bttrhlf.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Advertising/Campaigns</category>
-      <category>Motion</category>
     </item>
   </channel>
 </rss>

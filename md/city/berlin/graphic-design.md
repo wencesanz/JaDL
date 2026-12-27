@@ -1,6 +1,6 @@
 ---
-title: "28 graphic design studios in Berlin"
-description: "28 independent graphic design studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "29 graphic design studios in Berlin"
+description: "29 independent graphic design studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Berlin
 
-28 independent graphic design studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
+29 independent graphic design studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Autostrada Studios](https://justadesignlist.com/studio/autostrada-studios) — Berlin, Germany
 - [Carla Palette](https://justadesignlist.com/studio/carla-palette) — Berlin, Germany
@@ -31,6 +31,7 @@ City · Graphic Design
 - [Ondřej Báchor](https://justadesignlist.com/studio/ondrej-bachor) — Berlin, Germany
 - [PDB](https://justadesignlist.com/studio/pdb) — Berlin, Germany
 - [Ruska Martín Associates](https://justadesignlist.com/studio/ruska-martin-associates) — Berlin, Valencia, Germany, Spain
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Sydney, Almaty, Germany, Australia, Kazakhstan
 - [Sometimes Always](https://justadesignlist.com/studio/sometimes-always) — Berlin, Germany
 - [Studio Gruhl](https://justadesignlist.com/studio/studio-gruhl) — Berlin, Germany

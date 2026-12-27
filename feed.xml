@@ -5,8 +5,31 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:51:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:58:07 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Under After</title>
+      <link>https://underafter.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/under-after</guid>
+      <pubDate>Sun, 27 Dec 2026 17:57:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Interactive/Digital — New York, USA.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>SHIO</title>
+      <link>https://shioinc.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/shio</guid>
+      <pubDate>Sun, 27 Dec 2026 17:52:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Interactive/Digital · Motion — Berlin, Germany.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+      <category>Motion</category>
+    </item>
     <item>
       <title>Podpunkt</title>
       <link>https://www.podpunkt.pl</link>
@@ -280,24 +303,6 @@
       <description>Branding · Graphic Design — Sydney, Australia.</description>
       <category>Branding</category>
       <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>Cyphr</title>
-      <link>https://www.cyphr.studio/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/cyphr</guid>
-      <pubDate>Wed, 25 Nov 2026 22:13:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital — London, England.</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Herendi Artemisio</title>
-      <link>http://herendiartemisio.ch/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/herendi-artemisio</guid>
-      <pubDate>Wed, 25 Nov 2026 22:11:00 GMT</pubDate>
-      <description>Graphic Design · Interactive/Digital — Zurich, Switzerland.</description>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

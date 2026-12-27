@@ -1,10 +1,10 @@
 ---
 title: "Just a Design List — A curated directory of design practices"
-description: "A slow, curated index of design studios and independent designers. 1511 entries across 178 countries."
+description: "A slow, curated index of design studios and independent designers. 1513 entries across 178 countries."
 url: "https://justadesignlist.com/"
 ---
 
-# 1511 design studios and independent designers, collected without ranking.
+# 1513 design studios and independent designers, collected without ranking.
 
 A working index of studios and independent designers whose practice the editor finds worth returning to. Entries are collected slowly, without ranking, and each is kept short on purpose — a pointer, not a review. Navigate by discipline, geography, or simply read it as a list.
 
@@ -12,6 +12,8 @@ A working index of studios and independent designers whose practice the editor f
 
 ## Recent additions
 
+- [Under After](https://justadesignlist.com/studio/under-after) — New York, USA
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Podpunkt](https://justadesignlist.com/studio/podpunkt) — Warsaw, Poland
 - [BRIGHT](https://justadesignlist.com/studio/bright) — Warsaw, Poland
 - [BNPNE](https://justadesignlist.com/studio/bnpne) — San Diego, USA
@@ -30,17 +32,15 @@ A working index of studios and independent designers whose practice the editor f
 - [Jersey](https://justadesignlist.com/studio/jersey) — Paris, France
 - [Ortolan](https://justadesignlist.com/studio/ortolan) — Melbourne, Australia
 - [Oscar Pico](https://justadesignlist.com/studio/oscar-pico) — Madrid, Spain
-- [Amanda Guo](https://justadesignlist.com/studio/amanda-guo) — New York, USA
-- [Casey Roarty Studio](https://justadesignlist.com/studio/casey-roarty-studio) — Oxfordshire, England
 
 ## By discipline
 
-- [Branding](https://justadesignlist.com/discipline/branding) (1200)
-- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (927)
-- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (750)
-- [Packaging](https://justadesignlist.com/discipline/packaging) (476)
-- [Motion](https://justadesignlist.com/discipline/motion) (238)
-- [Typography](https://justadesignlist.com/discipline/typography) (198)
+- [Branding](https://justadesignlist.com/discipline/branding) (1202)
+- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (929)
+- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (752)
+- [Packaging](https://justadesignlist.com/discipline/packaging) (477)
+- [Motion](https://justadesignlist.com/discipline/motion) (239)
+- [Typography](https://justadesignlist.com/discipline/typography) (199)
 - [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (146)
 - [Illustration](https://justadesignlist.com/discipline/illustration) (116)
 - [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (20)
@@ -49,18 +49,18 @@ A working index of studios and independent designers whose practice the editor f
 
 - [Iberia](https://justadesignlist.com/region/iberia) (205)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (247)
-- [North America](https://justadesignlist.com/region/north-america) (358)
+- [North America](https://justadesignlist.com/region/north-america) (359)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Oceania](https://justadesignlist.com/region/oceania) (97)
-- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (394)
+- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (395)
 - [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (98)
 
 ## Most represented countries
 
-- [USA](https://justadesignlist.com/country/usa) (345)
+- [USA](https://justadesignlist.com/country/usa) (346)
 - [England](https://justadesignlist.com/country/england) (251)
 - [Spain](https://justadesignlist.com/country/spain) (203)
-- [Germany](https://justadesignlist.com/country/germany) (100)
+- [Germany](https://justadesignlist.com/country/germany) (101)
 - [Australia](https://justadesignlist.com/country/australia) (95)
 - [France](https://justadesignlist.com/country/france) (88)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)

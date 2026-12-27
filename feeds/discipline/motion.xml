@@ -5,8 +5,20 @@
     <link>https://justadesignlist.com/discipline/motion</link>
     <description>New additions to Just a Design List: Motion studios.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:52:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/motion.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SHIO</title>
+      <link>https://justadesignlist.com/studio/shio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/shio</guid>
+      <pubDate>Sun, 27 Dec 2026 17:52:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Interactive/Digital · Motion — Berlin, Germany. https://shioinc.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Interactive/Digital</category>
+      <category>Motion</category>
+    </item>
     <item>
       <title>Bodkin</title>
       <link>https://justadesignlist.com/studio/bodkin</link>
@@ -341,17 +353,6 @@
       <category>Motion</category>
       <category>Interactive/Digital</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Tricota</title>
-      <link>https://justadesignlist.com/studio/tricota</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/tricota</guid>
-      <pubDate>Thu, 01 Oct 2026 08:12:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital · Motion · Packaging — Buenos Aires, Argentina. https://www.tricota.com.ar/</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Motion</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

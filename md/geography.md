@@ -12,18 +12,18 @@ Geography
 
 - [Iberia](https://justadesignlist.com/region/iberia) (205)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (247)
-- [North America](https://justadesignlist.com/region/north-america) (358)
+- [North America](https://justadesignlist.com/region/north-america) (359)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Oceania](https://justadesignlist.com/region/oceania) (97)
-- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (394)
+- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (395)
 - [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (98)
 
 ## Countries
 
-- [USA](https://justadesignlist.com/country/usa) (345)
+- [USA](https://justadesignlist.com/country/usa) (346)
 - [England](https://justadesignlist.com/country/england) (251)
 - [Spain](https://justadesignlist.com/country/spain) (203)
-- [Germany](https://justadesignlist.com/country/germany) (100)
+- [Germany](https://justadesignlist.com/country/germany) (101)
 - [Australia](https://justadesignlist.com/country/australia) (95)
 - [France](https://justadesignlist.com/country/france) (88)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)
@@ -88,14 +88,14 @@ Geography
 ## Cities
 
 - [London](https://justadesignlist.com/city/london) (201)
-- [New York](https://justadesignlist.com/city/new-york) (175)
+- [New York](https://justadesignlist.com/city/new-york) (176)
 - [Barcelona](https://justadesignlist.com/city/barcelona) (95)
 - [Paris](https://justadesignlist.com/city/paris) (75)
 - [Los Angeles](https://justadesignlist.com/city/los-angeles) (59)
 - [Melbourne](https://justadesignlist.com/city/melbourne) (54)
 - [Madrid](https://justadesignlist.com/city/madrid) (53)
+- [Berlin](https://justadesignlist.com/city/berlin) (46)
 - [Amsterdam](https://justadesignlist.com/city/amsterdam) (45)
-- [Berlin](https://justadesignlist.com/city/berlin) (45)
 - [Stockholm](https://justadesignlist.com/city/stockholm) (41)
 - [San Francisco](https://justadesignlist.com/city/san-francisco) (36)
 - [Copenhagen](https://justadesignlist.com/city/copenhagen) (34)

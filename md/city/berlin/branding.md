@@ -1,6 +1,6 @@
 ---
-title: "33 branding design studios in Berlin"
-description: "33 independent branding studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "34 branding design studios in Berlin"
+description: "34 independent branding studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/berlin/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Berlin
 
-33 independent branding studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
+34 independent branding studios in Berlin, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [AN® an.jetzt](https://justadesignlist.com/studio/an-an-jetzt) — Berlin, Germany
 - [Bureau for Visual Affairs](https://justadesignlist.com/studio/bureau-for-visual-affairs) — London, Berlin, England, Germany
@@ -34,6 +34,7 @@ City · Branding
 - [PDB](https://justadesignlist.com/studio/pdb) — Berlin, Germany
 - [Ruska Martín Associates](https://justadesignlist.com/studio/ruska-martin-associates) — Berlin, Valencia, Germany, Spain
 - [Sam Taylor](https://justadesignlist.com/studio/sam-taylor) — London, Berlin, England, Germany
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Sydney, Almaty, Germany, Australia, Kazakhstan
 - [Spark Studio](https://justadesignlist.com/studio/spark-studio) — Berlin, Germany
 - [Stan Hema](https://justadesignlist.com/studio/stan-hema) — Berlin, Germany

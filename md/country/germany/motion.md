@@ -1,6 +1,6 @@
 ---
-title: "14 motion design studios in Germany"
-description: "14 independent motion studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "15 motion design studios in Germany"
+description: "15 independent motion studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/motion"
 ---
 
@@ -10,7 +10,7 @@ Country · Motion
 
 # Motion in Germany
 
-14 independent motion studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
+15 independent motion studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [CATK](https://justadesignlist.com/studio/catk) — Berlin, Germany
 - [EIGA](https://justadesignlist.com/studio/eiga) — Hamburg, Germany
@@ -24,6 +24,7 @@ Country · Motion
 - [Nordost](https://justadesignlist.com/studio/nordost) — Vienna, Salzburg, Austria, Germany
 - [Obys Agency](https://justadesignlist.com/studio/obys-agency) — Amsterdam, Warsaw, Berlin, The Netherlands, Poland, Germany
 - [Sebastian Onufszak](https://justadesignlist.com/studio/sebastian-onufszak) — Augsburg, Germany
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Sydney, Almaty, Germany, Australia, Kazakhstan
 - [YENCE Studio](https://justadesignlist.com/studio/yence-studio) — Tübingen, Los Angeles, Germany, USA
 

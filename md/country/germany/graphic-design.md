@@ -1,6 +1,6 @@
 ---
-title: "65 graphic design studios in Germany"
-description: "65 independent graphic design studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "66 graphic design studios in Germany"
+description: "66 independent graphic design studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/germany/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Germany
 
-65 independent graphic design studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
+66 independent graphic design studios in Germany, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
@@ -61,6 +61,7 @@ Country · Graphic Design
 - [Schwarz+Matt](https://justadesignlist.com/studio/schwarz-matt) — Dortmund, Germany
 - [Sebastian Onufszak](https://justadesignlist.com/studio/sebastian-onufszak) — Augsburg, Germany
 - [Serve and Volley](https://justadesignlist.com/studio/serve-and-volley) — Cologne, Germany
+- [SHIO](https://justadesignlist.com/studio/shio) — Berlin, Germany
 - [Shuka](https://justadesignlist.com/studio/shuka) — Berlin, Sydney, Almaty, Germany, Australia, Kazakhstan
 - [Sometimes Always](https://justadesignlist.com/studio/sometimes-always) — Berlin, Germany
 - [stapelberg&fritz](https://justadesignlist.com/studio/stapelbergandfritz) — Stuttgart, Germany

@@ -10,8 +10,8 @@ Browse
 
 7 regions represented across the index.
 
-- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (394)
-- [North America](https://justadesignlist.com/region/north-america) (358)
+- [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (395)
+- [North America](https://justadesignlist.com/region/north-america) (359)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (247)
 - [Iberia](https://justadesignlist.com/region/iberia) (205)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
