@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1513 design studios and independent designers, A to Z."
+description: "Browse the full index of 1514 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1513 studios and designers
+# All 1514 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -1337,6 +1337,7 @@ The List
 - [Studio Tillack Knöll](https://justadesignlist.com/studio/studio-tillack-knoll) — Stuttgart, Germany · Branding, Graphic Design
 - [Studio TipTop](https://justadesignlist.com/studio/studio-tiptop) — Graz, Austria · Branding, Graphic Design, Interactive/Digital, Packaging
 - [Studio Tyrell](https://justadesignlist.com/studio/studio-tyrell) — Brighton, England · Branding, Packaging, Graphic Design, Interactive/Digital
+- [Studio Vacarme](https://justadesignlist.com/studio/studio-vacarme) — Paris, France · Graphic Design, Interactive/Digital, Typography
 - [Studio Vedèt](https://justadesignlist.com/studio/studio-vedet) — Milan, Italy · Graphic Design, Interactive/Digital, Branding, Packaging, Motion
 - [Studio Vicente Granger](https://justadesignlist.com/studio/studio-vicente-granger) — Paris, France · Branding, Graphic Design
 - [STUDIO WAN](https://justadesignlist.com/studio/studio-wan) — London, England · Branding, Graphic Design, Interactive/Digital, Packaging

@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/region/rest-of-europe</link>
     <description>New additions to Just a Design List: design studios in Rest of Europe.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:35:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/rest-of-europe.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio Vacarme</title>
+      <link>https://justadesignlist.com/studio/studio-vacarme</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-vacarme</guid>
+      <pubDate>Mon, 28 Dec 2026 08:35:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital · Typography — Paris, France. https://studiovacarme.com</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+    </item>
     <item>
       <title>SHIO</title>
       <link>https://justadesignlist.com/studio/shio</link>
@@ -305,17 +315,6 @@
       <pubDate>Mon, 19 Oct 2026 09:36:00 GMT</pubDate>
       <description>Graphic Design — Lugano, Switzerland. https://www.studio11x1.ch/</description>
       <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>Saint-Lazare</title>
-      <link>https://justadesignlist.com/studio/saint-lazare</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/saint-lazare</guid>
-      <pubDate>Wed, 14 Oct 2026 14:42:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Packaging — Paris, France. https://saint-lazare.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

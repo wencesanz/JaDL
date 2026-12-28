@@ -1,6 +1,6 @@
 ---
-title: "50 graphic design studios in Paris"
-description: "50 independent graphic design studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "51 graphic design studios in Paris"
+description: "51 independent graphic design studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/paris/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Paris
 
-50 independent graphic design studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work.
+51 independent graphic design studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Akatre](https://justadesignlist.com/studio/akatre) — Paris, France
 - [Antoine Peltier](https://justadesignlist.com/studio/antoine-peltier) — Paris, France
@@ -55,6 +55,7 @@ City · Graphic Design
 - [Studio Ghazaal Vojdani](https://justadesignlist.com/studio/studio-ghazaal-vojdani) — Paris, France
 - [Studio Indice](https://justadesignlist.com/studio/studio-indice) — Paris, France
 - [Studio Jimbo](https://justadesignlist.com/studio/studio-jimbo) — Paris, France
+- [Studio Vacarme](https://justadesignlist.com/studio/studio-vacarme) — Paris, France
 - [Studio Vicente Granger](https://justadesignlist.com/studio/studio-vicente-granger) — Paris, France
 - [Violaine et Jérémy](https://justadesignlist.com/studio/violaine-et-jeremy) — Paris, France
 - [Walk A Thought](https://justadesignlist.com/studio/walk-a-thought) — Paris, France

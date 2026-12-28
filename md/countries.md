@@ -15,7 +15,7 @@ Browse
 - [Spain](https://justadesignlist.com/country/spain) (203)
 - [Germany](https://justadesignlist.com/country/germany) (101)
 - [Australia](https://justadesignlist.com/country/australia) (95)
-- [France](https://justadesignlist.com/country/france) (88)
+- [France](https://justadesignlist.com/country/france) (89)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)
 - [Canada](https://justadesignlist.com/country/canada) (59)
 - [Switzerland](https://justadesignlist.com/country/switzerland) (59)

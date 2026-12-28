@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/discipline/graphic-design</link>
     <description>New additions to Just a Design List: Graphic Design studios.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:57:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:35:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/graphic-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio Vacarme</title>
+      <link>https://justadesignlist.com/studio/studio-vacarme</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-vacarme</guid>
+      <pubDate>Mon, 28 Dec 2026 08:35:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital · Typography — Paris, France. https://studiovacarme.com</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+    </item>
     <item>
       <title>Under After</title>
       <link>https://justadesignlist.com/studio/under-after</link>
@@ -315,17 +325,6 @@
       <category>Graphic Design</category>
       <category>Typography</category>
       <category>Motion</category>
-    </item>
-    <item>
-      <title>THIRD HORIZON Studios®</title>
-      <link>https://justadesignlist.com/studio/third-horizon-studios</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/third-horizon-studios</guid>
-      <pubDate>Mon, 16 Nov 2026 19:00:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Motion · Interactive/Digital — London, England. https://www.thirdhorizonstudios.com</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

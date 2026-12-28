@@ -1,6 +1,6 @@
 ---
-title: "199 typography design studios worldwide, by city and country"
-description: "199 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "200 typography design studios worldwide, by city and country"
+description: "200 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/typography"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Typography
 
-199 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+200 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -183,6 +183,7 @@ Discipline
 - [Studio Robert Holmkvist](https://justadesignlist.com/studio/studio-robert-holmkvist) — Avesta, Sweden
 - [Studio Sly](https://justadesignlist.com/studio/studio-sly) — Melbourne, Australia
 - [Studio Substrata](https://justadesignlist.com/studio/studio-substrata) — Melbourne, Australia
+- [Studio Vacarme](https://justadesignlist.com/studio/studio-vacarme) — Paris, France
 - [Study Hall](https://justadesignlist.com/studio/study-hall) — Oakland, USA
 - [Super Keen](https://justadesignlist.com/studio/super-keen) — New York, USA
 - [superscript²](https://justadesignlist.com/studio/superscript2) — Lyon, France

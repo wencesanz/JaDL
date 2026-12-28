@@ -1,6 +1,6 @@
 ---
-title: "35 interactive/digital design studios in Paris"
-description: "35 independent interactive/digital studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "36 interactive/digital design studios in Paris"
+description: "36 independent interactive/digital studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/paris/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Paris
 
-35 independent interactive/digital studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work.
+36 independent interactive/digital studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [Antoine Peltier](https://justadesignlist.com/studio/antoine-peltier) — Paris, France
@@ -43,6 +43,7 @@ City · Interactive/Digital
 - [Source.paris](https://justadesignlist.com/studio/source-paris) — Paris, France
 - [Studio Indice](https://justadesignlist.com/studio/studio-indice) — Paris, France
 - [Studio Jarvis](https://justadesignlist.com/studio/studio-jarvis) — Berlin, Paris, Germany, France
+- [Studio Vacarme](https://justadesignlist.com/studio/studio-vacarme) — Paris, France
 - [vaadigm](https://justadesignlist.com/studio/vaadigm) — Paris, France
 - [Walk A Thought](https://justadesignlist.com/studio/walk-a-thought) — Paris, France
 - [Yorgo&Co.](https://justadesignlist.com/studio/yorgoandco) — Paris, France

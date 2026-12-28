@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/city/paris</link>
     <description>New additions to Just a Design List: design studios in Paris.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:35:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/paris.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio Vacarme</title>
+      <link>https://justadesignlist.com/studio/studio-vacarme</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-vacarme</guid>
+      <pubDate>Mon, 28 Dec 2026 08:35:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital · Typography — Paris, France. https://studiovacarme.com</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+    </item>
     <item>
       <title>Kaer Studio</title>
       <link>https://justadesignlist.com/studio/kaer-studio</link>
@@ -298,17 +308,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>monopo</title>
-      <link>https://justadesignlist.com/studio/monopo</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/monopo</guid>
-      <pubDate>Tue, 12 May 2026 18:23:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Motion · Advertising/Campaigns — London, England. https://monopo.london/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Motion</category>
-      <category>Advertising/Campaigns</category>
     </item>
   </channel>
 </rss>

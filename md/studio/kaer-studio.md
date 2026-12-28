@@ -1,12 +1,12 @@
 ---
 title: "Kaer Studio — Branding, Paris, France · Just a Design List"
-description: "Kaer Studio: branding, graphic design and packaging practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in December 2026."
+description: "Kaer Studio: branding, graphic design and packaging practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/kaer-studio"
 ---
 
 # Kaer Studio
 
-Kaer Studio: branding, graphic design and packaging practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in December 2026.
+Kaer Studio: branding, graphic design and packaging practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in December 2026.
 
 - **Discipline:** Branding, Graphic Design, Packaging, Interactive/Digital
 - **City:** Paris

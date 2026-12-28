@@ -13,7 +13,7 @@ Browse
 - [London](https://justadesignlist.com/city/london) (201)
 - [New York](https://justadesignlist.com/city/new-york) (176)
 - [Barcelona](https://justadesignlist.com/city/barcelona) (95)
-- [Paris](https://justadesignlist.com/city/paris) (75)
+- [Paris](https://justadesignlist.com/city/paris) (76)
 - [Los Angeles](https://justadesignlist.com/city/los-angeles) (59)
 - [Melbourne](https://justadesignlist.com/city/melbourne) (54)
 - [Madrid](https://justadesignlist.com/city/madrid) (53)

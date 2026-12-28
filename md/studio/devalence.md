@@ -1,12 +1,12 @@
 ---
 title: "deValence — Graphic Design, Paris, France · Just a Design List"
-description: "deValence: graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023."
+description: "deValence: graphic design practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/devalence"
 ---
 
 # deValence
 
-deValence: graphic design practice based in Paris, France. One of 75 studios from Paris on Just a Design List, added in May 2023.
+deValence: graphic design practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Paris

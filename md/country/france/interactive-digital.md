@@ -1,6 +1,6 @@
 ---
-title: "44 interactive/digital design studios in France"
-description: "44 independent interactive/digital studios in France, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "45 interactive/digital design studios in France"
+description: "45 independent interactive/digital studios in France, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/france/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in France
 
-44 independent interactive/digital studios in France, hand-picked for Just a Design List. Each with a link to its website and work.
+45 independent interactive/digital studios in France, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [adaaap](https://justadesignlist.com/studio/adaaap) — Bordeaux, France
@@ -51,6 +51,7 @@ Country · Interactive/Digital
 - [Studio Fables](https://justadesignlist.com/studio/studio-fables) — Montreuil, France
 - [Studio Indice](https://justadesignlist.com/studio/studio-indice) — Paris, France
 - [Studio Jarvis](https://justadesignlist.com/studio/studio-jarvis) — Berlin, Paris, Germany, France
+- [Studio Vacarme](https://justadesignlist.com/studio/studio-vacarme) — Paris, France
 - [vaadigm](https://justadesignlist.com/studio/vaadigm) — Paris, France
 - [Walk A Thought](https://justadesignlist.com/studio/walk-a-thought) — Paris, France
 - [William Lyall](https://justadesignlist.com/studio/william-lyall) — London, Marseille, England, France

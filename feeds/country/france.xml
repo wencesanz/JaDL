@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/country/france</link>
     <description>New additions to Just a Design List: design studios in France.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:35:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/france.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio Vacarme</title>
+      <link>https://justadesignlist.com/studio/studio-vacarme</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-vacarme</guid>
+      <pubDate>Mon, 28 Dec 2026 08:35:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital · Typography — Paris, France. https://studiovacarme.com</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+    </item>
     <item>
       <title>Kaer Studio</title>
       <link>https://justadesignlist.com/studio/kaer-studio</link>
@@ -300,14 +310,6 @@
       <description>Branding · Advertising/Campaigns · Interactive/Digital — Paris, France. https://www.noth.in/</description>
       <category>Branding</category>
       <category>Advertising/Campaigns</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Chris Biron</title>
-      <link>https://justadesignlist.com/studio/chris-biron</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/chris-biron</guid>
-      <pubDate>Wed, 22 Jul 2026 09:29:00 GMT</pubDate>
-      <description>Interactive/Digital — Bordeaux, France. https://biron.io/</description>
       <category>Interactive/Digital</category>
     </item>
   </channel>

@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:22:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:52:44 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio Vacarme</title>
+      <link>https://studiovacarme.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/studio-vacarme</guid>
+      <pubDate>Mon, 28 Dec 2026 08:35:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital · Typography — Paris, France.</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Typography</category>
+    </item>
     <item>
       <title>Under After</title>
       <link>https://underafter.com</link>
@@ -294,15 +304,6 @@
       <pubDate>Thu, 26 Nov 2026 15:12:00 GMT</pubDate>
       <description>Industrial Design — Istanbul, Turkey.</description>
       <category>Industrial Design</category>
-    </item>
-    <item>
-      <title>Jeremy Matthews design</title>
-      <link>https://miaandjem.com/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/jeremy-matthews-design</guid>
-      <pubDate>Wed, 25 Nov 2026 22:18:00 GMT</pubDate>
-      <description>Branding · Graphic Design — Sydney, Australia.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
     </item>
   </channel>
 </rss>
