@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1514 design studios and independent designers, A to Z."
+description: "Browse the full index of 1516 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1514 studios and designers
+# All 1516 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -30,6 +30,7 @@ The List
 - [781studio](https://justadesignlist.com/studio/781studio) — Medellin, Colombia · Branding, Packaging
 - [7D8](https://justadesignlist.com/studio/7d8) — Salt Lake City, USA · Graphic Design
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia · Branding, Advertising/Campaigns, Interactive/Digital, Motion
+- [A little too much](https://justadesignlist.com/studio/a-little-too-much) — Las Rozas de Madrid, Spain · Branding, Graphic Design, Motion, Interactive/Digital
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England · Graphic Design, Typography
 - [aad](https://justadesignlist.com/studio/aad) — Dublin, Ireland · Branding, Motion
 - [Aaron Lowell Denton](https://justadesignlist.com/studio/aaron-lowell-denton) — Bloomington, USA · Graphic Design
@@ -989,6 +990,7 @@ The List
 - [OTTO Creative Studio](https://justadesignlist.com/studio/otto-creative-studio) — Leeds, England · Branding, Graphic Design, Advertising/Campaigns, Packaging, Motion, Interactive/Digital
 - [Our Polite Society](https://justadesignlist.com/studio/our-polite-society) — Stockholm, Sweden · Montreal, Canada · Hamburg, Germany · Graphic Design, Typography
 - [Output](https://justadesignlist.com/studio/output) — London, England · Branding, Graphic Design, Motion, Interactive/Digital
+- [Oveja & Remi Packaging Design](https://justadesignlist.com/studio/oveja-and-remi-packaging-design) — Mendoza, Argentina · Boulder, USA · Packaging, Branding
 - [Overhaus](https://justadesignlist.com/studio/overhaus) — Bergen, Norway · Branding, Graphic Design, Illustration
 - [Overline](https://justadesignlist.com/studio/overline) — Moscow, USA · Branding, Interactive/Digital
 - [Overtone ®](https://justadesignlist.com/studio/overtone) — Aarhus, Denmark · Branding, Interactive/Digital, Typography, Motion

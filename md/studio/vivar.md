@@ -1,12 +1,12 @@
 ---
 title: "Vivar — Branding, Bahía Blanca, Argentina · Just a Design List"
-description: "Vivar: branding, graphic design and illustration practice based in Bahía Blanca, Argentina. The only studio from Bahía Blanca, one of 13 from Argentina on Just a Design List, added in June 2026."
+description: "Vivar: branding, graphic design and illustration practice based in Bahía Blanca, Argentina. The only studio from Bahía Blanca, one of 14 from Argentina on Just a Design List, added in June 2026."
 url: "https://justadesignlist.com/studio/vivar"
 ---
 
 # Vivar
 
-Vivar: branding, graphic design and illustration practice based in Bahía Blanca, Argentina. The only studio from Bahía Blanca, one of 13 from Argentina on Just a Design List, added in June 2026.
+Vivar: branding, graphic design and illustration practice based in Bahía Blanca, Argentina. The only studio from Bahía Blanca, one of 14 from Argentina on Just a Design List, added in June 2026.
 
 - **Discipline:** Branding, Graphic Design, Illustration
 - **City:** Bahía Blanca

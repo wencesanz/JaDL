@@ -1,12 +1,12 @@
 ---
 title: "Moxie Sozo — Branding, Boulder, USA · Just a Design List"
-description: "Moxie Sozo: branding, packaging and illustration practice based in Boulder, USA. One of 2 studios from Boulder on Just a Design List, added in September 2026."
+description: "Moxie Sozo: branding, packaging and illustration practice based in Boulder, USA. One of 3 studios from Boulder on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/moxie-sozo"
 ---
 
 # Moxie Sozo
 
-Moxie Sozo: branding, packaging and illustration practice based in Boulder, USA. One of 2 studios from Boulder on Just a Design List, added in September 2026.
+Moxie Sozo: branding, packaging and illustration practice based in Boulder, USA. One of 3 studios from Boulder on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Packaging, Illustration, Interactive/Digital
 - **City:** Boulder
@@ -22,6 +22,7 @@ Moxie Sozo: branding, packaging and illustration practice based in Boulder, USA.
 ## More from Boulder
 
 - [Berger & Föhr](https://justadesignlist.com/studio/berger-and-fohr)
+- [Oveja & Remi Packaging Design](https://justadesignlist.com/studio/oveja-and-remi-packaging-design)
 
 ---
 

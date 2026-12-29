@@ -1,6 +1,6 @@
 ---
-title: "239 motion design studios worldwide, by city and country"
-description: "239 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "240 motion design studios worldwide, by city and country"
+description: "240 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/motion"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Motion
 
-239 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+240 independent motion studios and designers from 43 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -20,6 +20,7 @@ Discipline
 - [20/20](https://justadesignlist.com/studio/20-20) — Helsinki, Finland
 - [27b](https://justadesignlist.com/studio/27b) — Amsterdam, The Netherlands
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
+- [A little too much](https://justadesignlist.com/studio/a-little-too-much) — Las Rozas de Madrid, Spain
 - [aad](https://justadesignlist.com/studio/aad) — Dublin, Ireland
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [ACRE](https://justadesignlist.com/studio/acre) — London, England
@@ -211,7 +212,6 @@ Discipline
 - [Studio Dumbar](https://justadesignlist.com/studio/studio-dumbar) — Rotterdam, The Netherlands
 - [Studio GD](https://justadesignlist.com/studio/studio-gd) — Copenhagen, Denmark
 - [Studio Indice](https://justadesignlist.com/studio/studio-indice) — Paris, France
-- [Studio JAM](https://justadesignlist.com/studio/studio-jam) — San Marino, San Marino
 
 ---
 

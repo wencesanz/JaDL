@@ -1,6 +1,6 @@
 ---
-title: "156 branding design studios in Spain"
-description: "156 independent branding studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "157 branding design studios in Spain"
+description: "157 independent branding studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/spain/branding"
 ---
 
@@ -10,8 +10,9 @@ Country · Branding
 
 # Branding in Spain
 
-156 independent branding studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
+157 independent branding studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
 
+- [A little too much](https://justadesignlist.com/studio/a-little-too-much) — Las Rozas de Madrid, Spain
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Ang Studio®](https://justadesignlist.com/studio/ang-studio) — Bilbao, Spain
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain

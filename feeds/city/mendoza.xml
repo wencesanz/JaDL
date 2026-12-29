@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Design studios in Mendoza · Just a Design List</title>
+    <link>https://justadesignlist.com/city/mendoza</link>
+    <description>New additions to Just a Design List: design studios in Mendoza.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 29 Dec 2026 16:36:00 GMT</lastBuildDate>
+    <atom:link href="https://justadesignlist.com/feeds/city/mendoza.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Oveja &amp; Remi Packaging Design</title>
+      <link>https://justadesignlist.com/studio/oveja-and-remi-packaging-design</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/oveja-and-remi-packaging-design</guid>
+      <pubDate>Tue, 29 Dec 2026 16:36:00 GMT</pubDate>
+      <description>Packaging · Branding — Mendoza, Argentina. https://ovejaremi.com</description>
+      <category>Packaging</category>
+      <category>Branding</category>
+    </item>
+  </channel>
+</rss>

@@ -1,6 +1,6 @@
 ---
-title: "9 branding design studios in Argentina"
-description: "9 independent branding studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "10 branding design studios in Argentina"
+description: "10 independent branding studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/argentina/branding"
 ---
 
@@ -10,12 +10,13 @@ Country · Branding
 
 # Branding in Argentina
 
-9 independent branding studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work.
+10 independent branding studios in Argentina, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
 - [Asís](https://justadesignlist.com/studio/asis) — Buenos Aires, Argentina
 - [Kinoto Studio](https://justadesignlist.com/studio/kinoto-studio) — Buenos Aires, Argentina
 - [Los Caballos Design Studio](https://justadesignlist.com/studio/los-caballos-design-studio) — Buenos Aires, Argentina
+- [Oveja & Remi Packaging Design](https://justadesignlist.com/studio/oveja-and-remi-packaging-design) — Mendoza, Boulder, Argentina, USA
 - [Qué Cálido](https://justadesignlist.com/studio/que-calido) — Colegiales, Albuquerque, Argentina, USA
 - [Tricota](https://justadesignlist.com/studio/tricota) — Buenos Aires, Argentina
 - [tridimage](https://justadesignlist.com/studio/tridimage) — Buenos Aires, Argentina

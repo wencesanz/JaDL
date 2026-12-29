@@ -1,6 +1,6 @@
 ---
-title: "1202 branding design studios worldwide, by city and country"
-description: "1202 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "1204 branding design studios worldwide, by city and country"
+description: "1204 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/branding"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Branding
 
-1202 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+1204 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -32,6 +32,7 @@ Discipline
 - [50,000feet](https://justadesignlist.com/studio/50-000feet) — Chicago, New York, USA
 - [781studio](https://justadesignlist.com/studio/781studio) — Medellin, Colombia
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
+- [A little too much](https://justadesignlist.com/studio/a-little-too-much) — Las Rozas de Madrid, Spain
 - [aad](https://justadesignlist.com/studio/aad) — Dublin, Ireland
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
@@ -211,7 +212,6 @@ Discipline
 - [Carla Palette](https://justadesignlist.com/studio/carla-palette) — Berlin, Germany
 - [Carles Rodrigo](https://justadesignlist.com/studio/carles-rodrigo) — Valencia, Spain
 - [Carpenter Collective](https://justadesignlist.com/studio/carpenter-collective) — Kansas City, USA
-- [Cartlidge Levene](https://justadesignlist.com/studio/cartlidge-levene) — London, England
 
 ---
 

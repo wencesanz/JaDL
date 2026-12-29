@@ -1,6 +1,6 @@
 ---
-title: "110 packaging design studios in USA"
-description: "110 independent packaging studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "111 packaging design studios in USA"
+description: "111 independent packaging studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/packaging"
 ---
 
@@ -10,7 +10,7 @@ Country · Packaging
 
 # Packaging in USA
 
-110 independent packaging studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+111 independent packaging studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [50,000feet](https://justadesignlist.com/studio/50-000feet) — Chicago, New York, USA
 - [Acquazzone](https://justadesignlist.com/studio/acquazzone) — San Francisco, USA
@@ -82,6 +82,7 @@ Country · Packaging
 - [NR2154](https://justadesignlist.com/studio/nr2154) — New York, Copenhagen, Paris, USA, Denmark, France
 - [Object-Matter](https://justadesignlist.com/studio/object-matter) — Los Angeles, USA
 - [One Design Company](https://justadesignlist.com/studio/one-design-company) — Chicago, USA
+- [Oveja & Remi Packaging Design](https://justadesignlist.com/studio/oveja-and-remi-packaging-design) — Mendoza, Boulder, Argentina, USA
 - [Parker Studio](https://justadesignlist.com/studio/parker-studio) — Seattle, USA
 - [Pearlfisher](https://justadesignlist.com/studio/pearlfisher) — London, New York, England, USA
 - [Perky Bros](https://justadesignlist.com/studio/perky-bros) — Nashville, USA

@@ -1,28 +1,28 @@
 ---
 title: "Geography · Just a Design List"
-description: "Where the studios are: 178 countries and 316 cities, on a world map and by region."
+description: "Where the studios are: 178 countries and 318 cities, on a world map and by region."
 url: "https://justadesignlist.com/geography"
 ---
 
 Geography
 
-# Studios across 64 countries and 316 cities
+# Studios across 64 countries and 318 cities
 
 ## Regions
 
-- [Iberia](https://justadesignlist.com/region/iberia) (205)
+- [Iberia](https://justadesignlist.com/region/iberia) (206)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (247)
 - [North America](https://justadesignlist.com/region/north-america) (359)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Oceania](https://justadesignlist.com/region/oceania) (97)
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (396)
-- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (98)
+- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (99)
 
 ## Countries
 
-- [USA](https://justadesignlist.com/country/usa) (346)
+- [USA](https://justadesignlist.com/country/usa) (347)
 - [England](https://justadesignlist.com/country/england) (251)
-- [Spain](https://justadesignlist.com/country/spain) (203)
+- [Spain](https://justadesignlist.com/country/spain) (204)
 - [Germany](https://justadesignlist.com/country/germany) (101)
 - [Australia](https://justadesignlist.com/country/australia) (95)
 - [France](https://justadesignlist.com/country/france) (89)
@@ -43,7 +43,7 @@ Geography
 - [Greece](https://justadesignlist.com/country/greece) (16)
 - [Mexico](https://justadesignlist.com/country/mexico) (16)
 - [Scotland](https://justadesignlist.com/country/scotland) (15)
-- [Argentina](https://justadesignlist.com/country/argentina) (13)
+- [Argentina](https://justadesignlist.com/country/argentina) (14)
 - [Brazil](https://justadesignlist.com/country/brazil) (13)
 - [Japan](https://justadesignlist.com/country/japan) (12)
 - [South Korea](https://justadesignlist.com/country/south-korea) (12)

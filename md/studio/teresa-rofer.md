@@ -1,12 +1,12 @@
 ---
 title: "Teresa Rofer — Motion, Spain · Just a Design List"
-description: "Teresa Rofer: motion practice based in Spain. One of 203 from Spain on Just a Design List, added in August 2026."
+description: "Teresa Rofer: motion practice based in Spain. One of 204 from Spain on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/teresa-rofer"
 ---
 
 # Teresa Rofer
 
-Teresa Rofer: motion practice based in Spain. One of 203 from Spain on Just a Design List, added in August 2026.
+Teresa Rofer: motion practice based in Spain. One of 204 from Spain on Just a Design List, added in August 2026.
 
 - **Discipline:** Motion
 - **Country:** Spain
@@ -20,11 +20,11 @@ Teresa Rofer: motion practice based in Spain. One of 203 from Spain on Just a De
 ## More from Iberia
 
 - [327](https://justadesignlist.com/studio/327)
+- [A little too much](https://justadesignlist.com/studio/a-little-too-much)
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one)
 - [and atelier](https://justadesignlist.com/studio/and-atelier)
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio)
 - [Ang Studio®](https://justadesignlist.com/studio/ang-studio)
-- [Anna Bosch](https://justadesignlist.com/studio/anna-bosch)
 
 ---
 

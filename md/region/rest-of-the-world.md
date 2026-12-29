@@ -1,6 +1,6 @@
 ---
-title: "98 design studios in the rest of the world: Branding, Graphic Design & more"
-description: "98 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
+title: "99 design studios in the rest of the world: Branding, Graphic Design & more"
+description: "99 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/rest-of-the-world"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of the world
 
-98 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
+99 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [++hellohello](https://justadesignlist.com/studio/hellohello) — Montevideo, Uruguay
@@ -76,6 +76,7 @@ Region
 - [Oleg Vishnevsky](https://justadesignlist.com/studio/oleg-vishnevsky) — Tbilisi, Georgia
 - [Ordinary People](https://justadesignlist.com/studio/ordinary-people) — Seoul, New York, South Korea, USA
 - [ori studio](https://justadesignlist.com/studio/ori-studio) — Beijing, China
+- [Oveja & Remi Packaging Design](https://justadesignlist.com/studio/oveja-and-remi-packaging-design) — Mendoza, Boulder, Argentina, USA
 - [Parámetro Studio](https://justadesignlist.com/studio/parametro-studio) — Monterrey, New York, Paris, Madrid, Mexico, USA, France, Spain
 - [Polar, Ltda.](https://justadesignlist.com/studio/polar-ltda) — Sao Paulo, Brazil
 - [Practice Theory](https://justadesignlist.com/studio/practice-theory) — Geylang, Ho Chi Minh City, Singapore, Vietnam

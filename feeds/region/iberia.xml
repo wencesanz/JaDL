@@ -5,8 +5,19 @@
     <link>https://justadesignlist.com/region/iberia</link>
     <description>New additions to Just a Design List: design studios in Iberia.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:51:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:30:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/iberia.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A little too much</title>
+      <link>https://justadesignlist.com/studio/a-little-too-much</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/a-little-too-much</guid>
+      <pubDate>Tue, 29 Dec 2026 16:30:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital — Las Rozas de Madrid, Spain. https://alittletoomuch.es</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Oscar Pico</title>
       <link>https://justadesignlist.com/studio/oscar-pico</link>
@@ -309,15 +320,6 @@
       <category>Interactive/Digital</category>
       <category>Packaging</category>
       <category>Illustration</category>
-    </item>
-    <item>
-      <title>Meireis</title>
-      <link>https://justadesignlist.com/studio/meireis</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/meireis</guid>
-      <pubDate>Tue, 28 Jul 2026 08:20:00 GMT</pubDate>
-      <description>Graphic Design · Interactive/Digital — Porto, Portugal. https://meireis.com/</description>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

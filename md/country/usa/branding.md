@@ -1,6 +1,6 @@
 ---
-title: "277 branding design studios in USA"
-description: "277 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "278 branding design studios in USA"
+description: "278 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in USA
 
-277 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+278 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -192,6 +192,7 @@ Country · Branding
 - [order](https://justadesignlist.com/studio/order) — New York, USA
 - [Otherway](https://justadesignlist.com/studio/otherway) — London, San Francisco, England, USA
 - [OTM©](https://justadesignlist.com/studio/otm) — New York, USA
+- [Oveja & Remi Packaging Design](https://justadesignlist.com/studio/oveja-and-remi-packaging-design) — Mendoza, Boulder, Argentina, USA
 - [Overline](https://justadesignlist.com/studio/overline) — Moscow, USA
 - [Parasol](https://justadesignlist.com/studio/parasol) — Stockholm, Barcelona, New York, Sweden, Spain, USA
 - [Parker Studio](https://justadesignlist.com/studio/parker-studio) — Seattle, USA

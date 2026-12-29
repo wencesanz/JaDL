@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Design studios in Las Rozas de Madrid · Just a Design List</title>
+    <link>https://justadesignlist.com/city/las-rozas-de-madrid</link>
+    <description>New additions to Just a Design List: design studios in Las Rozas de Madrid.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 29 Dec 2026 16:30:00 GMT</lastBuildDate>
+    <atom:link href="https://justadesignlist.com/feeds/city/las-rozas-de-madrid.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A little too much</title>
+      <link>https://justadesignlist.com/studio/a-little-too-much</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/a-little-too-much</guid>
+      <pubDate>Tue, 29 Dec 2026 16:30:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital — Las Rozas de Madrid, Spain. https://alittletoomuch.es</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+    </item>
+  </channel>
+</rss>

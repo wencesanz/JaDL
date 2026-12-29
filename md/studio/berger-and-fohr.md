@@ -1,12 +1,12 @@
 ---
 title: "Berger & Föhr — Branding, Boulder, USA · Just a Design List"
-description: "Berger & Föhr: branding practice based in Boulder, USA. One of 2 studios from Boulder on Just a Design List, added in June 2023."
+description: "Berger & Föhr: branding practice based in Boulder, USA. One of 3 studios from Boulder on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/berger-and-fohr"
 ---
 
 # Berger & Föhr
 
-Berger & Föhr: branding practice based in Boulder, USA. One of 2 studios from Boulder on Just a Design List, added in June 2023.
+Berger & Föhr: branding practice based in Boulder, USA. One of 3 studios from Boulder on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding
 - **City:** Boulder
@@ -22,6 +22,7 @@ Berger & Föhr: branding practice based in Boulder, USA. One of 2 studios from B
 ## More from Boulder
 
 - [Moxie Sozo](https://justadesignlist.com/studio/moxie-sozo)
+- [Oveja & Remi Packaging Design](https://justadesignlist.com/studio/oveja-and-remi-packaging-design)
 
 ---
 

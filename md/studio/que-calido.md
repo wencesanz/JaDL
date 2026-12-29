@@ -1,12 +1,12 @@
 ---
 title: "Qué Cálido — Branding, Colegiales, Argentina · Just a Design List"
-description: "Qué Cálido: branding and packaging practice based in Colegiales, Argentina. The only studio from Colegiales, one of 13 from Argentina on Just a Design List, added in May 2026."
+description: "Qué Cálido: branding and packaging practice based in Colegiales, Argentina. The only studio from Colegiales, one of 14 from Argentina on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/que-calido"
 ---
 
 # Qué Cálido
 
-Qué Cálido: branding and packaging practice based in Colegiales, Argentina. The only studio from Colegiales, one of 13 from Argentina on Just a Design List, added in May 2026.
+Qué Cálido: branding and packaging practice based in Colegiales, Argentina. The only studio from Colegiales, one of 14 from Argentina on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Packaging
 - **City:** Colegiales, Albuquerque

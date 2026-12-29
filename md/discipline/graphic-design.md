@@ -1,6 +1,6 @@
 ---
-title: "930 graphic design studios worldwide, by city and country"
-description: "930 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "931 graphic design studios worldwide, by city and country"
+description: "931 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Graphic Design
 
-930 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+931 independent graphic design studios and designers from 55 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [(Studio) Lotta Nieminen](https://justadesignlist.com/studio/studio-lotta-nieminen) — Helsinki, Finland
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
@@ -22,6 +22,7 @@ Discipline
 - [2VSN Studio](https://justadesignlist.com/studio/2vsn-studio) — Brescia, Italy
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [7D8](https://justadesignlist.com/studio/7d8) — Salt Lake City, USA
+- [A little too much](https://justadesignlist.com/studio/a-little-too-much) — Las Rozas de Madrid, Spain
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England
 - [Aaron Lowell Denton](https://justadesignlist.com/studio/aaron-lowell-denton) — Bloomington, USA
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
@@ -211,7 +212,6 @@ Discipline
 - [creanet](https://justadesignlist.com/studio/creanet) — Malaga, Spain
 - [Crowd.Digital](https://justadesignlist.com/studio/crowd-digital) — Barcelona, Spain
 - [Crown Creative](https://justadesignlist.com/studio/crown-creative) — New York, London, Belfast, USA, England, Northern Ireland
-- [CRV by Josiah Craven](https://justadesignlist.com/studio/crv-by-josiah-craven) — Manchester, England
 
 ---
 

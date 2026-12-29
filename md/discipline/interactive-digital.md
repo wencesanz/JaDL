@@ -1,6 +1,6 @@
 ---
-title: "753 interactive/digital design studios worldwide, by city and country"
-description: "753 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "754 interactive/digital design studios worldwide, by city and country"
+description: "754 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Interactive/Digital
 
-753 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+754 independent interactive/digital studios and designers from 58 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -24,6 +24,7 @@ Discipline
 - [2VSN Studio](https://justadesignlist.com/studio/2vsn-studio) — Brescia, Italy
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [A Friend of Mine](https://justadesignlist.com/studio/a-friend-of-mine) — Melbourne, Australia
+- [A little too much](https://justadesignlist.com/studio/a-little-too-much) — Las Rozas de Madrid, Spain
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [ACCOMPANY](https://justadesignlist.com/studio/accompany) — Sydney, Australia
 - [ACRE](https://justadesignlist.com/studio/acre) — London, England
@@ -211,7 +212,6 @@ Discipline
 - [ENVOY](https://justadesignlist.com/studio/envoy) — Irvine, USA
 - [Eremo](https://justadesignlist.com/studio/eremo) — Milan, Italy
 - [Erik Jonsson](https://justadesignlist.com/studio/erik-jonsson) — San Francisco, USA
-- [Erretres](https://justadesignlist.com/studio/erretres) — Madrid, Brussels, Spain, Belgium
 
 ---
 

@@ -8,7 +8,7 @@ Browse
 
 # Cities
 
-316 cities represented across the index.
+318 cities represented across the index.
 
 - [London](https://justadesignlist.com/city/london) (201)
 - [New York](https://justadesignlist.com/city/new-york) (176)
@@ -90,6 +90,7 @@ Browse
 - [Beijing](https://justadesignlist.com/city/beijing) (3)
 - [Belfast](https://justadesignlist.com/city/belfast) (3)
 - [Bern](https://justadesignlist.com/city/bern) (3)
+- [Boulder](https://justadesignlist.com/city/boulder) (3)
 - [Brescia](https://justadesignlist.com/city/brescia) (3)
 - [Brisbane](https://justadesignlist.com/city/brisbane) (3)
 - [Denver](https://justadesignlist.com/city/denver) (3)
@@ -113,7 +114,6 @@ Browse
 - [Bergen](https://justadesignlist.com/city/bergen) (2)
 - [Bilbao](https://justadesignlist.com/city/bilbao) (2)
 - [Boston](https://justadesignlist.com/city/boston) (2)
-- [Boulder](https://justadesignlist.com/city/boulder) (2)
 - [Bournemouth](https://justadesignlist.com/city/bournemouth) (2)
 - [Bristol](https://justadesignlist.com/city/bristol) (2)
 - [Cádiz](https://justadesignlist.com/city/cadiz) (2)
@@ -235,6 +235,7 @@ Browse
 - [Kaunas](https://justadesignlist.com/city/kaunas) (1)
 - [Koln](https://justadesignlist.com/city/koln) (1)
 - [Kortrijk](https://justadesignlist.com/city/kortrijk) (1)
+- [Las Rozas de Madrid](https://justadesignlist.com/city/las-rozas-de-madrid) (1)
 - [Leeuwarden](https://justadesignlist.com/city/leeuwarden) (1)
 - [Leipzig](https://justadesignlist.com/city/leipzig) (1)
 - [Liege](https://justadesignlist.com/city/liege) (1)
@@ -253,6 +254,7 @@ Browse
 - [Marseille](https://justadesignlist.com/city/marseille) (1)
 - [Medellin](https://justadesignlist.com/city/medellin) (1)
 - [Mediona](https://justadesignlist.com/city/mediona) (1)
+- [Mendoza](https://justadesignlist.com/city/mendoza) (1)
 - [Mono](https://justadesignlist.com/city/mono) (1)
 - [Montreuil](https://justadesignlist.com/city/montreuil) (1)
 - [Münster](https://justadesignlist.com/city/munster) (1)

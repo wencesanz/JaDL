@@ -5,8 +5,28 @@
     <link>https://justadesignlist.com/discipline/branding</link>
     <description>New additions to Just a Design List: Branding studios.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:57:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:36:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/branding.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Oveja &amp; Remi Packaging Design</title>
+      <link>https://justadesignlist.com/studio/oveja-and-remi-packaging-design</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/oveja-and-remi-packaging-design</guid>
+      <pubDate>Tue, 29 Dec 2026 16:36:00 GMT</pubDate>
+      <description>Packaging · Branding — Mendoza, Argentina. https://ovejaremi.com</description>
+      <category>Packaging</category>
+      <category>Branding</category>
+    </item>
+    <item>
+      <title>A little too much</title>
+      <link>https://justadesignlist.com/studio/a-little-too-much</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/a-little-too-much</guid>
+      <pubDate>Tue, 29 Dec 2026 16:30:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Motion · Interactive/Digital — Las Rozas de Madrid, Spain. https://alittletoomuch.es</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Motion</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Under After</title>
       <link>https://justadesignlist.com/studio/under-after</link>
@@ -301,29 +321,6 @@
       <description>Branding · Advertising/Campaigns — London, England. https://fluoro.london</description>
       <category>Branding</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Antennae Studio</title>
-      <link>https://justadesignlist.com/studio/antennae-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/antennae-studio</guid>
-      <pubDate>Thu, 19 Nov 2026 09:05:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Typography · Packaging — London, England. https://antennae.studio</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Typography</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Roots</title>
-      <link>https://justadesignlist.com/studio/roots</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/roots</guid>
-      <pubDate>Wed, 18 Nov 2026 08:24:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Packaging — Singapore, Singapore. https://www.whererootsare.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

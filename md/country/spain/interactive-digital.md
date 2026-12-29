@@ -1,6 +1,6 @@
 ---
-title: "78 interactive/digital design studios in Spain"
-description: "78 independent interactive/digital studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "79 interactive/digital design studios in Spain"
+description: "79 independent interactive/digital studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/spain/interactive-digital"
 ---
 
@@ -10,8 +10,9 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Spain
 
-78 independent interactive/digital studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
+79 independent interactive/digital studios in Spain, hand-picked for Just a Design List. Each with a link to its website and work.
 
+- [A little too much](https://justadesignlist.com/studio/a-little-too-much) — Las Rozas de Madrid, Spain
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [Anna Bosch](https://justadesignlist.com/studio/anna-bosch) — Banyoles, Spain
 - [Antennae Studio](https://justadesignlist.com/studio/antennae-studio) — London, Madrid, England, Spain

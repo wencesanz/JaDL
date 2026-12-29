@@ -1,6 +1,6 @@
 ---
-title: "2 design studios in Boulder: Branding, Illustration & more"
-description: "2 independent design studios in Boulder, hand-picked: branding, illustration and interactive/digital. Each with a link to its website and work."
+title: "3 design studios in Boulder: Branding, Packaging & more"
+description: "3 independent design studios in Boulder, hand-picked: branding, packaging and illustration. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/boulder"
 ---
 
@@ -10,10 +10,11 @@ City
 
 # Boulder
 
-2 independent design studios in Boulder, hand-picked: branding, illustration and interactive/digital. Each with a link to its website and work.
+3 independent design studios in Boulder, hand-picked: branding, packaging and illustration. Each with a link to its website and work.
 
 - [Berger & Föhr](https://justadesignlist.com/studio/berger-and-fohr) — Boulder, USA
 - [Moxie Sozo](https://justadesignlist.com/studio/moxie-sozo) — Boulder, USA
+- [Oveja & Remi Packaging Design](https://justadesignlist.com/studio/oveja-and-remi-packaging-design) — Mendoza, Boulder, Argentina, USA
 
 ---
 

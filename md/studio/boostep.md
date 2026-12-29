@@ -1,12 +1,12 @@
 ---
 title: "Boostep — Industrial Design, Mar del Plata, Argentina · Just a Design List"
-description: "Boostep: industrial design practice based in Mar del Plata, Argentina. The only studio from Mar del Plata, one of 13 from Argentina on Just a Design List, added in October 2026."
+description: "Boostep: industrial design practice based in Mar del Plata, Argentina. The only studio from Mar del Plata, one of 14 from Argentina on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/boostep"
 ---
 
 # Boostep
 
-Boostep: industrial design practice based in Mar del Plata, Argentina. The only studio from Mar del Plata, one of 13 from Argentina on Just a Design List, added in October 2026.
+Boostep: industrial design practice based in Mar del Plata, Argentina. The only studio from Mar del Plata, one of 14 from Argentina on Just a Design List, added in October 2026.
 
 - **Discipline:** Industrial Design
 - **City:** Mar del Plata

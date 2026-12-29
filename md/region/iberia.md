@@ -1,6 +1,6 @@
 ---
-title: "205 design studios in Iberia: Branding, Graphic Design & more"
-description: "205 independent design studios in Iberia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "206 design studios in Iberia: Branding, Graphic Design & more"
+description: "206 independent design studios in Iberia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/iberia"
 ---
 
@@ -10,9 +10,10 @@ Region
 
 # Iberia
 
-205 independent design studios in Iberia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+206 independent design studios in Iberia, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
+- [A little too much](https://justadesignlist.com/studio/a-little-too-much) — Las Rozas de Madrid, Spain
 - [An Audience of One](https://justadesignlist.com/studio/an-audience-of-one) — Madrid, Spain
 - [and atelier](https://justadesignlist.com/studio/and-atelier) — Porto, Portugal
 - [Andrei Robu Studio](https://justadesignlist.com/studio/andrei-robu-studio) — Barcelona, Spain
@@ -211,7 +212,6 @@ Region
 - [Utopicum](https://justadesignlist.com/studio/utopicum) — Alicante, Spain
 - [V–A Studio](https://justadesignlist.com/studio/v-a-studio) — Lisbon, Portugal
 - [Vasava](https://justadesignlist.com/studio/vasava) — Barcelona, Spain
-- [vengavale](https://justadesignlist.com/studio/vengavale) — Madrid, Spain
 
 ---
 
