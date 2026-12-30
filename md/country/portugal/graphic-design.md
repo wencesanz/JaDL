@@ -1,6 +1,6 @@
 ---
-title: "15 graphic design studios in Portugal"
-description: "15 independent graphic design studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "16 graphic design studios in Portugal"
+description: "16 independent graphic design studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/portugal/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Portugal
 
-15 independent graphic design studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work.
+16 independent graphic design studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [and atelier](https://justadesignlist.com/studio/and-atelier) — Porto, Portugal
@@ -26,6 +26,7 @@ Country · Graphic Design
 - [Odd works](https://justadesignlist.com/studio/odd-works) — Lisbon, London, Portugal, England
 - [Onda Studio](https://justadesignlist.com/studio/onda-studio) — Braga, Portugal
 - [Studio Berga](https://justadesignlist.com/studio/studio-berga) — Lisbon, Brussels, Portugal, Belgium
+- [Tales of Tomorrow](https://justadesignlist.com/studio/tales-of-tomorrow) — Lisbon, Portugal
 - [The Royal Studio](https://justadesignlist.com/studio/the-royal-studio) — Berlin, Porto, Germany, Portugal
 
 ---

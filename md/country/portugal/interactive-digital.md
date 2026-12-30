@@ -1,6 +1,6 @@
 ---
-title: "14 interactive/digital design studios in Portugal"
-description: "14 independent interactive/digital studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "15 interactive/digital design studios in Portugal"
+description: "15 independent interactive/digital studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/portugal/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Portugal
 
-14 independent interactive/digital studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work.
+15 independent interactive/digital studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [Bürocratik](https://justadesignlist.com/studio/burocratik) — Porto, Portugal
@@ -24,6 +24,7 @@ Country · Interactive/Digital
 - [Onda Studio](https://justadesignlist.com/studio/onda-studio) — Braga, Portugal
 - [Reaktor](https://justadesignlist.com/studio/reaktor) — New York, Lisbon, Amsterdam, Helsinki, Seinäjoki, Turku, Tampere, Stockholm, Tokyo, USA, Portugal, The Netherlands, Finland, Sweden, Japan
 - [Studio Berga](https://justadesignlist.com/studio/studio-berga) — Lisbon, Brussels, Portugal, Belgium
+- [Tales of Tomorrow](https://justadesignlist.com/studio/tales-of-tomorrow) — Lisbon, Portugal
 - [This is Pacifica](https://justadesignlist.com/studio/this-is-pacifica) — Porto, Portugal
 - [V–A Studio](https://justadesignlist.com/studio/v-a-studio) — Lisbon, Portugal
 

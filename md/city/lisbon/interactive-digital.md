@@ -1,6 +1,6 @@
 ---
-title: "8 interactive/digital design studios in Lisbon"
-description: "8 independent interactive/digital studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "9 interactive/digital design studios in Lisbon"
+description: "9 independent interactive/digital studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/lisbon/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Lisbon
 
-8 independent interactive/digital studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work.
+9 independent interactive/digital studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Clay](https://justadesignlist.com/studio/clay) — San Francisco, New York, Austin, Denver, Lisbon, Belgrade, USA, Portugal, Serbia
 - [Elisabeth Kiviorg](https://justadesignlist.com/studio/elisabeth-kiviorg) — Lisbon, Portugal
@@ -19,6 +19,7 @@ City · Interactive/Digital
 - [Martillo Studio](https://justadesignlist.com/studio/martillo-studio) — Barcelona, Lisbon, Spain, Portugal
 - [Reaktor](https://justadesignlist.com/studio/reaktor) — New York, Lisbon, Amsterdam, Helsinki, Seinäjoki, Turku, Tampere, Stockholm, Tokyo, USA, Portugal, The Netherlands, Finland, Sweden, Japan
 - [Studio Berga](https://justadesignlist.com/studio/studio-berga) — Lisbon, Brussels, Portugal, Belgium
+- [Tales of Tomorrow](https://justadesignlist.com/studio/tales-of-tomorrow) — Lisbon, Portugal
 - [V–A Studio](https://justadesignlist.com/studio/v-a-studio) — Lisbon, Portugal
 
 ---

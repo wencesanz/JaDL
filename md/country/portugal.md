@@ -1,6 +1,6 @@
 ---
-title: "23 design studios in Portugal: Branding, Graphic Design & more"
-description: "23 independent design studios in Portugal, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "24 design studios in Portugal: Branding, Graphic Design & more"
+description: "24 independent design studios in Portugal, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/portugal"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # Portugal
 
-23 independent design studios in Portugal, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+24 independent design studios in Portugal, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [19 branding design studios in Portugal](https://justadesignlist.com/country/portugal/branding) (19), [15 graphic design studios in Portugal](https://justadesignlist.com/country/portugal/graphic-design) (15), [14 interactive/digital design studios in Portugal](https://justadesignlist.com/country/portugal/interactive-digital) (14), [5 packaging design studios in Portugal](https://justadesignlist.com/country/portugal/packaging) (5)
+By discipline: [20 branding design studios in Portugal](https://justadesignlist.com/country/portugal/branding) (20), [16 graphic design studios in Portugal](https://justadesignlist.com/country/portugal/graphic-design) (16), [15 interactive/digital design studios in Portugal](https://justadesignlist.com/country/portugal/interactive-digital) (15), [5 packaging design studios in Portugal](https://justadesignlist.com/country/portugal/packaging) (5)
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [and atelier](https://justadesignlist.com/studio/and-atelier) — Porto, Portugal
@@ -34,6 +34,7 @@ By discipline: [19 branding design studios in Portugal](https://justadesignlist.
 - [Reaktor](https://justadesignlist.com/studio/reaktor) — New York, Lisbon, Amsterdam, Helsinki, Seinäjoki, Turku, Tampere, Stockholm, Tokyo, USA, Portugal, The Netherlands, Finland, Sweden, Japan
 - [Studio Berga](https://justadesignlist.com/studio/studio-berga) — Lisbon, Brussels, Portugal, Belgium
 - [Summa Branding](https://justadesignlist.com/studio/summa-branding) — Barcelona, Madrid, Lisbon, Spain, Portugal
+- [Tales of Tomorrow](https://justadesignlist.com/studio/tales-of-tomorrow) — Lisbon, Portugal
 - [The Royal Studio](https://justadesignlist.com/studio/the-royal-studio) — Berlin, Porto, Germany, Portugal
 - [This is Pacifica](https://justadesignlist.com/studio/this-is-pacifica) — Porto, Portugal
 - [V–A Studio](https://justadesignlist.com/studio/v-a-studio) — Lisbon, Portugal

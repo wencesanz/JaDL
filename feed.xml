@@ -5,8 +5,28 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:32:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:51:33 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tales of Tomorrow</title>
+      <link>https://talesoftomorrow.studio</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/tales-of-tomorrow</guid>
+      <pubDate>Wed, 30 Dec 2026 10:41:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital · Advertising/Campaigns — Lisbon, Portugal.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Luke Hoban</title>
+      <link>https://lukehoban.co.nz</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/luke-hoban</guid>
+      <pubDate>Wed, 30 Dec 2026 10:38:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital — London, England.</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Oveja &amp; Remi Packaging Design</title>
       <link>https://ovejaremi.com</link>
@@ -286,26 +306,6 @@
       <category>Graphic Design</category>
       <category>Branding</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Studio Erimus</title>
-      <link>https://erimus.studio/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/studio-erimus</guid>
-      <pubDate>Fri, 27 Nov 2026 07:43:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital · Graphic Design · Packaging — Bordeaux, France.</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Studio Klass</title>
-      <link>https://studioklass.com</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/studio-klass</guid>
-      <pubDate>Thu, 26 Nov 2026 15:31:00 GMT</pubDate>
-      <description>Graphic Design · Industrial Design — Milan, Italy.</description>
-      <category>Graphic Design</category>
-      <category>Industrial Design</category>
     </item>
   </channel>
 </rss>

@@ -1,12 +1,12 @@
 ---
 title: "Desisto — Graphic Design, Lisbon, Portugal · Just a Design List"
-description: "Desisto: graphic design and branding practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in June 2023."
+description: "Desisto: graphic design and branding practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/desisto"
 ---
 
 # Desisto
 
-Desisto: graphic design and branding practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in June 2023.
+Desisto: graphic design and branding practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design, Branding
 - **City:** Lisbon

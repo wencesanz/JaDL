@@ -1,12 +1,12 @@
 ---
 title: "Onda Studio — Branding, Braga, Portugal · Just a Design List"
-description: "Onda Studio: branding, graphic design and illustration practice based in Braga, Portugal. The only studio from Braga, one of 23 from Portugal on Just a Design List, added in October 2026."
+description: "Onda Studio: branding, graphic design and illustration practice based in Braga, Portugal. The only studio from Braga, one of 24 from Portugal on Just a Design List, added in October 2026."
 url: "https://justadesignlist.com/studio/onda-studio"
 ---
 
 # Onda Studio
 
-Onda Studio: branding, graphic design and illustration practice based in Braga, Portugal. The only studio from Braga, one of 23 from Portugal on Just a Design List, added in October 2026.
+Onda Studio: branding, graphic design and illustration practice based in Braga, Portugal. The only studio from Braga, one of 24 from Portugal on Just a Design List, added in October 2026.
 
 - **Discipline:** Branding, Graphic Design, Illustration, Typography, Packaging, Interactive/Digital
 - **City:** Braga

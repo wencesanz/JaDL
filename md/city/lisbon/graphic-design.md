@@ -1,6 +1,6 @@
 ---
-title: "8 graphic design studios in Lisbon"
-description: "8 independent graphic design studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "9 graphic design studios in Lisbon"
+description: "9 independent graphic design studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/lisbon/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Lisbon
 
-8 independent graphic design studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work.
+9 independent graphic design studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Clay](https://justadesignlist.com/studio/clay) — San Francisco, New York, Austin, Denver, Lisbon, Belgrade, USA, Portugal, Serbia
 - [Desisto](https://justadesignlist.com/studio/desisto) — Lisbon, Portugal
@@ -20,6 +20,7 @@ City · Graphic Design
 - [Martillo Studio](https://justadesignlist.com/studio/martillo-studio) — Barcelona, Lisbon, Spain, Portugal
 - [Odd works](https://justadesignlist.com/studio/odd-works) — Lisbon, London, Portugal, England
 - [Studio Berga](https://justadesignlist.com/studio/studio-berga) — Lisbon, Brussels, Portugal, Belgium
+- [Tales of Tomorrow](https://justadesignlist.com/studio/tales-of-tomorrow) — Lisbon, Portugal
 
 ---
 

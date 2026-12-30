@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/region/uk-and-ireland</link>
     <description>New additions to Just a Design List: design studios in UK &amp; Ireland.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:38:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/uk-and-ireland.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Luke Hoban</title>
+      <link>https://justadesignlist.com/studio/luke-hoban</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/luke-hoban</guid>
+      <pubDate>Wed, 30 Dec 2026 10:38:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital — London, England. https://lukehoban.co.nz</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Bodkin</title>
       <link>https://justadesignlist.com/studio/bodkin</link>
@@ -308,19 +317,6 @@
       <pubDate>Mon, 21 Sep 2026 15:46:00 GMT</pubDate>
       <description>Branding · Illustration — London, England. https://www.sofiapusa.com/</description>
       <category>Branding</category>
-      <category>Illustration</category>
-    </item>
-    <item>
-      <title>Smiling Wolf</title>
-      <link>https://justadesignlist.com/studio/smiling-wolf</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/smiling-wolf</guid>
-      <pubDate>Mon, 21 Sep 2026 11:02:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Advertising/Campaigns · Motion · Illustration — Liverpool, England. https://www.smilingwolf.co.uk/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Advertising/Campaigns</category>
-      <category>Motion</category>
       <category>Illustration</category>
     </item>
   </channel>

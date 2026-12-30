@@ -1,6 +1,6 @@
 ---
-title: "247 design studios in the UK & Ireland: Branding, Graphic Design & more"
-description: "247 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "248 design studios in the UK & Ireland: Branding, Graphic Design & more"
+description: "248 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/uk-and-ireland"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # UK & Ireland
 
-247 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+248 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -138,6 +138,7 @@ Region
 - [Laura Clink](https://justadesignlist.com/studio/laura-clink) — London, England
 - [Lost Property](https://justadesignlist.com/studio/lost-property) — London, England
 - [LoveGunn](https://justadesignlist.com/studio/lovegunn) — London, England
+- [Luke Hoban](https://justadesignlist.com/studio/luke-hoban) — London, England
 - [Lunqdvist & Dallyn](https://justadesignlist.com/studio/lunqdvist-and-dallyn) — Oxfordshire, England
 - [Maddison Graphic](https://justadesignlist.com/studio/maddison-graphic) — Norwich, England
 - [Magpie Studio](https://justadesignlist.com/studio/magpie-studio) — London, England
@@ -211,7 +212,6 @@ Region
 - [SocioDesign](https://justadesignlist.com/studio/sociodesign) — London, England
 - [Sofia Pusa](https://justadesignlist.com/studio/sofia-pusa) — London, Helsinki, England, Finland
 - [Soft Power](https://justadesignlist.com/studio/soft-power) — London, England
-- [Something](https://justadesignlist.com/studio/something) — London, New South Wales, England, Australia
 
 ---
 

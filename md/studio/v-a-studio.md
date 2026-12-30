@@ -1,12 +1,12 @@
 ---
 title: "V–A Studio — Branding, Lisbon, Portugal · Just a Design List"
-description: "V–A Studio: branding and interactive/digital practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2023."
+description: "V–A Studio: branding and interactive/digital practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/v-a-studio"
 ---
 
 # V–A Studio
 
-V–A Studio: branding and interactive/digital practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2023.
+V–A Studio: branding and interactive/digital practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2023.
 
 - **Discipline:** Branding, Interactive/Digital
 - **City:** Lisbon

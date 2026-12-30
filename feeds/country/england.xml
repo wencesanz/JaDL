@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/country/england</link>
     <description>New additions to Just a Design List: design studios in England.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:28:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:38:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/england.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Luke Hoban</title>
+      <link>https://justadesignlist.com/studio/luke-hoban</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/luke-hoban</guid>
+      <pubDate>Wed, 30 Dec 2026 10:38:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital — London, England. https://lukehoban.co.nz</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Bodkin</title>
       <link>https://justadesignlist.com/studio/bodkin</link>
@@ -308,15 +317,6 @@
       <description>Branding · Interactive/Digital · Advertising/Campaigns — Kyiv, Ukraine. https://www.solv.team/</description>
       <category>Branding</category>
       <category>Interactive/Digital</category>
-      <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Soft Power</title>
-      <link>https://justadesignlist.com/studio/soft-power</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/soft-power</guid>
-      <pubDate>Mon, 21 Sep 2026 15:48:00 GMT</pubDate>
-      <description>Graphic Design · Advertising/Campaigns — London, England. https://softpower.global/</description>
-      <category>Graphic Design</category>
       <category>Advertising/Campaigns</category>
     </item>
   </channel>

@@ -1,12 +1,12 @@
 ---
 title: "Forwwward — Interactive/Digital, Lisbon, Portugal · Just a Design List"
-description: "Forwwward: interactive/digital and branding practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2026."
+description: "Forwwward: interactive/digital and branding practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/forwwward"
 ---
 
 # Forwwward
 
-Forwwward: interactive/digital and branding practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2026.
+Forwwward: interactive/digital and branding practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2026.
 
 - **Discipline:** Interactive/Digital, Branding
 - **City:** Lisbon

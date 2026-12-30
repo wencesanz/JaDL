@@ -1,6 +1,6 @@
 ---
-title: "112 interactive/digital design studios in London"
-description: "112 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "113 interactive/digital design studios in London"
+description: "113 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in London
 
-112 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
+113 independent interactive/digital studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [ACRE](https://justadesignlist.com/studio/acre) — London, England
@@ -77,6 +77,7 @@ City · Interactive/Digital
 - [Laura Clink](https://justadesignlist.com/studio/laura-clink) — London, England
 - [Lost Property](https://justadesignlist.com/studio/lost-property) — London, England
 - [LoveGunn](https://justadesignlist.com/studio/lovegunn) — London, England
+- [Luke Hoban](https://justadesignlist.com/studio/luke-hoban) — London, England
 - [Matinée Studio](https://justadesignlist.com/studio/matinee-studio) — London, England
 - [MB Studio](https://justadesignlist.com/studio/mb-studio) — London, England
 - [Midday](https://justadesignlist.com/studio/midday) — London, Vancouver, England, Canada

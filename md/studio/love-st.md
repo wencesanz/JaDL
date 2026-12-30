@@ -1,12 +1,12 @@
 ---
 title: "Love St. — Graphic Design, Lisbon, Portugal · Just a Design List"
-description: "Love St.: graphic design, branding and packaging practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2023."
+description: "Love St.: graphic design, branding and packaging practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/love-st"
 ---
 
 # Love St.
 
-Love St.: graphic design, branding and packaging practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2023.
+Love St.: graphic design, branding and packaging practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Branding, Packaging
 - **City:** Lisbon

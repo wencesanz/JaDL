@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/city/london</link>
     <description>New additions to Just a Design List: design studios in London.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:38:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/london.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Luke Hoban</title>
+      <link>https://justadesignlist.com/studio/luke-hoban</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/luke-hoban</guid>
+      <pubDate>Wed, 30 Dec 2026 10:38:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital — London, England. https://lukehoban.co.nz</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Office of Open Systems</title>
       <link>https://justadesignlist.com/studio/office-of-open-systems</link>
@@ -306,16 +315,6 @@
       <category>Motion</category>
       <category>Interactive/Digital</category>
       <category>Illustration</category>
-    </item>
-    <item>
-      <title>Middle Name</title>
-      <link>https://justadesignlist.com/studio/middle-name</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/middle-name</guid>
-      <pubDate>Fri, 18 Sep 2026 06:28:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging — London, England. https://middlename.co.uk/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

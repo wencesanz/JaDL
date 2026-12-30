@@ -1,6 +1,6 @@
 ---
-title: "143 graphic design studios in England"
-description: "143 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "144 graphic design studios in England"
+description: "144 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in England
 
-143 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+144 independent graphic design studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England
@@ -80,6 +80,7 @@ Country · Graphic Design
 - [Lane & Associates](https://justadesignlist.com/studio/lane-and-associates) — London, England
 - [Lane + Co](https://justadesignlist.com/studio/lane-co) — London, England
 - [Lost Property](https://justadesignlist.com/studio/lost-property) — London, England
+- [Luke Hoban](https://justadesignlist.com/studio/luke-hoban) — London, England
 - [Lunqdvist & Dallyn](https://justadesignlist.com/studio/lunqdvist-and-dallyn) — Oxfordshire, England
 - [Maddison Graphic](https://justadesignlist.com/studio/maddison-graphic) — Norwich, England
 - [Magpie Studio](https://justadesignlist.com/studio/magpie-studio) — London, England

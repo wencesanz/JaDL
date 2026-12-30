@@ -1,12 +1,12 @@
 ---
 title: "Studio Santo — Branding, London, England · Just a Design List"
-description: "Studio Santo: branding, graphic design and motion practice based in London, England. One of 201 studios from London on Just a Design List, added in December 2026."
+description: "Studio Santo: branding, graphic design and motion practice based in London, England. One of 202 studios from London on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/studio-santo"
 ---
 
 # Studio Santo
 
-Studio Santo: branding, graphic design and motion practice based in London, England. One of 201 studios from London on Just a Design List, added in December 2026.
+Studio Santo: branding, graphic design and motion practice based in London, England. One of 202 studios from London on Just a Design List, added in December 2026.
 
 - **Discipline:** Branding, Graphic Design, Motion, Interactive/Digital, Advertising/Campaigns
 - **City:** London

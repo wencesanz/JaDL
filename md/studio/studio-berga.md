@@ -1,12 +1,12 @@
 ---
 title: "Studio Berga — Graphic Design, Lisbon, Portugal · Just a Design List"
-description: "Studio Berga: graphic design, branding and interactive/digital practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2023."
+description: "Studio Berga: graphic design, branding and interactive/digital practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/studio-berga"
 ---
 
 # Studio Berga
 
-Studio Berga: graphic design, branding and interactive/digital practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2023.
+Studio Berga: graphic design, branding and interactive/digital practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Branding, Interactive/Digital, Typography
 - **City:** Lisbon, Brussels

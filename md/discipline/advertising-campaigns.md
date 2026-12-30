@@ -1,6 +1,6 @@
 ---
-title: "146 advertising/campaigns design studios worldwide, by city and country"
-description: "146 independent advertising/campaigns studios and designers from 27 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "147 advertising/campaigns design studios worldwide, by city and country"
+description: "147 independent advertising/campaigns studios and designers from 28 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Advertising/Campaigns
 
-146 independent advertising/campaigns studios and designers from 27 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+147 independent advertising/campaigns studios and designers from 28 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -143,6 +143,7 @@ Discipline
 - [Studio Tempo](https://justadesignlist.com/studio/studio-tempo) — Sao Paulo, Brazil
 - [Studio, Lisa Fessl](https://justadesignlist.com/studio/studio-lisa-fessl) — Berlin, Germany
 - [SUB:BIO STUDIOS](https://justadesignlist.com/studio/sub-bio-studios) — Melbourne, Australia
+- [Tales of Tomorrow](https://justadesignlist.com/studio/tales-of-tomorrow) — Lisbon, Portugal
 - [Team](https://justadesignlist.com/studio/team) — New York, USA
 - [Tekni](https://justadesignlist.com/studio/tekni) — Melbourne, Australia
 - [The District](https://justadesignlist.com/studio/the-district) — Cambridge, England

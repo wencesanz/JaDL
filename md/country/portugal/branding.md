@@ -1,6 +1,6 @@
 ---
-title: "19 branding design studios in Portugal"
-description: "19 independent branding studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "20 branding design studios in Portugal"
+description: "20 independent branding studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/portugal/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Portugal
 
-19 independent branding studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work.
+20 independent branding studios in Portugal, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [327](https://justadesignlist.com/studio/327) — Porto, Portugal
 - [Another Collective](https://justadesignlist.com/studio/another-collective) — Porto, Portugal
@@ -29,6 +29,7 @@ Country · Branding
 - [Reaktor](https://justadesignlist.com/studio/reaktor) — New York, Lisbon, Amsterdam, Helsinki, Seinäjoki, Turku, Tampere, Stockholm, Tokyo, USA, Portugal, The Netherlands, Finland, Sweden, Japan
 - [Studio Berga](https://justadesignlist.com/studio/studio-berga) — Lisbon, Brussels, Portugal, Belgium
 - [Summa Branding](https://justadesignlist.com/studio/summa-branding) — Barcelona, Madrid, Lisbon, Spain, Portugal
+- [Tales of Tomorrow](https://justadesignlist.com/studio/tales-of-tomorrow) — Lisbon, Portugal
 - [This is Pacifica](https://justadesignlist.com/studio/this-is-pacifica) — Porto, Portugal
 - [V–A Studio](https://justadesignlist.com/studio/v-a-studio) — Lisbon, Portugal
 

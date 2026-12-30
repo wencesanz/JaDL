@@ -1,6 +1,6 @@
 ---
-title: "136 interactive/digital design studios in England"
-description: "136 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "137 interactive/digital design studios in England"
+description: "137 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in England
 
-136 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+137 independent interactive/digital studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [ACRE](https://justadesignlist.com/studio/acre) — London, England
@@ -89,6 +89,7 @@ Country · Interactive/Digital
 - [Laura Clink](https://justadesignlist.com/studio/laura-clink) — London, England
 - [Lost Property](https://justadesignlist.com/studio/lost-property) — London, England
 - [LoveGunn](https://justadesignlist.com/studio/lovegunn) — London, England
+- [Luke Hoban](https://justadesignlist.com/studio/luke-hoban) — London, England
 - [Lunqdvist & Dallyn](https://justadesignlist.com/studio/lunqdvist-and-dallyn) — Oxfordshire, England
 - [Matinée Studio](https://justadesignlist.com/studio/matinee-studio) — London, England
 - [MB Studio](https://justadesignlist.com/studio/mb-studio) — London, England

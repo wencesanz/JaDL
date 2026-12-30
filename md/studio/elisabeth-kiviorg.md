@@ -1,12 +1,12 @@
 ---
 title: "Elisabeth Kiviorg — Graphic Design, Lisbon, Portugal · Just a Design List"
-description: "Elisabeth Kiviorg: graphic design, branding and packaging practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2023."
+description: "Elisabeth Kiviorg: graphic design, branding and packaging practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/elisabeth-kiviorg"
 ---
 
 # Elisabeth Kiviorg
 
-Elisabeth Kiviorg: graphic design, branding and packaging practice based in Lisbon, Portugal. One of 13 studios from Lisbon on Just a Design List, added in May 2023.
+Elisabeth Kiviorg: graphic design, branding and packaging practice based in Lisbon, Portugal. One of 14 studios from Lisbon on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Branding, Packaging, Interactive/Digital
 - **City:** Lisbon

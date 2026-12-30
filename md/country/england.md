@@ -1,6 +1,6 @@
 ---
-title: "251 design studios in England: Branding, Graphic Design & more"
-description: "251 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "252 design studios in England: Branding, Graphic Design & more"
+description: "252 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # England
 
-251 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+252 independent design studios in England, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [215 branding design studios in England](https://justadesignlist.com/country/england/branding) (215), [143 graphic design studios in England](https://justadesignlist.com/country/england/graphic-design) (143), [136 interactive/digital design studios in England](https://justadesignlist.com/country/england/interactive-digital) (136), [64 packaging design studios in England](https://justadesignlist.com/country/england/packaging) (64), [52 motion design studios in England](https://justadesignlist.com/country/england/motion) (52), [38 advertising/campaigns design studios in England](https://justadesignlist.com/country/england/advertising-campaigns) (38), [33 typography design studios in England](https://justadesignlist.com/country/england/typography) (33), [19 illustration design studios in England](https://justadesignlist.com/country/england/illustration) (19)
+By discipline: [215 branding design studios in England](https://justadesignlist.com/country/england/branding) (215), [144 graphic design studios in England](https://justadesignlist.com/country/england/graphic-design) (144), [137 interactive/digital design studios in England](https://justadesignlist.com/country/england/interactive-digital) (137), [64 packaging design studios in England](https://justadesignlist.com/country/england/packaging) (64), [52 motion design studios in England](https://justadesignlist.com/country/england/motion) (52), [38 advertising/campaigns design studios in England](https://justadesignlist.com/country/england/advertising-campaigns) (38), [33 typography design studios in England](https://justadesignlist.com/country/england/typography) (33), [19 illustration design studios in England](https://justadesignlist.com/country/england/illustration) (19)
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -145,6 +145,7 @@ By discipline: [215 branding design studios in England](https://justadesignlist.
 - [Laura Clink](https://justadesignlist.com/studio/laura-clink) — London, England
 - [Lost Property](https://justadesignlist.com/studio/lost-property) — London, England
 - [LoveGunn](https://justadesignlist.com/studio/lovegunn) — London, England
+- [Luke Hoban](https://justadesignlist.com/studio/luke-hoban) — London, England
 - [Lunqdvist & Dallyn](https://justadesignlist.com/studio/lunqdvist-and-dallyn) — Oxfordshire, England
 - [Maddison Graphic](https://justadesignlist.com/studio/maddison-graphic) — Norwich, England
 - [Made Thought](https://justadesignlist.com/studio/made-thought) — London, New York, USA, England
@@ -213,7 +214,6 @@ By discipline: [215 branding design studios in England](https://justadesignlist.
 - [Sawdust](https://justadesignlist.com/studio/sawdust) — London, England
 - [Shaz Madani Studio](https://justadesignlist.com/studio/shaz-madani-studio) — London, England
 - [Shoreditch Design](https://justadesignlist.com/studio/shoreditch-design) — London, Los Angeles, Melbourne, England, USA, Australia
-- [Significant](https://justadesignlist.com/studio/significant) — London, England
 
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "13 branding design studios in Lisbon"
-description: "13 independent branding studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "14 branding design studios in Lisbon"
+description: "14 independent branding studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/lisbon/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Lisbon
 
-13 independent branding studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work.
+14 independent branding studios in Lisbon, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Clay](https://justadesignlist.com/studio/clay) — San Francisco, New York, Austin, Denver, Lisbon, Belgrade, USA, Portugal, Serbia
 - [Desisto](https://justadesignlist.com/studio/desisto) — Lisbon, Portugal
@@ -24,6 +24,7 @@ City · Branding
 - [Reaktor](https://justadesignlist.com/studio/reaktor) — New York, Lisbon, Amsterdam, Helsinki, Seinäjoki, Turku, Tampere, Stockholm, Tokyo, USA, Portugal, The Netherlands, Finland, Sweden, Japan
 - [Studio Berga](https://justadesignlist.com/studio/studio-berga) — Lisbon, Brussels, Portugal, Belgium
 - [Summa Branding](https://justadesignlist.com/studio/summa-branding) — Barcelona, Madrid, Lisbon, Spain, Portugal
+- [Tales of Tomorrow](https://justadesignlist.com/studio/tales-of-tomorrow) — Lisbon, Portugal
 - [V–A Studio](https://justadesignlist.com/studio/v-a-studio) — Lisbon, Portugal
 
 ---

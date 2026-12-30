@@ -1,6 +1,6 @@
 ---
-title: "114 graphic design studios in London"
-description: "114 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "115 graphic design studios in London"
+description: "115 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in London
 
-114 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
+115 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England
@@ -68,6 +68,7 @@ City · Graphic Design
 - [Lane & Associates](https://justadesignlist.com/studio/lane-and-associates) — London, England
 - [Lane + Co](https://justadesignlist.com/studio/lane-co) — London, England
 - [Lost Property](https://justadesignlist.com/studio/lost-property) — London, England
+- [Luke Hoban](https://justadesignlist.com/studio/luke-hoban) — London, England
 - [Magpie Studio](https://justadesignlist.com/studio/magpie-studio) — London, England
 - [Marisa Piñana](https://justadesignlist.com/studio/marisa-pinana) — London, England
 - [Matinée Studio](https://justadesignlist.com/studio/matinee-studio) — London, England

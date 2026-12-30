@@ -5,8 +5,19 @@
     <link>https://justadesignlist.com/region/iberia</link>
     <description>New additions to Just a Design List: design studios in Iberia.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:41:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/iberia.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tales of Tomorrow</title>
+      <link>https://justadesignlist.com/studio/tales-of-tomorrow</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/tales-of-tomorrow</guid>
+      <pubDate>Wed, 30 Dec 2026 10:41:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital · Advertising/Campaigns — Lisbon, Portugal. https://talesoftomorrow.studio</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>A little too much</title>
       <link>https://justadesignlist.com/studio/a-little-too-much</link>
@@ -308,18 +319,6 @@
       <pubDate>Tue, 28 Jul 2026 18:42:00 GMT</pubDate>
       <description>Branding — Barcelona, Spain. https://boc.studio/</description>
       <category>Branding</category>
-    </item>
-    <item>
-      <title>Sonia Castillo Studio</title>
-      <link>https://justadesignlist.com/studio/sonia-castillo-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/sonia-castillo-studio</guid>
-      <pubDate>Tue, 28 Jul 2026 18:34:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Packaging · Illustration — Madrid, Spain. https://www.soniacastillo.com</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
-      <category>Illustration</category>
     </item>
   </channel>
 </rss>

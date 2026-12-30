@@ -10,8 +10,8 @@ Geography
 
 ## Regions
 
-- [Iberia](https://justadesignlist.com/region/iberia) (206)
-- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (247)
+- [Iberia](https://justadesignlist.com/region/iberia) (207)
+- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (248)
 - [North America](https://justadesignlist.com/region/north-america) (359)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Oceania](https://justadesignlist.com/region/oceania) (97)
@@ -21,7 +21,7 @@ Geography
 ## Countries
 
 - [USA](https://justadesignlist.com/country/usa) (347)
-- [England](https://justadesignlist.com/country/england) (251)
+- [England](https://justadesignlist.com/country/england) (252)
 - [Spain](https://justadesignlist.com/country/spain) (204)
 - [Germany](https://justadesignlist.com/country/germany) (101)
 - [Australia](https://justadesignlist.com/country/australia) (95)
@@ -33,7 +33,7 @@ Geography
 - [Denmark](https://justadesignlist.com/country/denmark) (34)
 - [Italy](https://justadesignlist.com/country/italy) (34)
 - [Norway](https://justadesignlist.com/country/norway) (26)
-- [Portugal](https://justadesignlist.com/country/portugal) (23)
+- [Portugal](https://justadesignlist.com/country/portugal) (24)
 - [Austria](https://justadesignlist.com/country/austria) (21)
 - [Belgium](https://justadesignlist.com/country/belgium) (20)
 - [Finland](https://justadesignlist.com/country/finland) (20)
@@ -87,7 +87,7 @@ Geography
 
 ## Cities
 
-- [London](https://justadesignlist.com/city/london) (201)
+- [London](https://justadesignlist.com/city/london) (202)
 - [New York](https://justadesignlist.com/city/new-york) (176)
 - [Barcelona](https://justadesignlist.com/city/barcelona) (95)
 - [Paris](https://justadesignlist.com/city/paris) (76)
@@ -109,9 +109,9 @@ Geography
 - [Munich](https://justadesignlist.com/city/munich) (15)
 - [Toronto](https://justadesignlist.com/city/toronto) (15)
 - [Vancouver](https://justadesignlist.com/city/vancouver) (15)
+- [Lisbon](https://justadesignlist.com/city/lisbon) (14)
 - [Athens](https://justadesignlist.com/city/athens) (13)
 - [Chicago](https://justadesignlist.com/city/chicago) (13)
-- [Lisbon](https://justadesignlist.com/city/lisbon) (13)
 - [Portland](https://justadesignlist.com/city/portland) (13)
 - [Glasgow](https://justadesignlist.com/city/glasgow) (12)
 - [Manchester](https://justadesignlist.com/city/manchester) (12)

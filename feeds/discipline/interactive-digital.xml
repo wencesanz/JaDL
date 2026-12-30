@@ -5,8 +5,28 @@
     <link>https://justadesignlist.com/discipline/interactive-digital</link>
     <description>New additions to Just a Design List: Interactive/Digital studios.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:41:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/interactive-digital.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tales of Tomorrow</title>
+      <link>https://justadesignlist.com/studio/tales-of-tomorrow</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/tales-of-tomorrow</guid>
+      <pubDate>Wed, 30 Dec 2026 10:41:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital · Advertising/Campaigns — Lisbon, Portugal. https://talesoftomorrow.studio</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+      <category>Advertising/Campaigns</category>
+    </item>
+    <item>
+      <title>Luke Hoban</title>
+      <link>https://justadesignlist.com/studio/luke-hoban</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/luke-hoban</guid>
+      <pubDate>Wed, 30 Dec 2026 10:38:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital — London, England. https://lukehoban.co.nz</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>A little too much</title>
       <link>https://justadesignlist.com/studio/a-little-too-much</link>
@@ -295,30 +315,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Pifarré–Vallejo Studio</title>
-      <link>https://justadesignlist.com/studio/pifarre-vallejo-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/pifarre-vallejo-studio</guid>
-      <pubDate>Thu, 19 Nov 2026 10:52:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Interactive/Digital · Typography — Barcelona, Spain. https://www.pifarrevallejo.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-      <category>Typography</category>
-    </item>
-    <item>
-      <title>Antennae Studio</title>
-      <link>https://justadesignlist.com/studio/antennae-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/antennae-studio</guid>
-      <pubDate>Thu, 19 Nov 2026 09:05:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Typography · Packaging — London, England. https://antennae.studio</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Typography</category>
-      <category>Packaging</category>
     </item>
   </channel>
 </rss>

@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1516 design studios and independent designers, A to Z."
+description: "Browse the full index of 1518 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1516 studios and designers
+# All 1518 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -763,6 +763,7 @@ The List
 - [Luka Kopajtic Studio](https://justadesignlist.com/studio/luka-kopajtic-studio) — Ljubljana, Slovenia · Branding
 - [Lukas Haider](https://justadesignlist.com/studio/lukas-haider) — Vienna, Austria · Graphic Design, Branding
 - [Luke Brown](https://justadesignlist.com/studio/luke-brown) — Melbourne, Australia · Graphic Design
+- [Luke Hoban](https://justadesignlist.com/studio/luke-hoban) — London, England · Graphic Design, Interactive/Digital
 - [Luke Robertson Studio](https://justadesignlist.com/studio/luke-robertson-studio) — Paris, France · Branding, Graphic Design, Interactive/Digital
 - [Luminous Design](https://justadesignlist.com/studio/luminous-design) — Athens, Greece · Branding, Packaging, Interactive/Digital
 - [Lundgren+Lindqvist](https://justadesignlist.com/studio/lundgren-lindqvist) — Gothenburg, Sweden · Graphic Design, Branding, Interactive/Digital
@@ -1375,6 +1376,7 @@ The List
 - [Systems Studio](https://justadesignlist.com/studio/systems-studio) — London, England · Branding, Interactive/Digital, Packaging
 - [T.O.T](https://justadesignlist.com/studio/t-o-t) — Valencia, Barcelona, Spain · Branding, Graphic Design, Motion, Interactive/Digital
 - [Takram](https://justadesignlist.com/studio/takram) — Tokyo, Japan · New York, USA · London, England · ShangHai, China · Branding, Interactive/Digital
+- [Tales of Tomorrow](https://justadesignlist.com/studio/tales-of-tomorrow) — Lisbon, Portugal · Branding, Graphic Design, Interactive/Digital, Advertising/Campaigns
 - [Taller David Torrents](https://justadesignlist.com/studio/taller-david-torrents) — Barcelona, Spain · Graphic Design
 - [Team](https://justadesignlist.com/studio/team) — New York, USA · Branding, Graphic Design, Interactive/Digital, Advertising/Campaigns
 - [Team Studio](https://justadesignlist.com/studio/team-studio) — Portland, USA · Branding

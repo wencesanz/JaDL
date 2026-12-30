@@ -1,6 +1,6 @@
 ---
-title: "201 design studios in London: Branding, Graphic Design & more"
-description: "201 independent design studios in London, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "202 design studios in London: Branding, Graphic Design & more"
+description: "202 independent design studios in London, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # London
 
-201 independent design studios in London, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+202 independent design studios in London, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [172 branding design studios in London](https://justadesignlist.com/city/london/branding) (172), [114 graphic design studios in London](https://justadesignlist.com/city/london/graphic-design) (114), [112 interactive/digital design studios in London](https://justadesignlist.com/city/london/interactive-digital) (112), [51 packaging design studios in London](https://justadesignlist.com/city/london/packaging) (51), [44 motion design studios in London](https://justadesignlist.com/city/london/motion) (44), [30 advertising/campaigns design studios in London](https://justadesignlist.com/city/london/advertising-campaigns) (30), [27 typography design studios in London](https://justadesignlist.com/city/london/typography) (27), [14 illustration design studios in London](https://justadesignlist.com/city/london/illustration) (14)
+By discipline: [172 branding design studios in London](https://justadesignlist.com/city/london/branding) (172), [115 graphic design studios in London](https://justadesignlist.com/city/london/graphic-design) (115), [113 interactive/digital design studios in London](https://justadesignlist.com/city/london/interactive-digital) (113), [51 packaging design studios in London](https://justadesignlist.com/city/london/packaging) (51), [44 motion design studios in London](https://justadesignlist.com/city/london/motion) (44), [30 advertising/campaigns design studios in London](https://justadesignlist.com/city/london/advertising-campaigns) (30), [27 typography design studios in London](https://justadesignlist.com/city/london/typography) (27), [14 illustration design studios in London](https://justadesignlist.com/city/london/illustration) (14)
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -120,6 +120,7 @@ By discipline: [172 branding design studios in London](https://justadesignlist.c
 - [Laura Clink](https://justadesignlist.com/studio/laura-clink) — London, England
 - [Lost Property](https://justadesignlist.com/studio/lost-property) — London, England
 - [LoveGunn](https://justadesignlist.com/studio/lovegunn) — London, England
+- [Luke Hoban](https://justadesignlist.com/studio/luke-hoban) — London, England
 - [Made Thought](https://justadesignlist.com/studio/made-thought) — London, New York, USA, England
 - [Magpie Studio](https://justadesignlist.com/studio/magpie-studio) — London, England
 - [Marisa Piñana](https://justadesignlist.com/studio/marisa-pinana) — London, England
@@ -213,7 +214,6 @@ By discipline: [172 branding design studios in London](https://justadesignlist.c
 - [William Hall](https://justadesignlist.com/studio/william-hall) — London, Los Angeles, New York, Istanbul, England, USA, Turkey
 - [William Lyall](https://justadesignlist.com/studio/william-lyall) — London, Marseille, England, France
 - [Yarza Twins](https://justadesignlist.com/studio/yarza-twins) — London, Paris, Madrid, England, France, Spain
-- [Yuriy Starikov](https://justadesignlist.com/studio/yuriy-starikov) — London, England
 
 ---
 

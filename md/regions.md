@@ -12,8 +12,8 @@ Browse
 
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (396)
 - [North America](https://justadesignlist.com/region/north-america) (359)
-- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (247)
-- [Iberia](https://justadesignlist.com/region/iberia) (206)
+- [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (248)
+- [Iberia](https://justadesignlist.com/region/iberia) (207)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (99)
 - [Oceania](https://justadesignlist.com/region/oceania) (97)
