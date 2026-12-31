@@ -71,7 +71,7 @@ function HomeShots({ go }) {
           "div",
           null,
           React.createElement(Eyebrow, null, "At random"),
-          React.createElement("h2", { style: { marginTop: 14 } }, "Browse by eye")
+          React.createElement("h2", { style: { marginTop: 14 } }, "Browse by cover")
         ),
         React.createElement(
           "div",
@@ -123,7 +123,7 @@ function ShotsWall({ go }) {
         "div",
         null,
         React.createElement(Eyebrow, null, all.length.toLocaleString("en-GB") + " websites, in random order"),
-        React.createElement("h2", { role: "heading", "aria-level": 1, style: { marginTop: 14 } }, "Browse by eye")
+        React.createElement("h2", { role: "heading", "aria-level": 1, style: { marginTop: 14 } }, "Browse by cover")
       ),
       React.createElement("button", { type: "button", className: "hs-shuffle", onClick: shuffle }, "Shuffle")
     ),

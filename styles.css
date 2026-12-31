@@ -230,7 +230,11 @@ em { font-style: italic; }
 }
 .topbar .mark small { font-family: var(--mono); font-size: 10.5px; font-weight: 400; color: var(--mute); margin-left: 12px; letter-spacing: 0.02em; text-transform: uppercase; }
 .nav { display: flex; gap: 28px; justify-content: center; }
-.nav button { font-family: var(--mono); font-size: var(--fs-meta); letter-spacing: 0.06em; text-transform: uppercase; color: var(--mute); padding: 6px 2px; position: relative; }
+.nav button { font-family: var(--mono); font-size: var(--fs-meta); letter-spacing: 0.06em; text-transform: uppercase; color: var(--mute); padding: 6px 2px; position: relative; white-space: nowrap; }
+/* Eight items ("Browse by cover" is long): tighten spacing before the 960px
+   hamburger so nothing wraps on small laptops. */
+@media (max-width: 1240px) { .nav { gap: 20px; } }
+@media (max-width: 1080px) { .nav { gap: 14px; } .nav button { letter-spacing: 0.03em; } }
 .nav button:hover { color: var(--ink); }
 .nav button[aria-current="page"] { color: var(--ink); }
 .nav button[aria-current="page"]::before { content: ""; position: absolute; left: -10px; top: 50%; width: 4px; height: 4px; background: var(--ink); transform: translateY(-50%); }

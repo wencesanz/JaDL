@@ -83,7 +83,7 @@ function TopBar({
   const [menuOpen, setMenuOpen] = useState(false);
   const saved = window.useSaved ? window.useSaved() : null;
   const savedCount = saved ? saved.count() : 0;
-  const items = [["index", "Index"], ["studios", "Studios"], ["geography", "Geography"], ["categories", "Categories"], ["look", "Look"], ["submit", "Submit"], ["about", "Colophon"], ["list", "My List"]];
+  const items = [["index", "Index"], ["studios", "Studios"], ["geography", "Geography"], ["categories", "Categories"], ["look", "Browse by cover"], ["submit", "Submit"], ["about", "Colophon"], ["list", "My List"]];
   useEffect(() => {
     setMenuOpen(false);
   }, [view]);

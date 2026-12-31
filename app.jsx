@@ -334,7 +334,7 @@ function setMeta(route) {
     title = "Categories · Just a Design List";
     desc = "Browse design studios and practices by discipline.";
   } else if (route.view === "look") {
-    title = "Browse by eye: every studio website, in random order · Just a Design List";
+    title = "Browse by cover: every studio website, in random order · Just a Design List";
     desc = "Every design studio website on Just a Design List as a wall of screenshots, shuffled on each visit.";
   } else if (route.view === "about") {
     title = "Colophon · Just a Design List";

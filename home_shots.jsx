@@ -1,4 +1,4 @@
-// "Browse by eye": a random, visual way into the list, made of the studios' own
+// "Browse by cover": a random, visual way into the list, made of the studios' own
 // website screenshots.
 //   HomeShots — home carousel: one row of large cards, arrows, Shuffle, link to /look
 //   ShotsWall — /look: every studio with a screenshot, as a wall, in random order
@@ -56,7 +56,7 @@ function HomeShots({ go }) {
       React.createElement("div", { className: "sel-head hs-head" },
         React.createElement("div", null,
           React.createElement(Eyebrow, null, "At random"),
-          React.createElement("h2", { style: { marginTop: 14 } }, "Browse by eye")),
+          React.createElement("h2", { style: { marginTop: 14 } }, "Browse by cover")),
         React.createElement("div", { className: "hs-ctrl" },
           React.createElement("a", { className: "hs-all", href: "/look", onClick: toLook }, "See them all \u00a0\u2192"),
           React.createElement("button", { type: "button", className: "hs-btn", "aria-label": "Previous", onClick: () => scrollBy(-1) }, "\u2190"),
@@ -86,7 +86,7 @@ function ShotsWall({ go }) {
     React.createElement("div", { className: "sel-head hs-wall-head" },
       React.createElement("div", null,
         React.createElement(Eyebrow, null, all.length.toLocaleString("en-GB") + " websites, in random order"),
-        React.createElement("h2", { role: "heading", "aria-level": 1, style: { marginTop: 14 } }, "Browse by eye")),
+        React.createElement("h2", { role: "heading", "aria-level": 1, style: { marginTop: 14 } }, "Browse by cover")),
       React.createElement("button", { type: "button", className: "hs-shuffle", onClick: shuffle }, "Shuffle")),
     React.createElement("div", { className: "hs-grid" },
       all.slice(0, n).map((s) => React.createElement(HsCard, { key: s.name, s, go, size: "g" }))),
