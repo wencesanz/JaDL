@@ -1891,7 +1891,7 @@ main:focus { outline: none; }
   .random-inline:hover, .random-btn:hover { transform: none; }
 }
 
-/* Home · "Browse by eye": random website screenshots (home_shots.jsx) */
+/* Home · "Browse by cover": random website screenshots (home_shots.jsx) */
 .hs { padding-top: 64px; padding-bottom: 72px; overflow: hidden; }
 .hs-head { align-items: end; }
 .hs-ctrl { display: flex; gap: 8px; align-items: center; }
@@ -1909,13 +1909,24 @@ main:focus { outline: none; }
 .hs-name { font-family: var(--sans); font-size: 15px; display: flex; align-items: center; gap: 8px; }
 .hs-meta { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
 
-/* Home carousel: one row of large cards, arrows + Shuffle, swipe/scroll */
-.hs-track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--pad-x); padding: 8px var(--pad-x) 4px; scrollbar-width: none; overscroll-behavior-x: contain; }
-.hs-track::-webkit-scrollbar { display: none; }
-.hs-card--l { width: min(42vw, 560px); scroll-snap-align: start; }
-@media (max-width: 700px) { .hs-card--l { width: 82vw; } .hs-btn { display: none; } .hs-head { flex-wrap: wrap; gap: 16px; } }
+/* Home: two rows drifting slowly in opposite directions, hover pauses */
+.hs--marquee .hs-head { margin-bottom: 8px; }
+.hs-row { overflow: hidden; padding: 10px 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
+.hs-belt { display: flex; gap: 16px; width: max-content; animation: hs-drift 180s linear infinite; }
+.hs-row--rev .hs-belt { animation-direction: reverse; animation-duration: 200s; }
+.hs-row:hover .hs-belt, .hs-row:focus-within .hs-belt { animation-play-state: paused; }
+.hs-card--m { width: 300px; position: relative; }
+/* Name label sits on the screenshot and appears on hover, so the rows stay tight. */
+.hs-card--m .hs-cap { position: absolute; left: 10px; right: 10px; bottom: 10px; padding: 9px 11px 10px; background: var(--paper); box-shadow: 0 6px 18px -10px rgba(0,0,0,.35); opacity: 0; transform: translateY(6px); transition: opacity .3s ease, transform .3s ease; pointer-events: none; }
+.hs-card--m:hover .hs-cap, .hs-card--m:focus-visible .hs-cap { opacity: 1; transform: none; }
+@keyframes hs-drift { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 8px)); } }
+@media (max-width: 700px) { .hs-card--m { width: 210px; } .hs-card--m .hs-cap { position: static; padding: 10px 0 0; background: none; box-shadow: none; opacity: 1; transform: none; } .hs-head { flex-wrap: wrap; gap: 16px; } .hs-belt { animation-duration: 130s; } .hs-row--rev .hs-belt { animation-duration: 145s; } }
+@media (prefers-reduced-motion: reduce) {
+  .hs-row { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+  .hs-belt { animation: none; }
+}
 
-/* /look · Browse by eye: every website screenshot, random order */
+/* /look · Browse by cover: every website screenshot, random order */
 .hs-wall { padding-top: 40px; padding-bottom: 96px; }
 .hs-wall-head { margin-bottom: 24px; }
 .hs-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 16px; }

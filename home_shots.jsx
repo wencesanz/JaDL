@@ -1,6 +1,6 @@
 // "Browse by cover": a random, visual way into the list, made of the studios' own
 // website screenshots.
-//   HomeShots — home carousel: one row of large cards, arrows, Shuffle, link to /look
+//   HomeShots — home: two rows drifting slowly in opposite directions, Shuffle, link to /look
 //   ShotsWall — /look: every studio with a screenshot, as a wall, in random order
 // Only studios with a real screenshot are used (own capture or hand-made one;
 // never mshots, never sites that block the capture robot).
@@ -25,12 +25,13 @@ function hsPool() {
     return !!(m.has && m.has[slug] && !(m.blocked && m.blocked[slug]));
   });
 }
-function HsCard({ s, go, size }) {
+function HsCard({ s, go, size, ghost }) {
   const link = window.jadlStudioLink ? window.jadlStudioLink(s, () => go("studio", { name: s.name })) : { onClick: () => go("studio", { name: s.name }) };
   const shot = window.jadlShot(s, 800, 600);
   const place = window.jadlPlace ? window.jadlPlace(s, "primary") : s.city;
   const cat = String(s.category || "").split(",")[0].trim();
-  return React.createElement("a", Object.assign({ className: "hs-card hs-card--" + size, style: { "--col": window.jadlRegionColor ? window.jadlRegionColor(s.country) : "var(--rule)" } }, link),
+  const a11y = ghost ? { "aria-hidden": "true", tabIndex: -1 } : {};
+  return React.createElement("a", Object.assign({ className: "hs-card hs-card--" + size, style: { "--col": window.jadlRegionColor ? window.jadlRegionColor(s.country) : "var(--rule)" } }, link, a11y),
     React.createElement("span", { className: "hs-img" },
       React.createElement("img", { src: shot, alt: "", loading: "lazy", decoding: "async", width: 800, height: 600 })),
     React.createElement("span", { className: "hs-cap" },
@@ -40,18 +41,11 @@ function HsCard({ s, go, size }) {
 
 function HomeShots({ go }) {
   const [seed, setSeed] = useHsState(0);
-  const list = useHsMemo(() => hsShuffle(hsPool()).slice(0, 24), [seed]);
-  const track = useHsRef(null);
-  if (list.length < 8) return null;
-  function scrollBy(dir) {
-    const el = track.current;
-    if (!el) return;
-    const card = el.querySelector(".hs-card");
-    const step = card ? card.getBoundingClientRect().width + 16 : el.clientWidth * 0.8;
-    el.scrollBy({ left: dir * step, behavior: "smooth" });
-  }
+  const list = useHsMemo(() => hsShuffle(hsPool()).slice(0, 32), [seed]);
+  if (list.length < 16) return null;
   const toLook = (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); go("look"); };
-  return React.createElement("section", { className: "hs hs--carousel", "aria-label": "Random studios" },
+  const rows = [list.slice(0, 16), list.slice(16, 32)];
+  return React.createElement("section", { className: "hs hs--marquee", "aria-label": "Random studios" },
     React.createElement("div", { className: "wrap" },
       React.createElement("div", { className: "sel-head hs-head" },
         React.createElement("div", null,
@@ -59,11 +53,13 @@ function HomeShots({ go }) {
           React.createElement("h2", { style: { marginTop: 14 } }, "Browse by cover")),
         React.createElement("div", { className: "hs-ctrl" },
           React.createElement("a", { className: "hs-all", href: "/look", onClick: toLook }, "See them all \u00a0\u2192"),
-          React.createElement("button", { type: "button", className: "hs-btn", "aria-label": "Previous", onClick: () => scrollBy(-1) }, "\u2190"),
-          React.createElement("button", { type: "button", className: "hs-btn", "aria-label": "Next", onClick: () => scrollBy(1) }, "\u2192"),
-          React.createElement("button", { type: "button", className: "hs-shuffle", onClick: () => { setSeed(seed + 1); if (track.current) track.current.scrollTo({ left: 0 }); } }, "Shuffle")))),
-    React.createElement("div", { className: "hs-track", ref: track, tabIndex: 0, "aria-label": "Studio websites, scroll sideways" },
-      list.map((s) => React.createElement(HsCard, { key: s.name, s, go, size: "l" }))));
+          React.createElement("button", { type: "button", className: "hs-shuffle", onClick: () => setSeed(seed + 1) }, "Shuffle")))),
+    // Two endless belts drifting slowly in opposite directions; hover or focus pauses.
+    // Each belt holds its row twice so the loop is seamless; the copy is hidden from
+    // screen readers and the keyboard.
+    rows.map((row, r) => React.createElement("div", { key: r, className: "hs-row" + (r ? " hs-row--rev" : "") },
+      React.createElement("div", { className: "hs-belt" },
+        row.concat(row).map((s, i) => React.createElement(HsCard, { key: s.name + i, s, go, size: "m", ghost: i >= row.length }))))));
 }
 window.HomeShots = HomeShots;
 
