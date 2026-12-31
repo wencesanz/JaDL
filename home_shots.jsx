@@ -42,10 +42,65 @@ function HsCard({ s, go, size, ghost }) {
 function HomeShots({ go }) {
   const [seed, setSeed] = useHsState(0);
   const list = useHsMemo(() => hsShuffle(hsPool()).slice(0, 32), [seed]);
+  const belts = [useHsRef(null), useHsRef(null)];
+  const ctl = useHsRef(null); // { nudge(dir) } set by the motion loop
+
+  // Motion: both belts drift slowly in opposite directions (requestAnimationFrame,
+  // so the arrows can push them too). Hover or keyboard focus pauses a row.
+  // With prefers-reduced-motion there is no drift; the arrows still work.
+  React.useEffect(() => {
+    const els = belts.map((r) => r.current).filter(Boolean);
+    if (els.length < 2) return;
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const SPEED = 28; // px per second
+    const st = els.map((el, k) => ({ el, x: 0, dir: k ? 1 : -1, paused: false, push: 0, half: 0 }));
+    const measure = () => st.forEach((r) => { r.half = r.el.scrollWidth / 2; if (r.dir > 0 && r.x === 0) r.x = -r.half; });
+    measure();
+    const offs = [];
+    st.forEach((r) => {
+      const row = r.el.parentElement;
+      const on = () => { r.paused = true; }, off = () => { r.paused = row.contains(document.activeElement); };
+      row.addEventListener("mouseenter", on); row.addEventListener("mouseleave", off);
+      row.addEventListener("focusin", on); row.addEventListener("focusout", () => setTimeout(off, 0));
+      offs.push(() => { row.removeEventListener("mouseenter", on); row.removeEventListener("mouseleave", off); row.removeEventListener("focusin", on); });
+    });
+    window.addEventListener("resize", measure);
+    let last = performance.now(), raf = 0;
+    const step = (t) => {
+      const dt = Math.min(0.05, (t - last) / 1000); last = t;
+      st.forEach((r) => {
+        if (!r.half) return;
+        let dx = (!reduce && !r.paused) ? r.dir * SPEED * dt : 0;
+        if (r.push) { const p = r.push * Math.min(1, dt * 7); r.push -= p; if (Math.abs(r.push) < 0.5) r.push = 0; dx += p; }
+        r.x += dx;
+        if (r.x <= -r.half) r.x += r.half;
+        if (r.x > 0) r.x -= r.half;
+        r.el.style.transform = "translate3d(" + r.x.toFixed(2) + "px,0,0)";
+      });
+      raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    ctl.current = {
+      nudge(dir) {
+        st.forEach((r) => {
+          const card = r.el.querySelector(".hs-card");
+          const w = card ? card.getBoundingClientRect().width + 16 : 316;
+          r.push += -dir * w; // → shows the next covers in both rows
+        });
+      },
+    };
+    return () => { cancelAnimationFrame(raf); window.removeEventListener("resize", measure); offs.forEach((f) => f()); ctl.current = null; };
+  }, [seed, list.length]);
+
   if (list.length < 16) return null;
   const toLook = (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); go("look"); };
+  const nudge = (d) => ctl.current && ctl.current.nudge(d);
+  const onKey = (e) => {
+    if (e.key === "ArrowRight") { e.preventDefault(); nudge(1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); nudge(-1); }
+  };
   const rows = [list.slice(0, 16), list.slice(16, 32)];
-  return React.createElement("section", { className: "hs hs--marquee", "aria-label": "Random studios" },
+  return React.createElement("section", { className: "hs hs--marquee", "aria-label": "Random studios", onKeyDown: onKey },
     React.createElement("div", { className: "wrap" },
       React.createElement("div", { className: "sel-head hs-head" },
         React.createElement("div", null,
@@ -53,12 +108,13 @@ function HomeShots({ go }) {
           React.createElement("h2", { style: { marginTop: 14 } }, "Browse by cover")),
         React.createElement("div", { className: "hs-ctrl" },
           React.createElement("a", { className: "hs-all", href: "/look", onClick: toLook }, "See them all \u00a0\u2192"),
+          React.createElement("button", { type: "button", className: "hs-btn", "aria-label": "Previous", onClick: () => nudge(-1) }, "\u2190"),
+          React.createElement("button", { type: "button", className: "hs-btn", "aria-label": "Next", onClick: () => nudge(1) }, "\u2192"),
           React.createElement("button", { type: "button", className: "hs-shuffle", onClick: () => setSeed(seed + 1) }, "Shuffle")))),
-    // Two endless belts drifting slowly in opposite directions; hover or focus pauses.
-    // Each belt holds its row twice so the loop is seamless; the copy is hidden from
-    // screen readers and the keyboard.
+    // Each belt holds its row twice so the loop is seamless; the copy is hidden
+    // from screen readers and the keyboard.
     rows.map((row, r) => React.createElement("div", { key: r, className: "hs-row" + (r ? " hs-row--rev" : "") },
-      React.createElement("div", { className: "hs-belt" },
+      React.createElement("div", { className: "hs-belt", ref: belts[r] },
         row.concat(row).map((s, i) => React.createElement(HsCard, { key: s.name + i, s, go, size: "m", ghost: i >= row.length }))))));
 }
 window.HomeShots = HomeShots;
