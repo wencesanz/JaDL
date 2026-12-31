@@ -270,6 +270,7 @@ async function writeSitemap(studios) {
     ['studios', '0.8', 'weekly'],
     ['geography', '0.6', 'weekly'],
     ['categories', '0.6', 'weekly'],
+    ['look', '0.5', 'weekly'],
     ['about', '0.4', 'monthly'],
     ['submit', '0.4', 'monthly'],
   ];

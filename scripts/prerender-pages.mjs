@@ -56,7 +56,7 @@ function count(studios, field, firstOnly) {
 }
 const studioLink = (s) => `<a href="/studio/${studioSlug(s, ALL)}">${htmlEsc(s.name)}</a>`;
 const place = (s) => placeOf(s, ALL, 'full');
-const nav = `<nav aria-label="Primary"><ul><li><a href="/">Index</a></li><li><a href="/studios">Studios</a></li><li><a href="/geography">Geography</a></li><li><a href="/categories">Categories</a></li><li><a href="/submit">Submit</a></li><li><a href="/about">Colophon</a></li></ul></nav>`;
+const nav = `<nav aria-label="Primary"><ul><li><a href="/">Index</a></li><li><a href="/studios">Studios</a></li><li><a href="/geography">Geography</a></li><li><a href="/categories">Categories</a></li><li><a href="/look">Look</a></li><li><a href="/submit">Submit</a></li><li><a href="/about">Colophon</a></li></ul></nav>`;
 const wrap = (label, inner, extra = '') => `<div class="page" data-screen-label="${label}">${nav}<main class="view wrap">${inner}</main>${extra}</div>`;
 
 // Same replacement as the other prerender scripts: swap the meta tags and
@@ -155,6 +155,15 @@ function renderPage(template, { title, desc, url, snapshot, robots }) {
     desc: `Browse design studios and practices by discipline: ${cats.slice(0, 6).map(([c]) => c.toLowerCase()).join(', ')} and more.`,
     url: `${SITE_BASE}/categories`,
     snapshot: wrap('categories', `<header><p>Categories</p><h1>Disciplines</h1></header><ul>${cats.map(([c, n]) => `<li><a href="/discipline/${slugify(c)}">${htmlEsc(c)}</a> (${n})${blurbs[c] ? ` — ${htmlEsc(blurbs[c])}` : ''}</li>`).join('')}</ul>`),
+  });
+
+  // ---- look (Browse by eye: every website screenshot, random order) ----
+  pages.push({
+    file: 'look.html',
+    title: 'Browse by eye: every studio website, in random order · Just a Design List',
+    desc: `Every design studio website on Just a Design List as a wall of screenshots, shuffled on each visit. ${studios.length} studios and designers.`,
+    url: `${SITE_BASE}/look`,
+    snapshot: wrap('look', `<header><p>At random</p><h1>Browse by eye</h1><p>Every studio website in the list as a wall of screenshots, in a new random order on each visit.</p></header><p><a href="/studios">Or read the full list of ${studios.length} studios</a>.</p>`),
   });
 
   // ---- about ----

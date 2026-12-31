@@ -45,7 +45,7 @@ if (check) {
 // ---- one bundle for the page ----
 const BUNDLE = [
   'data.js', 'scroll_fx.js', 'social.js', 'community.js', 'sound.js', 'track.js',
-  'dist/chrome.js', 'dist/index_view.js', 'dist/studios_view.js', 'dist/other_views.js',
+  'dist/chrome.js', 'dist/home_shots.js', 'dist/index_view.js', 'dist/studios_view.js', 'dist/other_views.js',
   'dist/geo_map.js', 'dist/project_view.js', 'dist/ig_share.js', 'dist/submit_view.js',
   'dist/tweaks.js', 'dist/favorites.js', 'dist/random.js', 'dist/todays_pick.js',
   'dist/recently_viewed.js', 'dist/collections.js', 'dist/app.js', 'webmcp.js',

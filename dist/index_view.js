@@ -77,7 +77,9 @@ function IndexView({
     className: "n"
   }, d.totals?.cities), React.createElement("span", {
     className: "k"
-  }, "Cities")))), React.createElement("section", {
+  }, "Cities")))), window.HomeShots ? React.createElement(window.HomeShots, {
+    go
+  }) : null, React.createElement("section", {
     className: "wrap",
     style: {
       paddingTop: 80,

@@ -72,6 +72,8 @@ function routeToPath(r) {
       return "/submit";
     case "about":
       return "/about";
+    case "look":
+      return "/look";
     case "notfound":
       return r.path || "/";
     case "index":
@@ -133,7 +135,7 @@ function pathToRoute(pathname, search) {
     const shared = new URLSearchParams(search || "").get("s");
     return shared ? { view: "list", shared } : { view: "list" };
   }
-  if (["geography", "categories", "submit", "about", "index"].includes(seg)) {
+  if (["geography", "categories", "submit", "about", "index", "look"].includes(seg)) {
     return {
       view: seg
     };
@@ -319,6 +321,9 @@ function setMeta(route) {
   } else if (route.view === "categories") {
     title = "Categories · Just a Design List";
     desc = "Browse design studios and practices by discipline.";
+  } else if (route.view === "look") {
+    title = "Browse by eye: every studio website, in random order · Just a Design List";
+    desc = "Every design studio website on Just a Design List as a wall of screenshots, shuffled on each visit.";
   } else if (route.view === "about") {
     title = "Colophon · Just a Design List";
     desc = "About Just a Design List — a hand-edited index of design practices.";
@@ -491,6 +496,11 @@ function App() {
       break;
     case "submit":
       body = React.createElement(SubmitView, null);
+      break;
+    case "look":
+      body = React.createElement(window.ShotsWall, {
+        go
+      });
       break;
     case "about":
       body = React.createElement(AboutView, {
