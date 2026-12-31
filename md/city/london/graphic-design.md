@@ -1,6 +1,6 @@
 ---
-title: "115 graphic design studios in London"
-description: "115 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "116 graphic design studios in London"
+description: "116 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/london/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in London
 
-115 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
+116 independent graphic design studios in London, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [21—87](https://justadesignlist.com/studio/21-87) — London, England
 - [A Practice for Everyday Life](https://justadesignlist.com/studio/a-practice-for-everyday-life) — London, England
@@ -108,6 +108,7 @@ City · Graphic Design
 - [Spencer Fenton](https://justadesignlist.com/studio/spencer-fenton) — London, England
 - [SPIN](https://justadesignlist.com/studio/spin) — London, England
 - [Spy](https://justadesignlist.com/studio/spy) — London, England
+- [Studio AM](https://justadesignlist.com/studio/studio-am) — London, Paris, England, France
 - [Studio Banana](https://justadesignlist.com/studio/studio-banana) — London, Lausanne, Basel, Madrid, England, Spain, Switzerland
 - [Studio Bergini](https://justadesignlist.com/studio/studio-bergini) — London, England
 - [Studio FAX](https://justadesignlist.com/studio/studio-fax) — London, England

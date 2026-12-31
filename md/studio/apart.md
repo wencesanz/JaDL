@@ -1,12 +1,12 @@
 ---
 title: "Apart — Graphic Design, Milan, Italy · Just a Design List"
-description: "Apart: graphic design and branding practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in May 2023."
+description: "Apart: graphic design and branding practice based in Milan, Italy. One of 19 studios from Milan on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/apart"
 ---
 
 # Apart
 
-Apart: graphic design and branding practice based in Milan, Italy. One of 18 studios from Milan on Just a Design List, added in May 2023.
+Apart: graphic design and branding practice based in Milan, Italy. One of 19 studios from Milan on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design, Branding
 - **City:** Milan
@@ -26,7 +26,7 @@ Apart: graphic design and branding practice based in Milan, Italy. One of 18 stu
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency)
 - [Eremo](https://justadesignlist.com/studio/eremo)
 - [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio)
-- [Giga](https://justadesignlist.com/studio/giga)
+- [Frakas](https://justadesignlist.com/studio/frakas)
 
 ---
 

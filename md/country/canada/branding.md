@@ -1,6 +1,6 @@
 ---
-title: "49 branding design studios in Canada"
-description: "49 independent branding studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "50 branding design studios in Canada"
+description: "50 independent branding studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in Canada
 
-49 independent branding studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
+50 independent branding studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
@@ -53,6 +53,7 @@ Country · Branding
 - [Saint Urbain](https://justadesignlist.com/studio/saint-urbain) — Los Angeles, Mexico City, Montreal, New York, USA, Canada, Mexico
 - [Simon Langlois](https://justadesignlist.com/studio/simon-langlois) — Montreal, Canada
 - [SORT](https://justadesignlist.com/studio/sort) — Vancouver, Canada
+- [Studio Abbasi / Design Associates](https://justadesignlist.com/studio/studio-abbasi-design-associates) — Toronto, Tehran, Canada, Iran
 - [Studio Feed](https://justadesignlist.com/studio/studio-feed) — Montreal, Canada
 - [SUPERFANTASTIC](https://justadesignlist.com/studio/superfantastic) — Toronto, Canada
 - [Supersystème](https://justadesignlist.com/studio/supersysteme) — Montreal, Canada

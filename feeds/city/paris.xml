@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/city/paris</link>
     <description>New additions to Just a Design List: design studios in Paris.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:21:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/paris.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio AM</title>
+      <link>https://justadesignlist.com/studio/studio-am</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-am</guid>
+      <pubDate>Thu, 31 Dec 2026 18:21:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Advertising/Campaigns — London, England. https://www.studioaureliemichaud.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Studio Vacarme</title>
       <link>https://justadesignlist.com/studio/studio-vacarme</link>
@@ -297,16 +307,6 @@
       <pubDate>Fri, 22 May 2026 13:00:00 GMT</pubDate>
       <description>Branding · Interactive/Digital — Paris, France. https://source.paris/</description>
       <category>Branding</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Antoine Peltier</title>
-      <link>https://justadesignlist.com/studio/antoine-peltier</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/antoine-peltier</guid>
-      <pubDate>Wed, 20 May 2026 13:20:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — Paris, France. https://antoinepeltier.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
       <category>Interactive/Digital</category>
     </item>
   </channel>

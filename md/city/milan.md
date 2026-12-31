@@ -1,6 +1,6 @@
 ---
-title: "18 design studios in Milan: Branding, Graphic Design & more"
-description: "18 independent design studios in Milan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "19 design studios in Milan: Branding, Graphic Design & more"
+description: "19 independent design studios in Milan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/milan"
 ---
 
@@ -10,9 +10,9 @@ City
 
 # Milan
 
-18 independent design studios in Milan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+19 independent design studios in Milan, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [14 branding design studios in Milan](https://justadesignlist.com/city/milan/branding) (14), [13 graphic design studios in Milan](https://justadesignlist.com/city/milan/graphic-design) (13), [11 interactive/digital design studios in Milan](https://justadesignlist.com/city/milan/interactive-digital) (11), [8 packaging design studios in Milan](https://justadesignlist.com/city/milan/packaging) (8)
+By discipline: [14 branding design studios in Milan](https://justadesignlist.com/city/milan/branding) (14), [14 graphic design studios in Milan](https://justadesignlist.com/city/milan/graphic-design) (14), [12 interactive/digital design studios in Milan](https://justadesignlist.com/city/milan/interactive-digital) (12), [8 packaging design studios in Milan](https://justadesignlist.com/city/milan/packaging) (8)
 
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
 - [Apart](https://justadesignlist.com/studio/apart) — Milan, Italy
@@ -20,6 +20,7 @@ By discipline: [14 branding design studios in Milan](https://justadesignlist.com
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency) — Milan, Italy
 - [Eremo](https://justadesignlist.com/studio/eremo) — Milan, Italy
 - [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
+- [Frakas](https://justadesignlist.com/studio/frakas) — Milan, Italy
 - [Giga](https://justadesignlist.com/studio/giga) — Milan, Italy
 - [LaTigre](https://justadesignlist.com/studio/latigre) — Milan, Italy
 - [Leftloft](https://justadesignlist.com/studio/leftloft) — Milan, Italy

@@ -5,8 +5,28 @@
     <link>https://justadesignlist.com/region/uk-and-ireland</link>
     <description>New additions to Just a Design List: design studios in UK &amp; Ireland.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:41:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/uk-and-ireland.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Post</title>
+      <link>https://justadesignlist.com/studio/post-dublin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/post-dublin</guid>
+      <pubDate>Thu, 31 Dec 2026 18:41:00 GMT</pubDate>
+      <description>Interactive/Digital · Branding · Packaging — Dublin, Ireland. https://poststudio.ie</description>
+      <category>Interactive/Digital</category>
+      <category>Branding</category>
+      <category>Packaging</category>
+    </item>
+    <item>
+      <title>Studio AM</title>
+      <link>https://justadesignlist.com/studio/studio-am</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-am</guid>
+      <pubDate>Thu, 31 Dec 2026 18:21:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Advertising/Campaigns — London, England. https://www.studioaureliemichaud.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Luke Hoban</title>
       <link>https://justadesignlist.com/studio/luke-hoban</link>
@@ -300,24 +320,6 @@
       <category>Interactive/Digital</category>
       <category>Packaging</category>
       <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Soft Power</title>
-      <link>https://justadesignlist.com/studio/soft-power</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/soft-power</guid>
-      <pubDate>Mon, 21 Sep 2026 15:48:00 GMT</pubDate>
-      <description>Graphic Design · Advertising/Campaigns — London, England. https://softpower.global/</description>
-      <category>Graphic Design</category>
-      <category>Advertising/Campaigns</category>
-    </item>
-    <item>
-      <title>Sofia Pusa</title>
-      <link>https://justadesignlist.com/studio/sofia-pusa</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/sofia-pusa</guid>
-      <pubDate>Mon, 21 Sep 2026 15:46:00 GMT</pubDate>
-      <description>Branding · Illustration — London, England. https://www.sofiapusa.com/</description>
-      <category>Branding</category>
-      <category>Illustration</category>
     </item>
   </channel>
 </rss>

@@ -8,12 +8,12 @@ Browse
 
 # Cities
 
-318 cities represented across the index.
+319 cities represented across the index.
 
-- [London](https://justadesignlist.com/city/london) (202)
+- [London](https://justadesignlist.com/city/london) (203)
 - [New York](https://justadesignlist.com/city/new-york) (176)
 - [Barcelona](https://justadesignlist.com/city/barcelona) (95)
-- [Paris](https://justadesignlist.com/city/paris) (76)
+- [Paris](https://justadesignlist.com/city/paris) (77)
 - [Los Angeles](https://justadesignlist.com/city/los-angeles) (59)
 - [Melbourne](https://justadesignlist.com/city/melbourne) (54)
 - [Madrid](https://justadesignlist.com/city/madrid) (53)
@@ -27,10 +27,10 @@ Browse
 - [Zurich](https://justadesignlist.com/city/zurich) (22)
 - [Oslo](https://justadesignlist.com/city/oslo) (21)
 - [Helsinki](https://justadesignlist.com/city/helsinki) (20)
-- [Milan](https://justadesignlist.com/city/milan) (18)
+- [Milan](https://justadesignlist.com/city/milan) (19)
 - [Hamburg](https://justadesignlist.com/city/hamburg) (16)
+- [Toronto](https://justadesignlist.com/city/toronto) (16)
 - [Munich](https://justadesignlist.com/city/munich) (15)
-- [Toronto](https://justadesignlist.com/city/toronto) (15)
 - [Vancouver](https://justadesignlist.com/city/vancouver) (15)
 - [Lisbon](https://justadesignlist.com/city/lisbon) (14)
 - [Athens](https://justadesignlist.com/city/athens) (13)
@@ -95,6 +95,7 @@ Browse
 - [Brisbane](https://justadesignlist.com/city/brisbane) (3)
 - [Denver](https://justadesignlist.com/city/denver) (3)
 - [Detroit](https://justadesignlist.com/city/detroit) (3)
+- [Dublin](https://justadesignlist.com/city/dublin) (3)
 - [Edinburgh](https://justadesignlist.com/city/edinburgh) (3)
 - [Eindhoven](https://justadesignlist.com/city/eindhoven) (3)
 - [Frankfurt](https://justadesignlist.com/city/frankfurt) (3)
@@ -122,7 +123,6 @@ Browse
 - [Christchurch](https://justadesignlist.com/city/christchurch) (2)
 - [Columbus](https://justadesignlist.com/city/columbus) (2)
 - [Cornwall](https://justadesignlist.com/city/cornwall) (2)
-- [Dublin](https://justadesignlist.com/city/dublin) (2)
 - [Elche](https://justadesignlist.com/city/elche) (2)
 - [Exeter](https://justadesignlist.com/city/exeter) (2)
 - [Firenze](https://justadesignlist.com/city/firenze) (2)
@@ -307,6 +307,7 @@ Browse
 - [Tampa](https://justadesignlist.com/city/tampa) (1)
 - [Tampere](https://justadesignlist.com/city/tampere) (1)
 - [Tbilisi](https://justadesignlist.com/city/tbilisi) (1)
+- [Tehran](https://justadesignlist.com/city/tehran) (1)
 - [Tel Aviv](https://justadesignlist.com/city/tel-aviv) (1)
 - [Terrassa](https://justadesignlist.com/city/terrassa) (1)
 - [Tijuana](https://justadesignlist.com/city/tijuana) (1)

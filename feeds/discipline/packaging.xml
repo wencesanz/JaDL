@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/discipline/packaging</link>
     <description>New additions to Just a Design List: Packaging studios.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:36:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:41:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/packaging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Post</title>
+      <link>https://justadesignlist.com/studio/post-dublin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/post-dublin</guid>
+      <pubDate>Thu, 31 Dec 2026 18:41:00 GMT</pubDate>
+      <description>Interactive/Digital · Branding · Packaging — Dublin, Ireland. https://poststudio.ie</description>
+      <category>Interactive/Digital</category>
+      <category>Branding</category>
+      <category>Packaging</category>
+    </item>
     <item>
       <title>Oveja &amp; Remi Packaging Design</title>
       <link>https://justadesignlist.com/studio/oveja-and-remi-packaging-design</link>
@@ -338,16 +348,6 @@
       <category>Graphic Design</category>
       <category>Illustration</category>
       <category>Typography</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Keita Takemura Studio</title>
-      <link>https://justadesignlist.com/studio/keita-takemura-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/keita-takemura-studio</guid>
-      <pubDate>Thu, 29 Oct 2026 15:45:00 GMT</pubDate>
-      <description>Graphic Design · Packaging · Interactive/Digital — London, England. https://keitatakemura.com/</description>
-      <category>Graphic Design</category>
       <category>Packaging</category>
       <category>Interactive/Digital</category>
     </item>

@@ -1,6 +1,6 @@
 ---
-title: "28 interactive/digital design studios in Canada"
-description: "28 independent interactive/digital studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "29 interactive/digital design studios in Canada"
+description: "29 independent interactive/digital studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ Country · Interactive/Digital
 
 # Interactive/Digital in Canada
 
-28 independent interactive/digital studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
+29 independent interactive/digital studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
@@ -35,6 +35,7 @@ Country · Interactive/Digital
 - [R—C](https://justadesignlist.com/studio/r-c) — Montreal, Canada
 - [Roko Gabrilo](https://justadesignlist.com/studio/roko-gabrilo) — Vancouver, Canada
 - [SORT](https://justadesignlist.com/studio/sort) — Vancouver, Canada
+- [Studio Abbasi / Design Associates](https://justadesignlist.com/studio/studio-abbasi-design-associates) — Toronto, Tehran, Canada, Iran
 - [SUPERFANTASTIC](https://justadesignlist.com/studio/superfantastic) — Toronto, Canada
 - [Supersystème](https://justadesignlist.com/studio/supersysteme) — Montreal, Canada
 - [Tomorrow Creative Services](https://justadesignlist.com/studio/tomorrow-creative-services) — Vancouver, Canada

@@ -1,12 +1,12 @@
 ---
 title: "Daybreak — Branding, Toronto, Canada · Just a Design List"
-description: "Daybreak: branding, interactive/digital and motion practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in April 2025."
+description: "Daybreak: branding, interactive/digital and motion practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in April 2025."
 url: "https://justadesignlist.com/studio/daybreak"
 ---
 
 # Daybreak
 
-Daybreak: branding, interactive/digital and motion practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in April 2025.
+Daybreak: branding, interactive/digital and motion practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in April 2025.
 
 - **Discipline:** Branding, Interactive/Digital, Motion
 - **City:** Toronto

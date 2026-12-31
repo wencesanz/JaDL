@@ -1,12 +1,12 @@
 ---
 title: "Parsons — Branding, Galway, Ireland · Just a Design List"
-description: "Parsons: branding practice based in Galway, Ireland. The only studio from Galway, one of 3 from Ireland on Just a Design List, added in June 2023."
+description: "Parsons: branding practice based in Galway, Ireland. The only studio from Galway, one of 4 from Ireland on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/parsons"
 ---
 
 # Parsons
 
-Parsons: branding practice based in Galway, Ireland. The only studio from Galway, one of 3 from Ireland on Just a Design List, added in June 2023.
+Parsons: branding practice based in Galway, Ireland. The only studio from Galway, one of 4 from Ireland on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding
 - **City:** Galway

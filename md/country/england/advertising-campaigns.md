@@ -1,6 +1,6 @@
 ---
-title: "38 advertising/campaigns design studios in England"
-description: "38 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "39 advertising/campaigns design studios in England"
+description: "39 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in England
 
-38 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+39 independent advertising/campaigns studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
 - [Airborne Studio](https://justadesignlist.com/studio/airborne-studio) — London, England
@@ -45,6 +45,7 @@ Country · Advertising/Campaigns
 - [SOLV](https://justadesignlist.com/studio/solv) — Kyiv, London, Zurich, Ukraine, England, Switzerland
 - [SOUP](https://justadesignlist.com/studio/soup) — London, England
 - [Spy](https://justadesignlist.com/studio/spy) — London, England
+- [Studio AM](https://justadesignlist.com/studio/studio-am) — London, Paris, England, France
 - [STUDIO DIAL](https://justadesignlist.com/studio/studio-dial) — London, England
 - [Studio Kiln](https://justadesignlist.com/studio/studio-kiln) — Cornwall, London, England
 - [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England

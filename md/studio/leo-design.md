@@ -1,12 +1,12 @@
 ---
 title: "Leo Design — Branding, Toronto, Canada · Just a Design List"
-description: "Leo Design: branding, interactive/digital and typography practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2026."
+description: "Leo Design: branding, interactive/digital and typography practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2026."
 url: "https://justadesignlist.com/studio/leo-design"
 ---
 
 # Leo Design
 
-Leo Design: branding, interactive/digital and typography practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2026.
+Leo Design: branding, interactive/digital and typography practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2026.
 
 - **Discipline:** Branding, Interactive/Digital, Typography, Packaging, Graphic Design, Advertising/Campaigns
 - **City:** Toronto

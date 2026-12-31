@@ -1,6 +1,6 @@
 ---
 title: "Browse by cover: every studio website, in random order · Just a Design List"
-description: "Every design studio website on Just a Design List as a wall of screenshots, shuffled on each visit. 1518 studios and designers."
+description: "Every design studio website on Just a Design List as a wall of screenshots, shuffled on each visit. 1522 studios and designers."
 url: "https://justadesignlist.com/look"
 ---
 
@@ -10,7 +10,7 @@ At random
 
 Every studio website in the list as a wall of screenshots, in a new random order on each visit.
 
-[Or read the full list of 1518 studios](https://justadesignlist.com/studios).
+[Or read the full list of 1522 studios](https://justadesignlist.com/studios).
 
 ---
 

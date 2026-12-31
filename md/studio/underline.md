@@ -1,12 +1,12 @@
 ---
 title: "Underline — Branding, Toronto, Canada · Just a Design List"
-description: "Underline: branding practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in May 2023."
+description: "Underline: branding practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/underline"
 ---
 
 # Underline
 
-Underline: branding practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in May 2023.
+Underline: branding practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in May 2023.
 
 - **Discipline:** Branding
 - **City:** Toronto

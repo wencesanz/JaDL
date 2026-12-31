@@ -1,6 +1,6 @@
 ---
-title: "478 packaging design studios worldwide, by city and country"
-description: "478 independent packaging studios and designers from 48 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "479 packaging design studios worldwide, by city and country"
+description: "479 independent packaging studios and designers from 49 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/packaging"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Packaging
 
-478 independent packaging studios and designers from 48 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+479 independent packaging studios and designers from 49 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France

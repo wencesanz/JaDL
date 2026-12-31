@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/city/london</link>
     <description>New additions to Just a Design List: design studios in London.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:21:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/london.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio AM</title>
+      <link>https://justadesignlist.com/studio/studio-am</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-am</guid>
+      <pubDate>Thu, 31 Dec 2026 18:21:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Advertising/Campaigns — London, England. https://www.studioaureliemichaud.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Luke Hoban</title>
       <link>https://justadesignlist.com/studio/luke-hoban</link>
@@ -301,20 +311,6 @@
       <category>Branding</category>
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>NB</title>
-      <link>https://justadesignlist.com/studio/nb</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/nb</guid>
-      <pubDate>Fri, 18 Sep 2026 09:24:00 GMT</pubDate>
-      <description>Graphic Design · Branding · Packaging · Advertising/Campaigns · Motion · Interactive/Digital · Illustration — London, England. https://nbstudio.co.uk/</description>
-      <category>Graphic Design</category>
-      <category>Branding</category>
-      <category>Packaging</category>
-      <category>Advertising/Campaigns</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
-      <category>Illustration</category>
     </item>
   </channel>
 </rss>

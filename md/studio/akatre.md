@@ -1,12 +1,12 @@
 ---
 title: "Akatre — Graphic Design, Paris, France · Just a Design List"
-description: "Akatre: graphic design practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in May 2023."
+description: "Akatre: graphic design practice based in Paris, France. One of 77 studios from Paris on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/akatre"
 ---
 
 # Akatre
 
-Akatre: graphic design practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in May 2023.
+Akatre: graphic design practice based in Paris, France. One of 77 studios from Paris on Just a Design List, added in May 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Paris

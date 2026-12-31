@@ -1,6 +1,6 @@
 ---
-title: "89 design studios in France: Graphic Design, Branding & more"
-description: "89 independent design studios in France, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
+title: "90 design studios in France: Graphic Design, Branding & more"
+description: "90 independent design studios in France, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/france"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # France
 
-89 independent design studios in France, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
+90 independent design studios in France, hand-picked: graphic design, branding and interactive/digital. Each with a link to its website and work.
 
-By discipline: [61 graphic design studios in France](https://justadesignlist.com/country/france/graphic-design) (61), [57 branding design studios in France](https://justadesignlist.com/country/france/branding) (57), [45 interactive/digital design studios in France](https://justadesignlist.com/country/france/interactive-digital) (45), [17 packaging design studios in France](https://justadesignlist.com/country/france/packaging) (17), [16 typography design studios in France](https://justadesignlist.com/country/france/typography) (16), [9 motion design studios in France](https://justadesignlist.com/country/france/motion) (9), [9 advertising/campaigns design studios in France](https://justadesignlist.com/country/france/advertising-campaigns) (9), [6 illustration design studios in France](https://justadesignlist.com/country/france/illustration) (6)
+By discipline: [62 graphic design studios in France](https://justadesignlist.com/country/france/graphic-design) (62), [58 branding design studios in France](https://justadesignlist.com/country/france/branding) (58), [45 interactive/digital design studios in France](https://justadesignlist.com/country/france/interactive-digital) (45), [17 packaging design studios in France](https://justadesignlist.com/country/france/packaging) (17), [16 typography design studios in France](https://justadesignlist.com/country/france/typography) (16), [10 advertising/campaigns design studios in France](https://justadesignlist.com/country/france/advertising-campaigns) (10), [9 motion design studios in France](https://justadesignlist.com/country/france/motion) (9), [6 illustration design studios in France](https://justadesignlist.com/country/france/illustration) (6)
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [adaaap](https://justadesignlist.com/studio/adaaap) — Bordeaux, France
@@ -85,6 +85,7 @@ By discipline: [61 graphic design studios in France](https://justadesignlist.com
 - [Snøhetta](https://justadesignlist.com/studio/sn-hetta) — Oslo, New York, San Francisco, Paris, Hong Kong, Melbourne, Innsbruck, Shenzhen, Adelaide, Norway, Australia, USA, France, Austria, China
 - [Source.paris](https://justadesignlist.com/studio/source-paris) — Paris, France
 - [Spassky Fischer](https://justadesignlist.com/studio/spassky-fischer) — Paris, France
+- [Studio AM](https://justadesignlist.com/studio/studio-am) — London, Paris, England, France
 - [Studio Erimus](https://justadesignlist.com/studio/studio-erimus) — Bordeaux, France
 - [Studio Fables](https://justadesignlist.com/studio/studio-fables) — Montreuil, France
 - [Studio Furious](https://justadesignlist.com/studio/studio-furious) — Paris, France

@@ -1,6 +1,6 @@
 ---
-title: "147 advertising/campaigns design studios worldwide, by city and country"
-description: "147 independent advertising/campaigns studios and designers from 28 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "148 advertising/campaigns design studios worldwide, by city and country"
+description: "148 independent advertising/campaigns studios and designers from 28 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Advertising/Campaigns
 
-147 independent advertising/campaigns studios and designers from 28 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+148 independent advertising/campaigns studios and designers from 28 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -133,6 +133,7 @@ Discipline
 - [Spy](https://justadesignlist.com/studio/spy) — London, England
 - [Stout Design, Inc.](https://justadesignlist.com/studio/stout-design-inc) — San Francisco, USA
 - [Studio & Marie](https://justadesignlist.com/studio/studio-and-marie) — New York, USA
+- [Studio AM](https://justadesignlist.com/studio/studio-am) — London, Paris, England, France
 - [STUDIO DIAL](https://justadesignlist.com/studio/studio-dial) — London, England
 - [studio FM milano](https://justadesignlist.com/studio/studio-fm-milano) — Milan, Italy
 - [Studio Freight](https://justadesignlist.com/studio/studio-freight) — Columbus, USA

@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/country/canada</link>
     <description>New additions to Just a Design List: design studios in Canada.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:38:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/canada.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio Abbasi / Design Associates</title>
+      <link>https://justadesignlist.com/studio/studio-abbasi-design-associates</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-abbasi-design-associates</guid>
+      <pubDate>Thu, 31 Dec 2026 18:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital — Toronto, Canada. https://www.studioabbasi.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Nathan Martell Studio</title>
       <link>https://justadesignlist.com/studio/nathan-martell-studio</link>
@@ -301,16 +311,6 @@
       <pubDate>Thu, 07 May 2026 08:07:00 GMT</pubDate>
       <description>Branding — Squamish, Canada. https://nickjohnston.ca/</description>
       <category>Branding</category>
-    </item>
-    <item>
-      <title>Daybreak</title>
-      <link>https://justadesignlist.com/studio/daybreak</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/daybreak</guid>
-      <pubDate>Wed, 02 Apr 2025 06:11:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital · Motion — Toronto, Canada. https://www.daybreak.studio/</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-      <category>Motion</category>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/country/italy</link>
     <description>New additions to Just a Design List: design studios in Italy.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:49:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/country/italy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Frakas</title>
+      <link>https://justadesignlist.com/studio/frakas</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/frakas</guid>
+      <pubDate>Thu, 31 Dec 2026 18:49:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital — Milan, Italy. https://frakas.design</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Essesi Design Studio</title>
       <link>https://justadesignlist.com/studio/essesi-design-studio</link>
@@ -305,14 +314,6 @@
       <category>Branding</category>
       <category>Packaging</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Matteo Gualandris</title>
-      <link>https://justadesignlist.com/studio/matteo-gualandris</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/matteo-gualandris</guid>
-      <pubDate>Wed, 31 May 2023 16:49:00 GMT</pubDate>
-      <description>Graphic Design — Milan, Italy. https://www.matteogualandris.com/</description>
-      <category>Graphic Design</category>
     </item>
   </channel>
 </rss>

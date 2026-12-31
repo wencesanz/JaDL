@@ -1,12 +1,12 @@
 ---
 title: "David Wall — Graphic Design, Dublin, Ireland · Just a Design List"
-description: "David Wall: graphic design practice based in Dublin, Ireland. One of 2 studios from Dublin on Just a Design List, added in June 2023."
+description: "David Wall: graphic design practice based in Dublin, Ireland. One of 3 studios from Dublin on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/david-wall"
 ---
 
 # David Wall
 
-David Wall: graphic design practice based in Dublin, Ireland. One of 2 studios from Dublin on Just a Design List, added in June 2023.
+David Wall: graphic design practice based in Dublin, Ireland. One of 3 studios from Dublin on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Dublin
@@ -22,6 +22,7 @@ David Wall: graphic design practice based in Dublin, Ireland. One of 2 studios f
 ## More from Dublin
 
 - [aad](https://justadesignlist.com/studio/aad)
+- [Post](https://justadesignlist.com/studio/post-dublin)
 
 ---
 

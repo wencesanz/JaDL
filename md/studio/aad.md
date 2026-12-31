@@ -1,12 +1,12 @@
 ---
 title: "aad — Branding, Dublin, Ireland · Just a Design List"
-description: "aad: branding and motion practice based in Dublin, Ireland. One of 2 studios from Dublin on Just a Design List, added in May 2023."
+description: "aad: branding and motion practice based in Dublin, Ireland. One of 3 studios from Dublin on Just a Design List, added in May 2023."
 url: "https://justadesignlist.com/studio/aad"
 ---
 
 # aad
 
-aad: branding and motion practice based in Dublin, Ireland. One of 2 studios from Dublin on Just a Design List, added in May 2023.
+aad: branding and motion practice based in Dublin, Ireland. One of 3 studios from Dublin on Just a Design List, added in May 2023.
 
 - **Discipline:** Branding, Motion
 - **City:** Dublin
@@ -22,6 +22,7 @@ aad: branding and motion practice based in Dublin, Ireland. One of 2 studios fro
 ## More from Dublin
 
 - [David Wall](https://justadesignlist.com/studio/david-wall)
+- [Post](https://justadesignlist.com/studio/post-dublin)
 
 ---
 

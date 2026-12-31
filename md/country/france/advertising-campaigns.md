@@ -1,6 +1,6 @@
 ---
-title: "9 advertising/campaigns design studios in France"
-description: "9 independent advertising/campaigns studios in France, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "10 advertising/campaigns design studios in France"
+description: "10 independent advertising/campaigns studios in France, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/france/advertising-campaigns"
 ---
 
@@ -10,7 +10,7 @@ Country · Advertising/Campaigns
 
 # Advertising/Campaigns in France
 
-9 independent advertising/campaigns studios in France, hand-picked for Just a Design List. Each with a link to its website and work.
+10 independent advertising/campaigns studios in France, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Grace Margetson Studio](https://justadesignlist.com/studio/grace-margetson-studio) — London, Paris, England, France
 - [Irradié](https://justadesignlist.com/studio/irradie) — Paris, France
@@ -19,6 +19,7 @@ Country · Advertising/Campaigns
 - [Nicolás Gloazzo](https://justadesignlist.com/studio/nicolas-gloazzo) — Paris, France
 - [Nothin’](https://justadesignlist.com/studio/nothin) — Paris, France
 - [OB Studio](https://justadesignlist.com/studio/ob-studio) — Paris, France
+- [Studio AM](https://justadesignlist.com/studio/studio-am) — London, Paris, England, France
 - [Walk A Thought](https://justadesignlist.com/studio/walk-a-thought) — Paris, France
 - [Yorgo&Co.](https://justadesignlist.com/studio/yorgoandco) — Paris, France
 

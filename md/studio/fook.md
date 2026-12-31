@@ -1,12 +1,12 @@
 ---
 title: "Fook — Branding, Toronto, Canada · Just a Design List"
-description: "Fook: branding and packaging practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in November 2024."
+description: "Fook: branding and packaging practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in November 2024."
 url: "https://justadesignlist.com/studio/fook"
 ---
 
 # Fook
 
-Fook: branding and packaging practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in November 2024.
+Fook: branding and packaging practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in November 2024.
 
 - **Discipline:** Branding, Packaging
 - **City:** Toronto

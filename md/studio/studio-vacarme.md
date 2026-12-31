@@ -1,12 +1,12 @@
 ---
 title: "Studio Vacarme — Graphic Design, Paris, France · Just a Design List"
-description: "Studio Vacarme: graphic design, interactive/digital and typography practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in December 2026."
+description: "Studio Vacarme: graphic design, interactive/digital and typography practice based in Paris, France. One of 77 studios from Paris on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/studio-vacarme"
 ---
 
 # Studio Vacarme
 
-Studio Vacarme: graphic design, interactive/digital and typography practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in December 2026.
+Studio Vacarme: graphic design, interactive/digital and typography practice based in Paris, France. One of 77 studios from Paris on Just a Design List, added in December 2026.
 
 - **Discipline:** Graphic Design, Interactive/Digital, Typography
 - **City:** Paris

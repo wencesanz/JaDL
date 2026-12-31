@@ -5,8 +5,17 @@
     <link>https://justadesignlist.com/region/rest-of-europe</link>
     <description>New additions to Just a Design List: design studios in Rest of Europe.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:49:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/rest-of-europe.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Frakas</title>
+      <link>https://justadesignlist.com/studio/frakas</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/frakas</guid>
+      <pubDate>Thu, 31 Dec 2026 18:49:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital — Milan, Italy. https://frakas.design</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Studio Vacarme</title>
       <link>https://justadesignlist.com/studio/studio-vacarme</link>
@@ -307,14 +316,6 @@
       <description>Graphic Design · Branding — Innsbruck, Austria. https://meinhardtaxer.com/</description>
       <category>Graphic Design</category>
       <category>Branding</category>
-    </item>
-    <item>
-      <title>Studio 11x1</title>
-      <link>https://justadesignlist.com/studio/studio-11x1</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-11x1</guid>
-      <pubDate>Mon, 19 Oct 2026 09:36:00 GMT</pubDate>
-      <description>Graphic Design — Lugano, Switzerland. https://www.studio11x1.ch/</description>
-      <category>Graphic Design</category>
     </item>
   </channel>
 </rss>

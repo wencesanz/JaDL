@@ -10,13 +10,13 @@ Browse
 
 9 disciplines represented across the index.
 
-- [Branding](https://justadesignlist.com/discipline/branding) (1205)
-- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (933)
-- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (756)
-- [Packaging](https://justadesignlist.com/discipline/packaging) (478)
+- [Branding](https://justadesignlist.com/discipline/branding) (1208)
+- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (936)
+- [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (759)
+- [Packaging](https://justadesignlist.com/discipline/packaging) (479)
 - [Motion](https://justadesignlist.com/discipline/motion) (240)
 - [Typography](https://justadesignlist.com/discipline/typography) (200)
-- [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (147)
+- [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (148)
 - [Illustration](https://justadesignlist.com/discipline/illustration) (116)
 - [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (20)
 

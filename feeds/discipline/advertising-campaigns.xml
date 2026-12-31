@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/discipline/advertising-campaigns</link>
     <description>New additions to Just a Design List: Advertising/Campaigns studios.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:21:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/advertising-campaigns.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio AM</title>
+      <link>https://justadesignlist.com/studio/studio-am</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-am</guid>
+      <pubDate>Thu, 31 Dec 2026 18:21:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Advertising/Campaigns — London, England. https://www.studioaureliemichaud.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Tales of Tomorrow</title>
       <link>https://justadesignlist.com/studio/tales-of-tomorrow</link>
@@ -340,17 +350,6 @@
       <category>Advertising/Campaigns</category>
       <category>Motion</category>
       <category>Illustration</category>
-    </item>
-    <item>
-      <title>Formatet</title>
-      <link>https://justadesignlist.com/studio/formatet</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/formatet</guid>
-      <pubDate>Mon, 21 Sep 2026 08:15:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Advertising/Campaigns · Interactive/Digital — Copenhagen, Denmark. https://formatet.dk/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Advertising/Campaigns</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

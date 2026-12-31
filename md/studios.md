@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1518 design studios and independent designers, A to Z."
+description: "Browse the full index of 1522 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1518 studios and designers
+# All 1522 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -514,6 +514,7 @@ The List
 - [Forwwward](https://justadesignlist.com/studio/forwwward) — Lisbon, Portugal · Interactive/Digital, Branding
 - [foster](https://justadesignlist.com/studio/foster) — Chicago, USA · Branding, Packaging, Advertising/Campaigns, Interactive/Digital
 - [Found](https://justadesignlist.com/studio/found) — London, England · Branding, Graphic Design, Motion, Interactive/Digital, Advertising/Campaigns
+- [Frakas](https://justadesignlist.com/studio/frakas) — Milan, Italy · Graphic Design, Interactive/Digital
 - [Fraser Muggeridge Studio](https://justadesignlist.com/studio/fraser-muggeridge-studio) — London, England · Graphic Design, Typography
 - [FREE PRACTICE](https://justadesignlist.com/studio/free-practice) — Malaga, Spain · Graphic Design, Branding
 - [Freytag Anderson](https://justadesignlist.com/studio/freytag-anderson) — Glasgow, Oban, Scotland · Branding
@@ -1056,6 +1057,7 @@ The List
 - [Pop-eye](https://justadesignlist.com/studio/pop-eye) — Milan, Italy · Branding, Graphic Design, Interactive/Digital, Packaging, Illustration, Motion
 - [Porto Rocha](https://justadesignlist.com/studio/porto-rocha) — New York, USA · Branding, Graphic Design, Interactive/Digital
 - [Positive Studio](https://justadesignlist.com/studio/positive-studio) — Palma de Mallorca, Spain · Branding, Graphic Design, Motion
+- [Post](https://justadesignlist.com/studio/post-dublin) — Dublin, Ireland · Interactive/Digital, Branding, Packaging
 - [POST](https://justadesignlist.com/studio/post) — London, England · Graphic Design, Typography, Branding, Interactive/Digital, Motion, Packaging
 - [Post Projects](https://justadesignlist.com/studio/post-projects) — Vancouver, Canada · Graphic Design, Branding, Interactive/Digital, Packaging
 - [Post-Spectacular Office](https://justadesignlist.com/studio/post-spectacular-office) — Thessaloniki, Greece · Graphic Design, Branding
@@ -1256,7 +1258,9 @@ The List
 - [Studia Studio](https://justadesignlist.com/studio/studia-studio) — Jersey City, USA · Branding, Packaging, Graphic Design, Interactive/Digital
 - [Studio & Marie](https://justadesignlist.com/studio/studio-and-marie) — New York, USA · Branding, Interactive/Digital, Motion, Packaging, Graphic Design, Advertising/Campaigns
 - [Studio 11x1](https://justadesignlist.com/studio/studio-11x1) — Lugano, Switzerland · Graphic Design
+- [Studio Abbasi / Design Associates](https://justadesignlist.com/studio/studio-abbasi-design-associates) — Toronto, Canada · Tehran, Iran · Branding, Graphic Design, Interactive/Digital
 - [Studio Albert Romagosa](https://justadesignlist.com/studio/studio-albert-romagosa) — Barcelona, Spain · Graphic Design
+- [Studio AM](https://justadesignlist.com/studio/studio-am) — London, England · Paris, France · Branding, Graphic Design, Advertising/Campaigns
 - [Studio Anthony Lane](https://justadesignlist.com/studio/studio-anthony-lane) — Minneapolis, USA · Graphic Design, Branding, Packaging
 - [Studio Aparte](https://justadesignlist.com/studio/studio-aparte) — Barcelona, Spain · Graphic Design
 - [Studio Banana](https://justadesignlist.com/studio/studio-banana) — London, England · Madrid, Spain · Lausanne, Basel, Switzerland · Branding, Graphic Design

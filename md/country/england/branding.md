@@ -1,6 +1,6 @@
 ---
-title: "215 branding design studios in England"
-description: "215 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "216 branding design studios in England"
+description: "216 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/england/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in England
 
-215 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
+216 independent branding studios in England, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -193,6 +193,7 @@ Country · Branding
 - [SPIN](https://justadesignlist.com/studio/spin) — London, England
 - [Spy](https://justadesignlist.com/studio/spy) — London, England
 - [Stereo Creative](https://justadesignlist.com/studio/stereo-creative) — London, England
+- [Studio AM](https://justadesignlist.com/studio/studio-am) — London, Paris, England, France
 - [Studio Banana](https://justadesignlist.com/studio/studio-banana) — London, Lausanne, Basel, Madrid, England, Spain, Switzerland
 - [Studio Blackburn](https://justadesignlist.com/studio/studio-blackburn) — London, England
 - [Studio Blup](https://justadesignlist.com/studio/studio-blup) — London, England

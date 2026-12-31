@@ -1,12 +1,12 @@
 ---
 title: "Concrete — Branding, Toronto, Canada · Just a Design List"
-description: "Concrete: branding, interactive/digital and graphic design practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in July 2026."
+description: "Concrete: branding, interactive/digital and graphic design practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/concrete"
 ---
 
 # Concrete
 
-Concrete: branding, interactive/digital and graphic design practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in July 2026.
+Concrete: branding, interactive/digital and graphic design practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Interactive/Digital, Graphic Design, Packaging
 - **City:** Toronto

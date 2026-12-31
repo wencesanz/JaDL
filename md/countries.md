@@ -8,20 +8,20 @@ Browse
 
 # Countries
 
-64 countries represented across the index.
+65 countries represented across the index.
 
 - [USA](https://justadesignlist.com/country/usa) (347)
-- [England](https://justadesignlist.com/country/england) (252)
+- [England](https://justadesignlist.com/country/england) (253)
 - [Spain](https://justadesignlist.com/country/spain) (204)
 - [Germany](https://justadesignlist.com/country/germany) (101)
 - [Australia](https://justadesignlist.com/country/australia) (95)
-- [France](https://justadesignlist.com/country/france) (89)
+- [France](https://justadesignlist.com/country/france) (90)
 - [The Netherlands](https://justadesignlist.com/country/the-netherlands) (62)
-- [Canada](https://justadesignlist.com/country/canada) (59)
+- [Canada](https://justadesignlist.com/country/canada) (60)
 - [Switzerland](https://justadesignlist.com/country/switzerland) (59)
 - [Sweden](https://justadesignlist.com/country/sweden) (48)
+- [Italy](https://justadesignlist.com/country/italy) (35)
 - [Denmark](https://justadesignlist.com/country/denmark) (34)
-- [Italy](https://justadesignlist.com/country/italy) (34)
 - [Norway](https://justadesignlist.com/country/norway) (26)
 - [Portugal](https://justadesignlist.com/country/portugal) (24)
 - [Austria](https://justadesignlist.com/country/austria) (21)
@@ -45,8 +45,8 @@ Browse
 - [Romania](https://justadesignlist.com/country/romania) (5)
 - [Turkey](https://justadesignlist.com/country/turkey) (5)
 - [Ukraine](https://justadesignlist.com/country/ukraine) (5)
+- [Ireland](https://justadesignlist.com/country/ireland) (4)
 - [Croatia](https://justadesignlist.com/country/croatia) (3)
-- [Ireland](https://justadesignlist.com/country/ireland) (3)
 - [Latvia](https://justadesignlist.com/country/latvia) (3)
 - [Russia](https://justadesignlist.com/country/russia) (3)
 - [Vietnam](https://justadesignlist.com/country/vietnam) (3)
@@ -64,6 +64,7 @@ Browse
 - [French Polynesia](https://justadesignlist.com/country/french-polynesia) (1)
 - [Georgia](https://justadesignlist.com/country/georgia) (1)
 - [Guatemala](https://justadesignlist.com/country/guatemala) (1)
+- [Iran](https://justadesignlist.com/country/iran) (1)
 - [Israel](https://justadesignlist.com/country/israel) (1)
 - [Kazakhstan](https://justadesignlist.com/country/kazakhstan) (1)
 - [Kenya](https://justadesignlist.com/country/kenya) (1)

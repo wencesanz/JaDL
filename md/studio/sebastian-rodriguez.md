@@ -1,12 +1,12 @@
 ---
 title: "Sebastián Rodríguez — Graphic Design, Toronto, Canada · Just a Design List"
-description: "Sebastián Rodríguez: graphic design practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2023."
+description: "Sebastián Rodríguez: graphic design practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/sebastian-rodriguez"
 ---
 
 # Sebastián Rodríguez
 
-Sebastián Rodríguez: graphic design practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2023.
+Sebastián Rodríguez: graphic design practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design
 - **City:** Toronto

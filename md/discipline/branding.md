@@ -1,6 +1,6 @@
 ---
-title: "1205 branding design studios worldwide, by city and country"
-description: "1205 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "1208 branding design studios worldwide, by city and country"
+description: "1208 independent branding studios and designers from 65 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/branding"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Branding
 
-1205 independent branding studios and designers from 64 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+1208 independent branding studios and designers from 65 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France

@@ -5,8 +5,38 @@
     <link>https://justadesignlist.com/discipline/branding</link>
     <description>New additions to Just a Design List: Branding studios.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:41:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/branding.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Post</title>
+      <link>https://justadesignlist.com/studio/post-dublin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/post-dublin</guid>
+      <pubDate>Thu, 31 Dec 2026 18:41:00 GMT</pubDate>
+      <description>Interactive/Digital · Branding · Packaging — Dublin, Ireland. https://poststudio.ie</description>
+      <category>Interactive/Digital</category>
+      <category>Branding</category>
+      <category>Packaging</category>
+    </item>
+    <item>
+      <title>Studio Abbasi / Design Associates</title>
+      <link>https://justadesignlist.com/studio/studio-abbasi-design-associates</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-abbasi-design-associates</guid>
+      <pubDate>Thu, 31 Dec 2026 18:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital — Toronto, Canada. https://www.studioabbasi.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Studio AM</title>
+      <link>https://justadesignlist.com/studio/studio-am</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-am</guid>
+      <pubDate>Thu, 31 Dec 2026 18:21:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Advertising/Campaigns — London, England. https://www.studioaureliemichaud.com/</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Tales of Tomorrow</title>
       <link>https://justadesignlist.com/studio/tales-of-tomorrow</link>
@@ -291,38 +321,6 @@
       <description>Branding · Interactive/Digital — Alicante, Spain. https://loco.studio</description>
       <category>Branding</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Massive</title>
-      <link>https://justadesignlist.com/studio/massive</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/massive</guid>
-      <pubDate>Fri, 20 Nov 2026 14:09:00 GMT</pubDate>
-      <description>Branding · Advertising/Campaigns · Motion — Los Angeles, USA. https://www.massive.work/</description>
-      <category>Branding</category>
-      <category>Advertising/Campaigns</category>
-      <category>Motion</category>
-    </item>
-    <item>
-      <title>Tom Mussak</title>
-      <link>https://justadesignlist.com/studio/tom-mussak</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/tom-mussak</guid>
-      <pubDate>Fri, 20 Nov 2026 09:34:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — England. https://tommu.services/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Pifarré–Vallejo Studio</title>
-      <link>https://justadesignlist.com/studio/pifarre-vallejo-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/pifarre-vallejo-studio</guid>
-      <pubDate>Thu, 19 Nov 2026 10:52:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Interactive/Digital · Typography — Barcelona, Spain. https://www.pifarrevallejo.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

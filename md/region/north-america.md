@@ -1,6 +1,6 @@
 ---
-title: "359 design studios in North America: Branding, Graphic Design & more"
-description: "359 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "360 design studios in North America: Branding, Graphic Design & more"
+description: "360 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/north-america"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # North America
 
-359 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+360 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China

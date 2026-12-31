@@ -1,12 +1,12 @@
 ---
 title: "SUPERFANTASTIC — Branding, Toronto, Canada · Just a Design List"
-description: "SUPERFANTASTIC: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in July 2026."
+description: "SUPERFANTASTIC: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/superfantastic"
 ---
 
 # SUPERFANTASTIC
 
-SUPERFANTASTIC: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in July 2026.
+SUPERFANTASTIC: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Toronto

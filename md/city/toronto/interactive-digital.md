@@ -1,6 +1,6 @@
 ---
-title: "8 interactive/digital design studios in Toronto"
-description: "8 independent interactive/digital studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "9 interactive/digital design studios in Toronto"
+description: "9 independent interactive/digital studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/toronto/interactive-digital"
 ---
 
@@ -10,7 +10,7 @@ City · Interactive/Digital
 
 # Interactive/Digital in Toronto
 
-8 independent interactive/digital studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work.
+9 independent interactive/digital studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Bruce Mau Design](https://justadesignlist.com/studio/bruce-mau-design) — Toronto, Canada
@@ -18,6 +18,7 @@ City · Interactive/Digital
 - [Cossette](https://justadesignlist.com/studio/cossette) — Montreal, Québec, Toronto, Halifax, Vancouver, Canada
 - [Daybreak](https://justadesignlist.com/studio/daybreak) — Toronto, Canada
 - [Leo Design](https://justadesignlist.com/studio/leo-design) — Toronto, Canada
+- [Studio Abbasi / Design Associates](https://justadesignlist.com/studio/studio-abbasi-design-associates) — Toronto, Tehran, Canada, Iran
 - [SUPERFANTASTIC](https://justadesignlist.com/studio/superfantastic) — Toronto, Canada
 - [Work by HOLIDAY](https://justadesignlist.com/studio/work-by-holiday) — Toronto, Canada
 

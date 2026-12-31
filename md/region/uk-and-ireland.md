@@ -1,6 +1,6 @@
 ---
-title: "248 design studios in the UK & Ireland: Branding, Graphic Design & more"
-description: "248 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "250 design studios in the UK & Ireland: Branding, Graphic Design & more"
+description: "250 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/uk-and-ireland"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # UK & Ireland
 
-248 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+250 independent design studios in the UK & Ireland, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [& Smith](https://justadesignlist.com/studio/and-smith) — London, England
 - [20(SOMETHING)](https://justadesignlist.com/studio/20-something) — London, England
@@ -192,6 +192,7 @@ Region
 - [Planning Unit](https://justadesignlist.com/studio/planning-unit) — London, England
 - [Play Grounds Studio](https://justadesignlist.com/studio/play-grounds-studio) — London, England
 - [Polytechnic](https://justadesignlist.com/studio/polytechnic) — London, England
+- [Post](https://justadesignlist.com/studio/post-dublin) — Dublin, Ireland
 - [POST](https://justadesignlist.com/studio/post) — London, England
 - [PostNew](https://justadesignlist.com/studio/postnew) — London, England
 - [Proxy](https://justadesignlist.com/studio/proxy) — London, Maharepa, England, French Polynesia
@@ -211,7 +212,6 @@ Region
 - [Smiling Wolf](https://justadesignlist.com/studio/smiling-wolf) — Liverpool, England
 - [SocioDesign](https://justadesignlist.com/studio/sociodesign) — London, England
 - [Sofia Pusa](https://justadesignlist.com/studio/sofia-pusa) — London, Helsinki, England, Finland
-- [Soft Power](https://justadesignlist.com/studio/soft-power) — London, England
 
 ---
 

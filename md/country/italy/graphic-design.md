@@ -1,6 +1,6 @@
 ---
-title: "25 graphic design studios in Italy"
-description: "25 independent graphic design studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "26 graphic design studios in Italy"
+description: "26 independent graphic design studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/italy/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Italy
 
-25 independent graphic design studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work.
+26 independent graphic design studios in Italy, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [2VSN Studio](https://justadesignlist.com/studio/2vsn-studio) — Brescia, Italy
 - [Abc&D](https://justadesignlist.com/studio/abcandd) — Munich, Athens, Milan, Germany, Greece, Italy
@@ -21,6 +21,7 @@ Country · Graphic Design
 - [Circular Agency](https://justadesignlist.com/studio/circular-agency) — Milan, Italy
 - [Due Studio](https://justadesignlist.com/studio/due-studio) — Perugia, Italy
 - [Eremo](https://justadesignlist.com/studio/eremo) — Milan, Italy
+- [Frakas](https://justadesignlist.com/studio/frakas) — Milan, Italy
 - [Giga](https://justadesignlist.com/studio/giga) — Milan, Italy
 - [Gionatan Nese](https://justadesignlist.com/studio/gionatan-nese) — Cernusco Lombardone, Italy
 - [Matteo Gualandris](https://justadesignlist.com/studio/matteo-gualandris) — Milan, Italy

@@ -1,6 +1,6 @@
 ---
-title: "10 graphic design studios in Toronto"
-description: "10 independent graphic design studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "11 graphic design studios in Toronto"
+description: "11 independent graphic design studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/toronto/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ City · Graphic Design
 
 # Graphic Design in Toronto
 
-10 independent graphic design studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work.
+11 independent graphic design studios in Toronto, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Bruce Mau Design](https://justadesignlist.com/studio/bruce-mau-design) — Toronto, Canada
@@ -20,6 +20,7 @@ City · Graphic Design
 - [Meat](https://justadesignlist.com/studio/meat) — Toronto, Beijing, Canada, China
 - [Public Address](https://justadesignlist.com/studio/public-address) — Toronto, Canada
 - [Sebastián Rodríguez](https://justadesignlist.com/studio/sebastian-rodriguez) — Toronto, Canada
+- [Studio Abbasi / Design Associates](https://justadesignlist.com/studio/studio-abbasi-design-associates) — Toronto, Tehran, Canada, Iran
 - [SUPERFANTASTIC](https://justadesignlist.com/studio/superfantastic) — Toronto, Canada
 - [Work by HOLIDAY](https://justadesignlist.com/studio/work-by-holiday) — Toronto, Canada
 

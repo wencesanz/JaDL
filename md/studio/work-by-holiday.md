@@ -1,12 +1,12 @@
 ---
 title: "Work by HOLIDAY — Branding, Toronto, Canada · Just a Design List"
-description: "Work by HOLIDAY: branding, packaging and interactive/digital practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in September 2026."
+description: "Work by HOLIDAY: branding, packaging and interactive/digital practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in September 2026."
 url: "https://justadesignlist.com/studio/work-by-holiday"
 ---
 
 # Work by HOLIDAY
 
-Work by HOLIDAY: branding, packaging and interactive/digital practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in September 2026.
+Work by HOLIDAY: branding, packaging and interactive/digital practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in September 2026.
 
 - **Discipline:** Branding, Packaging, Interactive/Digital, Graphic Design
 - **City:** Toronto

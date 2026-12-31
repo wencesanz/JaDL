@@ -1,12 +1,12 @@
 ---
 title: "Meat — Branding, Toronto, Canada · Just a Design List"
-description: "Meat: branding, packaging and graphic design practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2023."
+description: "Meat: branding, packaging and graphic design practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/meat"
 ---
 
 # Meat
 
-Meat: branding, packaging and graphic design practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2023.
+Meat: branding, packaging and graphic design practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Packaging, Graphic Design
 - **City:** Toronto, Beijing

@@ -1,12 +1,12 @@
 ---
 title: "Atelier Muesli — Graphic Design, Paris, France · Just a Design List"
-description: "Atelier Muesli: graphic design and branding practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in June 2023."
+description: "Atelier Muesli: graphic design and branding practice based in Paris, France. One of 77 studios from Paris on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/atelier-muesli"
 ---
 
 # Atelier Muesli
 
-Atelier Muesli: graphic design and branding practice based in Paris, France. One of 76 studios from Paris on Just a Design List, added in June 2023.
+Atelier Muesli: graphic design and branding practice based in Paris, France. One of 77 studios from Paris on Just a Design List, added in June 2023.
 
 - **Discipline:** Graphic Design, Branding
 - **City:** Paris

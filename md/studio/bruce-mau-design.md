@@ -1,12 +1,12 @@
 ---
 title: "Bruce Mau Design — Branding, Toronto, Canada · Just a Design List"
-description: "Bruce Mau Design: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2023."
+description: "Bruce Mau Design: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/bruce-mau-design"
 ---
 
 # Bruce Mau Design
 
-Bruce Mau Design: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2023.
+Bruce Mau Design: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital
 - **City:** Toronto

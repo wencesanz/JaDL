@@ -1,6 +1,6 @@
 ---
-title: "61 graphic design studios in France"
-description: "61 independent graphic design studios in France, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "62 graphic design studios in France"
+description: "62 independent graphic design studios in France, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/france/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in France
 
-61 independent graphic design studios in France, hand-picked for Just a Design List. Each with a link to its website and work.
+62 independent graphic design studios in France, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [adaaap](https://justadesignlist.com/studio/adaaap) — Bordeaux, France
 - [Akatre](https://justadesignlist.com/studio/akatre) — Paris, France
@@ -58,6 +58,7 @@ Country · Graphic Design
 - [Saint-Lazare](https://justadesignlist.com/studio/saint-lazare) — Paris, New York, France, USA
 - [Silence](https://justadesignlist.com/studio/silence) — Grenoble, France
 - [Spassky Fischer](https://justadesignlist.com/studio/spassky-fischer) — Paris, France
+- [Studio AM](https://justadesignlist.com/studio/studio-am) — London, Paris, England, France
 - [Studio Erimus](https://justadesignlist.com/studio/studio-erimus) — Bordeaux, France
 - [Studio Fables](https://justadesignlist.com/studio/studio-fables) — Montreuil, France
 - [Studio Ghazaal Vojdani](https://justadesignlist.com/studio/studio-ghazaal-vojdani) — Paris, France

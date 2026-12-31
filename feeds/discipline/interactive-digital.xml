@@ -5,8 +5,37 @@
     <link>https://justadesignlist.com/discipline/interactive-digital</link>
     <description>New additions to Just a Design List: Interactive/Digital studios.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:49:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/interactive-digital.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Frakas</title>
+      <link>https://justadesignlist.com/studio/frakas</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/frakas</guid>
+      <pubDate>Thu, 31 Dec 2026 18:49:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital — Milan, Italy. https://frakas.design</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Post</title>
+      <link>https://justadesignlist.com/studio/post-dublin</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/post-dublin</guid>
+      <pubDate>Thu, 31 Dec 2026 18:41:00 GMT</pubDate>
+      <description>Interactive/Digital · Branding · Packaging — Dublin, Ireland. https://poststudio.ie</description>
+      <category>Interactive/Digital</category>
+      <category>Branding</category>
+      <category>Packaging</category>
+    </item>
+    <item>
+      <title>Studio Abbasi / Design Associates</title>
+      <link>https://justadesignlist.com/studio/studio-abbasi-design-associates</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-abbasi-design-associates</guid>
+      <pubDate>Thu, 31 Dec 2026 18:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital — Toronto, Canada. https://www.studioabbasi.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Tales of Tomorrow</title>
       <link>https://justadesignlist.com/studio/tales-of-tomorrow</link>
@@ -285,36 +314,6 @@
       <category>Graphic Design</category>
       <category>Interactive/Digital</category>
       <category>Motion</category>
-    </item>
-    <item>
-      <title>Studio Chapeaux</title>
-      <link>https://justadesignlist.com/studio/studio-chapeaux</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-chapeaux</guid>
-      <pubDate>Mon, 23 Nov 2026 08:29:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Interactive/Digital — Hamburg, Germany. https://studiochapeaux.com</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>LOCO Studio</title>
-      <link>https://justadesignlist.com/studio/loco-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/loco-studio</guid>
-      <pubDate>Fri, 20 Nov 2026 14:37:00 GMT</pubDate>
-      <description>Branding · Interactive/Digital — Alicante, Spain. https://loco.studio</description>
-      <category>Branding</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Tom Mussak</title>
-      <link>https://justadesignlist.com/studio/tom-mussak</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/tom-mussak</guid>
-      <pubDate>Fri, 20 Nov 2026 09:34:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — England. https://tommu.services/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

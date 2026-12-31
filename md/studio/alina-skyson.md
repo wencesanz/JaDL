@@ -1,12 +1,12 @@
 ---
 title: "Alina Skyson — Branding, Toronto, Canada · Just a Design List"
-description: "Alina Skyson: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in August 2026."
+description: "Alina Skyson: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/alina-skyson"
 ---
 
 # Alina Skyson
 
-Alina Skyson: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in August 2026.
+Alina Skyson: branding, graphic design and interactive/digital practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in August 2026.
 
 - **Discipline:** Branding, Graphic Design, Interactive/Digital, Typography
 - **City:** Toronto

@@ -5,8 +5,47 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:03:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:16:04 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Frakas</title>
+      <link>https://frakas.design</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/frakas</guid>
+      <pubDate>Thu, 31 Dec 2026 18:49:00 GMT</pubDate>
+      <description>Graphic Design · Interactive/Digital — Milan, Italy.</description>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Post</title>
+      <link>https://poststudio.ie</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/post-dublin</guid>
+      <pubDate>Thu, 31 Dec 2026 18:41:00 GMT</pubDate>
+      <description>Interactive/Digital · Branding · Packaging — Dublin, Ireland.</description>
+      <category>Interactive/Digital</category>
+      <category>Branding</category>
+      <category>Packaging</category>
+    </item>
+    <item>
+      <title>Studio Abbasi / Design Associates</title>
+      <link>https://www.studioabbasi.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/studio-abbasi-design-associates</guid>
+      <pubDate>Thu, 31 Dec 2026 18:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital — Toronto, Tehran, Canada, Iran.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
+    <item>
+      <title>Studio AM</title>
+      <link>https://www.studioaureliemichaud.com/</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/studio-am</guid>
+      <pubDate>Thu, 31 Dec 2026 18:21:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Advertising/Campaigns — London, Paris, England, France.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Advertising/Campaigns</category>
+    </item>
     <item>
       <title>Tales of Tomorrow</title>
       <link>https://talesoftomorrow.studio</link>
@@ -269,42 +308,6 @@
       <category>Graphic Design</category>
       <category>Typography</category>
       <category>Motion</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Casey Roarty Studio</title>
-      <link>https://caseyroarty.studio/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/casey-roarty-studio</guid>
-      <pubDate>Mon, 30 Nov 2026 14:36:00 GMT</pubDate>
-      <description>Graphic Design — Oxfordshire, England.</description>
-      <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>Office Ben Ganz</title>
-      <link>https://officebenganz.com/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/office-ben-ganz</guid>
-      <pubDate>Mon, 30 Nov 2026 14:33:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Industrial Design — New York, USA.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Industrial Design</category>
-    </item>
-    <item>
-      <title>Heim+Viladrich</title>
-      <link>https://heimviladrich.com</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/heim-viladrich</guid>
-      <pubDate>Fri, 27 Nov 2026 19:00:00 GMT</pubDate>
-      <description>Industrial Design — Fabrègues, France.</description>
-      <category>Industrial Design</category>
-    </item>
-    <item>
-      <title>Folder</title>
-      <link>https://folder.studio</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/folder</guid>
-      <pubDate>Fri, 27 Nov 2026 18:54:00 GMT</pubDate>
-      <description>Graphic Design · Branding · Interactive/Digital — Los Angeles, USA.</description>
-      <category>Graphic Design</category>
-      <category>Branding</category>
       <category>Interactive/Digital</category>
     </item>
   </channel>

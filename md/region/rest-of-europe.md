@@ -1,6 +1,6 @@
 ---
-title: "396 design studios in the rest of Europe: Branding, Graphic Design & more"
-description: "396 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "397 design studios in the rest of Europe: Branding, Graphic Design & more"
+description: "397 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/rest-of-europe"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of Europe
 
-396 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+397 independent design studios in the rest of Europe, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [1042](https://justadesignlist.com/studio/1042) — Düsseldorf, Germany
@@ -129,6 +129,7 @@ Region
 - [Fontwerk](https://justadesignlist.com/studio/fontwerk) — Berlin, Germany
 - [For brands](https://justadesignlist.com/studio/for-brands) — Poznan, Genève, Poland, Switzerland
 - [Format](https://justadesignlist.com/studio/format) — Vincennes, France
+- [Frakas](https://justadesignlist.com/studio/frakas) — Milan, Italy
 - [From Form](https://justadesignlist.com/studio/from-form) — Rotterdam, The Netherlands
 - [Futur Neue](https://justadesignlist.com/studio/futur-neue) — Genève, Switzerland
 - [G2K Brand Design Agency](https://justadesignlist.com/studio/g2k-brand-design-agency) — Amsterdam, Groningen, The Netherlands
@@ -211,7 +212,6 @@ Region
 - [Marks](https://justadesignlist.com/studio/marks) — Genève, Switzerland
 - [Markwald Neusitzer Identity](https://justadesignlist.com/studio/markwald-neusitzer-identity) — Düsseldorf, Frankfurt, Germany
 - [Marmite Defontes](https://justadesignlist.com/studio/marmite-defontes) — Lausanne, Switzerland
-- [Matteo Gualandris](https://justadesignlist.com/studio/matteo-gualandris) — Milan, Italy
 
 ---
 

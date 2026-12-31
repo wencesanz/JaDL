@@ -1,12 +1,12 @@
 ---
 title: "Vanderbrand — Branding, Toronto, Canada · Just a Design List"
-description: "Vanderbrand: branding practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2023."
+description: "Vanderbrand: branding practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2023."
 url: "https://justadesignlist.com/studio/vanderbrand"
 ---
 
 # Vanderbrand
 
-Vanderbrand: branding practice based in Toronto, Canada. One of 15 studios from Toronto on Just a Design List, added in June 2023.
+Vanderbrand: branding practice based in Toronto, Canada. One of 16 studios from Toronto on Just a Design List, added in June 2023.
 
 - **Discipline:** Branding
 - **City:** Toronto

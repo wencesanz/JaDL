@@ -1,6 +1,6 @@
 ---
-title: "49 branding design studios in Paris"
-description: "49 independent branding studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "50 branding design studios in Paris"
+description: "50 independent branding studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/paris/branding"
 ---
 
@@ -10,7 +10,7 @@ City · Branding
 
 # Branding in Paris
 
-49 independent branding studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work.
+50 independent branding studios in Paris, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
 - [Antoine Peltier](https://justadesignlist.com/studio/antoine-peltier) — Paris, France
@@ -53,6 +53,7 @@ City · Branding
 - [Saint-Lazare](https://justadesignlist.com/studio/saint-lazare) — Paris, New York, France, USA
 - [Snøhetta](https://justadesignlist.com/studio/sn-hetta) — Oslo, New York, San Francisco, Paris, Hong Kong, Melbourne, Innsbruck, Shenzhen, Adelaide, Norway, Australia, USA, France, Austria, China
 - [Source.paris](https://justadesignlist.com/studio/source-paris) — Paris, France
+- [Studio AM](https://justadesignlist.com/studio/studio-am) — London, Paris, England, France
 - [Studio Furious](https://justadesignlist.com/studio/studio-furious) — Paris, France
 - [Studio Indice](https://justadesignlist.com/studio/studio-indice) — Paris, France
 - [Studio Jarvis](https://justadesignlist.com/studio/studio-jarvis) — Berlin, Paris, Germany, France

@@ -1,12 +1,12 @@
 ---
 title: "Luke Hoban — Graphic Design, London, England · Just a Design List"
-description: "Luke Hoban: graphic design and interactive/digital practice based in London, England. One of 202 studios from London on Just a Design List, added in December 2026."
+description: "Luke Hoban: graphic design and interactive/digital practice based in London, England. One of 203 studios from London on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/luke-hoban"
 ---
 
 # Luke Hoban
 
-Luke Hoban: graphic design and interactive/digital practice based in London, England. One of 202 studios from London on Just a Design List, added in December 2026.
+Luke Hoban: graphic design and interactive/digital practice based in London, England. One of 203 studios from London on Just a Design List, added in December 2026.
 
 - **Discipline:** Graphic Design, Interactive/Digital
 - **City:** London

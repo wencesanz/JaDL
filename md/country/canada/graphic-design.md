@@ -1,6 +1,6 @@
 ---
-title: "34 graphic design studios in Canada"
-description: "34 independent graphic design studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "35 graphic design studios in Canada"
+description: "35 independent graphic design studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/canada/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in Canada
 
-34 independent graphic design studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
+35 independent graphic design studios in Canada, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Alina Skyson](https://justadesignlist.com/studio/alina-skyson) — Toronto, Canada
 - [Applied Archive Atelier](https://justadesignlist.com/studio/applied-archive-atelier) — Montreal, Canada
@@ -42,6 +42,7 @@ Country · Graphic Design
 - [Saint Urbain](https://justadesignlist.com/studio/saint-urbain) — Los Angeles, Mexico City, Montreal, New York, USA, Canada, Mexico
 - [Sebastián Rodríguez](https://justadesignlist.com/studio/sebastian-rodriguez) — Toronto, Canada
 - [SORT](https://justadesignlist.com/studio/sort) — Vancouver, Canada
+- [Studio Abbasi / Design Associates](https://justadesignlist.com/studio/studio-abbasi-design-associates) — Toronto, Tehran, Canada, Iran
 - [SUPERFANTASTIC](https://justadesignlist.com/studio/superfantastic) — Toronto, Canada
 - [Supersystème](https://justadesignlist.com/studio/supersysteme) — Montreal, Canada
 - [Wedge](https://justadesignlist.com/studio/wedge) — Montreal, Los Angeles, Canada, USA

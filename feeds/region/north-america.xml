@@ -5,8 +5,18 @@
     <link>https://justadesignlist.com/region/north-america</link>
     <description>New additions to Just a Design List: design studios in North America.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:57:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:38:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/north-america.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Studio Abbasi / Design Associates</title>
+      <link>https://justadesignlist.com/studio/studio-abbasi-design-associates</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-abbasi-design-associates</guid>
+      <pubDate>Thu, 31 Dec 2026 18:38:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Interactive/Digital — Toronto, Canada. https://www.studioabbasi.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Interactive/Digital</category>
+    </item>
     <item>
       <title>Under After</title>
       <link>https://justadesignlist.com/studio/under-after</link>
@@ -299,14 +309,6 @@
       <category>Graphic Design</category>
       <category>Packaging</category>
       <category>Typography</category>
-    </item>
-    <item>
-      <title>Carolanebel</title>
-      <link>https://justadesignlist.com/studio/carolanebel</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/carolanebel</guid>
-      <pubDate>Tue, 13 Oct 2026 10:24:00 GMT</pubDate>
-      <description>Graphic Design — Montreal, Canada. https://carolanebel.com/</description>
-      <category>Graphic Design</category>
     </item>
   </channel>
 </rss>
