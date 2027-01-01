@@ -8,15 +8,15 @@ Categories
 
 # Disciplines
 
-- [Branding](https://justadesignlist.com/discipline/branding) (1208) — Identity systems, marks, and brand architecture.
-- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (936) — Print, editorial, and graphic practices in the broadest sense.
+- [Branding](https://justadesignlist.com/discipline/branding) (1210) — Identity systems, marks, and brand architecture.
+- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (939) — Print, editorial, and graphic practices in the broadest sense.
 - [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (759) — Digital product, art direction for the web, motion-led sites.
-- [Packaging](https://justadesignlist.com/discipline/packaging) (479) — Form, label, and the object that leaves the shelf.
+- [Packaging](https://justadesignlist.com/discipline/packaging) (481) — Form, label, and the object that leaves the shelf.
 - [Motion](https://justadesignlist.com/discipline/motion) (240) — Title sequences, loops, and design that moves.
-- [Typography](https://justadesignlist.com/discipline/typography) (200) — Type design, custom lettering, and the specimen as a medium.
+- [Typography](https://justadesignlist.com/discipline/typography) (201) — Type design, custom lettering, and the specimen as a medium.
 - [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (148) — Campaigns and the applied arts of persuasion.
 - [Illustration](https://justadesignlist.com/discipline/illustration) (116) — Drawing as a discipline, alone or alongside design.
-- [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (20) — Objects, furniture, and the three-dimensional edge of the field.
+- [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (21) — Objects, furniture, and the three-dimensional edge of the field.
 
 ---
 

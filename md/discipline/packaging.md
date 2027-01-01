@@ -1,6 +1,6 @@
 ---
-title: "479 packaging design studios worldwide, by city and country"
-description: "479 independent packaging studios and designers from 49 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "481 packaging design studios worldwide, by city and country"
+description: "481 independent packaging studios and designers from 49 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/packaging"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Packaging
 
-479 independent packaging studios and designers from 49 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+481 independent packaging studios and designers from 49 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Paris, Slovenia, France
@@ -135,6 +135,7 @@ Discipline
 - [Duane Dalton Design](https://justadesignlist.com/studio/duane-dalton-design) — London, England
 - [Dum Dum Studio ®](https://justadesignlist.com/studio/dum-dum-studio) — Monterrey, Mexico
 - [Duzi Studio](https://justadesignlist.com/studio/duzi-studio) — London, England
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China
 - [Egg Agency](https://justadesignlist.com/studio/egg-agency) — London, England
 - [EIGA](https://justadesignlist.com/studio/eiga) — Hamburg, Germany
 - [Eighth Day](https://justadesignlist.com/studio/eighth-day) — Brighton, England
@@ -211,7 +212,6 @@ Discipline
 - [Idol](https://justadesignlist.com/studio/idol) — Los Angeles, San Francisco, USA
 - [Indego design](https://justadesignlist.com/studio/indego-design) — Macau, China
 - [Infinito](https://justadesignlist.com/studio/infinito) — Lima, Madrid, Stockholm, Peru, Spain, Sweden
-- [Ingrid Picanyol Studio](https://justadesignlist.com/studio/ingrid-picanyol-studio) — Barcelona, Spain
 
 ---
 

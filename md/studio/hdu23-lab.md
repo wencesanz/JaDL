@@ -1,12 +1,12 @@
 ---
 title: "HDU²³ Lab — Branding, Wuxi, China · Just a Design List"
-description: "HDU²³ Lab: branding and packaging practice based in Wuxi, China. The only studio from Wuxi, one of 18 from China on Just a Design List, added in November 2024."
+description: "HDU²³ Lab: branding and packaging practice based in Wuxi, China. The only studio from Wuxi, one of 19 from China on Just a Design List, added in November 2024."
 url: "https://justadesignlist.com/studio/hdu23-lab"
 ---
 
 # HDU²³ Lab
 
-HDU²³ Lab: branding and packaging practice based in Wuxi, China. The only studio from Wuxi, one of 18 from China on Just a Design List, added in November 2024.
+HDU²³ Lab: branding and packaging practice based in Wuxi, China. The only studio from Wuxi, one of 19 from China on Just a Design List, added in November 2024.
 
 - **Discipline:** Branding, Packaging
 - **City:** Wuxi

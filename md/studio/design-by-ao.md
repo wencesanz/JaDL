@@ -1,12 +1,12 @@
 ---
 title: "Design by AO — Branding, Shenzhen, China · Just a Design List"
-description: "Design by AO: branding, graphic design and advertising/campaigns practice based in Shenzhen, China. One of 2 studios from Shenzhen on Just a Design List, added in August 2026."
+description: "Design by AO: branding, graphic design and advertising/campaigns practice based in Shenzhen, China. One of 3 studios from Shenzhen on Just a Design List, added in August 2026."
 url: "https://justadesignlist.com/studio/design-by-ao"
 ---
 
 # Design by AO
 
-Design by AO: branding, graphic design and advertising/campaigns practice based in Shenzhen, China. One of 2 studios from Shenzhen on Just a Design List, added in August 2026.
+Design by AO: branding, graphic design and advertising/campaigns practice based in Shenzhen, China. One of 3 studios from Shenzhen on Just a Design List, added in August 2026.
 
 - **Discipline:** Branding, Graphic Design, Advertising/Campaigns, Packaging, Motion
 - **City:** Shenzhen
@@ -21,6 +21,7 @@ Design by AO: branding, graphic design and advertising/campaigns practice based 
 
 ## More from Shenzhen
 
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio)
 - [Snøhetta](https://justadesignlist.com/studio/sn-hetta)
 
 ---

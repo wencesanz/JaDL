@@ -5,8 +5,38 @@
     <link>https://justadesignlist.com/discipline/graphic-design</link>
     <description>New additions to Just a Design List: Graphic Design studios.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:49:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:56:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/discipline/graphic-design.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Eric Timothy Carlson</title>
+      <link>https://justadesignlist.com/studio/eric-timothy-carlson</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/eric-timothy-carlson</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:00 GMT</pubDate>
+      <description>Graphic Design — New York, USA. https://www.erictimothycarlson.com</description>
+      <category>Graphic Design</category>
+    </item>
+    <item>
+      <title>Studio Bookmark</title>
+      <link>https://justadesignlist.com/studio/studio-bookmark</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-bookmark</guid>
+      <pubDate>Fri, 01 Jan 2027 16:54:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Industrial Design — Austin, USA. https://studio-bookmark.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Industrial Design</category>
+    </item>
+    <item>
+      <title>DXD Studio</title>
+      <link>https://justadesignlist.com/studio/dxd-studio</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/dxd-studio</guid>
+      <pubDate>Fri, 01 Jan 2027 16:51:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Packaging — Shenzhen, China. https://dxdxdxd.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Packaging</category>
+    </item>
     <item>
       <title>Frakas</title>
       <link>https://justadesignlist.com/studio/frakas</link>
@@ -287,39 +317,6 @@
       <pubDate>Mon, 23 Nov 2026 09:41:00 GMT</pubDate>
       <description>Graphic Design — New York, USA. https://callumabbott.info/</description>
       <category>Graphic Design</category>
-    </item>
-    <item>
-      <title>Studio Chapeaux</title>
-      <link>https://justadesignlist.com/studio/studio-chapeaux</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-chapeaux</guid>
-      <pubDate>Mon, 23 Nov 2026 08:29:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Interactive/Digital — Hamburg, Germany. https://studiochapeaux.com</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Tom Mussak</title>
-      <link>https://justadesignlist.com/studio/tom-mussak</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/tom-mussak</guid>
-      <pubDate>Fri, 20 Nov 2026 09:34:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — England. https://tommu.services/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Pifarré–Vallejo Studio</title>
-      <link>https://justadesignlist.com/studio/pifarre-vallejo-studio</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/pifarre-vallejo-studio</guid>
-      <pubDate>Thu, 19 Nov 2026 10:52:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Interactive/Digital · Typography — Barcelona, Spain. https://www.pifarrevallejo.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Interactive/Digital</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

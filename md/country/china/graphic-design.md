@@ -1,6 +1,6 @@
 ---
-title: "10 graphic design studios in China"
-description: "10 independent graphic design studios in China, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "11 graphic design studios in China"
+description: "11 independent graphic design studios in China, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/china/graphic-design"
 ---
 
@@ -10,12 +10,13 @@ Country · Graphic Design
 
 # Graphic Design in China
 
-10 independent graphic design studios in China, hand-picked for Just a Design List. Each with a link to its website and work.
+11 independent graphic design studios in China, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [alonglongtime](https://justadesignlist.com/studio/alonglongtime) — Hong Kong, China
 - [BD85BD85](https://justadesignlist.com/studio/bd85bd85) — Hong Kong, London, China, England
 - [BY-ENJOY](https://justadesignlist.com/studio/by-enjoy) — China
 - [Design by AO](https://justadesignlist.com/studio/design-by-ao) — Shenzhen, China
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China
 - [Indego design](https://justadesignlist.com/studio/indego-design) — Macau, China
 - [Meat](https://justadesignlist.com/studio/meat) — Toronto, Beijing, Canada, China
 - [ori studio](https://justadesignlist.com/studio/ori-studio) — Beijing, China

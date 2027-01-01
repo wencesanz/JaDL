@@ -1,6 +1,6 @@
 ---
-title: "360 design studios in North America: Branding, Graphic Design & more"
-description: "360 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "362 design studios in North America: Branding, Graphic Design & more"
+description: "362 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/north-america"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # North America
 
-360 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+362 independent design studios in North America, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China
@@ -125,6 +125,7 @@ Region
 - [Emily Klaebe](https://justadesignlist.com/studio/emily-klaebe) — Portland, USA
 - [ENVOY](https://justadesignlist.com/studio/envoy) — Irvine, USA
 - [Eric Hu studio](https://justadesignlist.com/studio/eric-hu-studio) — New York, USA
+- [Eric Timothy Carlson](https://justadesignlist.com/studio/eric-timothy-carlson) — New York, USA
 - [Erik Jonsson](https://justadesignlist.com/studio/erik-jonsson) — San Francisco, USA
 - [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
 - [EST+6](https://justadesignlist.com/studio/est-6) — New York, Barcelona, USA, Spain
@@ -211,7 +212,6 @@ Region
 - [Marina Zertuche](https://justadesignlist.com/studio/marina-zertuche) — Austin, USA
 - [Massive](https://justadesignlist.com/studio/massive) — Los Angeles, USA
 - [Mast](https://justadesignlist.com/studio/mast) — Denver, USA
-- [Matchstic](https://justadesignlist.com/studio/matchstic) — Atlanta, USA
 
 ---
 

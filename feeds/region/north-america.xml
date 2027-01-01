@@ -5,8 +5,27 @@
     <link>https://justadesignlist.com/region/north-america</link>
     <description>New additions to Just a Design List: design studios in North America.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:56:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/region/north-america.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Eric Timothy Carlson</title>
+      <link>https://justadesignlist.com/studio/eric-timothy-carlson</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/eric-timothy-carlson</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:00 GMT</pubDate>
+      <description>Graphic Design — New York, USA. https://www.erictimothycarlson.com</description>
+      <category>Graphic Design</category>
+    </item>
+    <item>
+      <title>Studio Bookmark</title>
+      <link>https://justadesignlist.com/studio/studio-bookmark</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/studio-bookmark</guid>
+      <pubDate>Fri, 01 Jan 2027 16:54:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Industrial Design — Austin, USA. https://studio-bookmark.com</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Industrial Design</category>
+    </item>
     <item>
       <title>Studio Abbasi / Design Associates</title>
       <link>https://justadesignlist.com/studio/studio-abbasi-design-associates</link>
@@ -288,27 +307,6 @@
       <description>Branding · Interactive/Digital — New York, USA. https://dmcg.co/</description>
       <category>Branding</category>
       <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Lucy Andersen</title>
-      <link>https://justadesignlist.com/studio/lucy-andersen</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/lucy-andersen</guid>
-      <pubDate>Wed, 21 Oct 2026 07:54:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital — New York, USA. https://www.lucyandersen.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Acquazzone</title>
-      <link>https://justadesignlist.com/studio/acquazzone</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/acquazzone</guid>
-      <pubDate>Tue, 13 Oct 2026 20:40:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Packaging · Typography — San Francisco, USA. https://acquazzone.net/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Packaging</category>
-      <category>Typography</category>
     </item>
   </channel>
 </rss>

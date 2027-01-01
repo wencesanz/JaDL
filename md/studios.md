@@ -1,12 +1,12 @@
 ---
 title: "All studios · Just a Design List"
-description: "Browse the full index of 1522 design studios and independent designers, A to Z."
+description: "Browse the full index of 1525 design studios and independent designers, A to Z."
 url: "https://justadesignlist.com/studios"
 ---
 
 The List
 
-# All 1522 studios and designers
+# All 1525 studios and designers
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China · Branding, Motion, Interactive/Digital, Typography, Packaging
 - [.raw](https://justadesignlist.com/studio/raw) — Ljubljana, Slovenia · Paris, France · Branding, Interactive/Digital, Packaging, Motion
@@ -402,6 +402,7 @@ The List
 - [DutchScot](https://justadesignlist.com/studio/dutchscot) — London, England · Graphic Design, Branding
 - [Duties Design Studio](https://justadesignlist.com/studio/duties-design-studio) — Oslo, Norway · Branding, Interactive/Digital
 - [Duzi Studio](https://justadesignlist.com/studio/duzi-studio) — London, England · Branding, Packaging, Illustration, Interactive/Digital
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China · Branding, Graphic Design, Typography, Packaging
 - [E&W Design Studio](https://justadesignlist.com/studio/eandw-design-studio) — Stockholm, Sweden · Branding, Interactive/Digital, Advertising/Campaigns
 - [Eddie Mandell](https://justadesignlist.com/studio/eddie-mandell) — New York, USA · Graphic Design
 - [EDIT](https://justadesignlist.com/studio/edit) — Manchester, England · Branding
@@ -426,6 +427,7 @@ The List
 - [ENVOY](https://justadesignlist.com/studio/envoy) — Irvine, USA · Branding, Interactive/Digital, Advertising/Campaigns
 - [Eremo](https://justadesignlist.com/studio/eremo) — Milan, Italy · Branding, Graphic Design, Packaging, Interactive/Digital
 - [Eric Hu studio](https://justadesignlist.com/studio/eric-hu-studio) — New York, USA · Graphic Design, Typography, Branding
+- [Eric Timothy Carlson](https://justadesignlist.com/studio/eric-timothy-carlson) — New York, USA · Graphic Design
 - [Erik Jonsson](https://justadesignlist.com/studio/erik-jonsson) — San Francisco, USA · Graphic Design, Interactive/Digital
 - [Errea](https://justadesignlist.com/studio/errea) — Pamplona, Cádiz, Madrid, Spain · Graphic Design, Typography
 - [Erretres](https://justadesignlist.com/studio/erretres) — Madrid, Spain · Brussels, Belgium · Branding, Interactive/Digital
@@ -1269,6 +1271,7 @@ The List
 - [Studio Blackburn](https://justadesignlist.com/studio/studio-blackburn) — London, England · Branding
 - [Studio Bland](https://justadesignlist.com/studio/studio-bland) — Melbourne, Brisbane, Australia · Branding, Graphic Design, Interactive/Digital
 - [Studio Blup](https://justadesignlist.com/studio/studio-blup) — London, England · Branding
+- [Studio Bookmark](https://justadesignlist.com/studio/studio-bookmark) — Austin, USA · Branding, Graphic Design, Packaging, Industrial Design
 - [Studio Brave](https://justadesignlist.com/studio/studio-brave) — Melbourne, Australia · Branding, Graphic Design, Interactive/Digital
 - [Studio Bruch](https://justadesignlist.com/studio/studio-bruch) — Graz, Austria · Graphic Design, Branding, Packaging
 - [Studio C](https://justadesignlist.com/studio/studio-c) — Copenhagen, Denmark · Graphic Design, Branding

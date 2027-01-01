@@ -1,6 +1,6 @@
 ---
-title: "185 graphic design studios in USA"
-description: "185 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "187 graphic design studios in USA"
+description: "187 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/graphic-design"
 ---
 
@@ -10,7 +10,7 @@ Country · Graphic Design
 
 # Graphic Design in USA
 
-185 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+187 independent graphic design studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [7D8](https://justadesignlist.com/studio/7d8) — Salt Lake City, USA
@@ -68,6 +68,7 @@ Country · Graphic Design
 - [Elvis Benicio](https://justadesignlist.com/studio/elvis-benicio) — San Francisco, USA
 - [Emily Klaebe](https://justadesignlist.com/studio/emily-klaebe) — Portland, USA
 - [Eric Hu studio](https://justadesignlist.com/studio/eric-hu-studio) — New York, USA
+- [Eric Timothy Carlson](https://justadesignlist.com/studio/eric-timothy-carlson) — New York, USA
 - [Erik Jonsson](https://justadesignlist.com/studio/erik-jonsson) — San Francisco, USA
 - [Everything Studio](https://justadesignlist.com/studio/everything-studio) — New York, USA
 - [Farbod Kokabi](https://justadesignlist.com/studio/farbod-kokabi) — San Francisco, USA
@@ -166,6 +167,7 @@ Country · Graphic Design
 - [Studia Studio](https://justadesignlist.com/studio/studia-studio) — Jersey City, USA
 - [Studio & Marie](https://justadesignlist.com/studio/studio-and-marie) — New York, USA
 - [Studio Anthony Lane](https://justadesignlist.com/studio/studio-anthony-lane) — Minneapolis, USA
+- [Studio Bookmark](https://justadesignlist.com/studio/studio-bookmark) — Austin, USA
 - [Studio Elana Schlenker](https://justadesignlist.com/studio/studio-elana-schlenker) — New York, USA
 - [Studio Gonzalo Hergueta](https://justadesignlist.com/studio/studio-gonzalo-hergueta) — New York, USA
 - [Studio NMW](https://justadesignlist.com/studio/studio-nmw) — New York, USA

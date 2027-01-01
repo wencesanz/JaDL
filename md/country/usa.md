@@ -1,6 +1,6 @@
 ---
-title: "347 design studios in USA: Branding, Graphic Design & more"
-description: "347 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
+title: "349 design studios in USA: Branding, Graphic Design & more"
+description: "349 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # USA
 
-347 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
+349 independent design studios in USA, hand-picked: branding, graphic design and interactive/digital. Each with a link to its website and work.
 
-By discipline: [278 branding design studios in USA](https://justadesignlist.com/country/usa/branding) (278), [185 graphic design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (185), [166 interactive/digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (166), [111 packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (111), [52 typography design studios in USA](https://justadesignlist.com/country/usa/typography) (52), [52 motion design studios in USA](https://justadesignlist.com/country/usa/motion) (52), [34 advertising/campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [30 illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30), [7 industrial design studios in USA](https://justadesignlist.com/country/usa/industrial-design) (7)
+By discipline: [279 branding design studios in USA](https://justadesignlist.com/country/usa/branding) (279), [187 graphic design studios in USA](https://justadesignlist.com/country/usa/graphic-design) (187), [166 interactive/digital design studios in USA](https://justadesignlist.com/country/usa/interactive-digital) (166), [112 packaging design studios in USA](https://justadesignlist.com/country/usa/packaging) (112), [52 typography design studios in USA](https://justadesignlist.com/country/usa/typography) (52), [52 motion design studios in USA](https://justadesignlist.com/country/usa/motion) (52), [34 advertising/campaigns design studios in USA](https://justadesignlist.com/country/usa/advertising-campaigns) (34), [30 illustration design studios in USA](https://justadesignlist.com/country/usa/illustration) (30), [8 industrial design studios in USA](https://justadesignlist.com/country/usa/industrial-design) (8)
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -116,6 +116,7 @@ By discipline: [278 branding design studios in USA](https://justadesignlist.com/
 - [Emily Klaebe](https://justadesignlist.com/studio/emily-klaebe) — Portland, USA
 - [ENVOY](https://justadesignlist.com/studio/envoy) — Irvine, USA
 - [Eric Hu studio](https://justadesignlist.com/studio/eric-hu-studio) — New York, USA
+- [Eric Timothy Carlson](https://justadesignlist.com/studio/eric-timothy-carlson) — New York, USA
 - [Erik Jonsson](https://justadesignlist.com/studio/erik-jonsson) — San Francisco, USA
 - [Essen](https://justadesignlist.com/studio/essen) — Amsterdam, New York, San Francisco, Stockholm, The Netherlands, USA, Sweden
 - [Essesi Design Studio](https://justadesignlist.com/studio/essesi-design-studio) — Los Angeles, Milan, Mexico City, USA, Italy, Mexico
@@ -213,7 +214,6 @@ By discipline: [278 branding design studios in USA](https://justadesignlist.com/
 - [Moment](https://justadesignlist.com/studio/moment) — San Francisco, USA
 - [Moniker](https://justadesignlist.com/studio/moniker) — San Francisco, USA
 - [monopo](https://justadesignlist.com/studio/monopo) — London, Tokyo, Paris, New York, England, Japan, France, USA
-- [MoreSimple](https://justadesignlist.com/studio/moresimple) — Tampa, USA
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Marina Zertuche — Branding, Austin, USA · Just a Design List"
-description: "Marina Zertuche: branding, graphic design and advertising/campaigns practice based in Austin, USA. One of 6 studios from Austin on Just a Design List, added in November 2026."
+description: "Marina Zertuche: branding, graphic design and advertising/campaigns practice based in Austin, USA. One of 7 studios from Austin on Just a Design List, added in November 2026."
 url: "https://justadesignlist.com/studio/marina-zertuche"
 ---
 
 # Marina Zertuche
 
-Marina Zertuche: branding, graphic design and advertising/campaigns practice based in Austin, USA. One of 6 studios from Austin on Just a Design List, added in November 2026.
+Marina Zertuche: branding, graphic design and advertising/campaigns practice based in Austin, USA. One of 7 studios from Austin on Just a Design List, added in November 2026.
 
 - **Discipline:** Branding, Graphic Design, Advertising/Campaigns
 - **City:** Austin
@@ -25,6 +25,7 @@ Marina Zertuche: branding, graphic design and advertising/campaigns practice bas
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Goodside](https://justadesignlist.com/studio/goodside)
 - [In-House Intl](https://justadesignlist.com/studio/in-house-intl)
+- [Studio Bookmark](https://justadesignlist.com/studio/studio-bookmark)
 - [Superexpresso](https://justadesignlist.com/studio/superexpresso)
 
 ---

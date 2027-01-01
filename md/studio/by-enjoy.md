@@ -1,12 +1,12 @@
 ---
 title: "BY-ENJOY — Graphic Design, China · Just a Design List"
-description: "BY-ENJOY: graphic design and branding practice based in China. One of 18 from China on Just a Design List, added in June 2026."
+description: "BY-ENJOY: graphic design and branding practice based in China. One of 19 from China on Just a Design List, added in June 2026."
 url: "https://justadesignlist.com/studio/by-enjoy"
 ---
 
 # BY-ENJOY
 
-BY-ENJOY: graphic design and branding practice based in China. One of 18 from China on Just a Design List, added in June 2026.
+BY-ENJOY: graphic design and branding practice based in China. One of 19 from China on Just a Design List, added in June 2026.
 
 - **Discipline:** Graphic Design, Branding
 - **Country:** China

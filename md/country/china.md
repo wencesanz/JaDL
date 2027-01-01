@@ -1,6 +1,6 @@
 ---
-title: "18 design studios in China: Branding, Packaging & more"
-description: "18 independent design studios in China, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
+title: "19 design studios in China: Branding, Packaging & more"
+description: "19 independent design studios in China, hand-picked: branding, packaging and graphic design. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/china"
 ---
 
@@ -10,9 +10,9 @@ Country
 
 # China
 
-18 independent design studios in China, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
+19 independent design studios in China, hand-picked: branding, packaging and graphic design. Each with a link to its website and work.
 
-By discipline: [16 branding design studios in China](https://justadesignlist.com/country/china/branding) (16), [12 packaging design studios in China](https://justadesignlist.com/country/china/packaging) (12), [10 graphic design studios in China](https://justadesignlist.com/country/china/graphic-design) (10), [6 interactive/digital design studios in China](https://justadesignlist.com/country/china/interactive-digital) (6)
+By discipline: [17 branding design studios in China](https://justadesignlist.com/country/china/branding) (17), [13 packaging design studios in China](https://justadesignlist.com/country/china/packaging) (13), [11 graphic design studios in China](https://justadesignlist.com/country/china/graphic-design) (11), [6 interactive/digital design studios in China](https://justadesignlist.com/country/china/interactive-digital) (6)
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China
@@ -21,6 +21,7 @@ By discipline: [16 branding design studios in China](https://justadesignlist.com
 - [Blow](https://justadesignlist.com/studio/blow) — Hong Kong, China
 - [BY-ENJOY](https://justadesignlist.com/studio/by-enjoy) — China
 - [Design by AO](https://justadesignlist.com/studio/design-by-ao) — Shenzhen, China
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China
 - [HDU²³ Lab](https://justadesignlist.com/studio/hdu23-lab) — Wuxi, China
 - [Indego design](https://justadesignlist.com/studio/indego-design) — Macau, China
 - [Meat](https://justadesignlist.com/studio/meat) — Toronto, Beijing, Canada, China

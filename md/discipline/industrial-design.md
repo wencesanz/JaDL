@@ -1,6 +1,6 @@
 ---
-title: "20 industrial design studios worldwide, by city and country"
-description: "20 independent industrial design studios and designers from 11 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "21 industrial design studios worldwide, by city and country"
+description: "21 independent industrial design studios and designers from 11 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/industrial-design"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Industrial Design
 
-20 independent industrial design studios and designers from 11 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+21 independent industrial design studios and designers from 11 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [Ammunition](https://justadesignlist.com/studio/ammunition) — San Francisco, New York, USA
 - [Animal](https://justadesignlist.com/studio/animal) — San Francisco, USA
@@ -28,6 +28,7 @@ Discipline
 - [Office Ben Ganz](https://justadesignlist.com/studio/office-ben-ganz) — New York, USA
 - [Propelland](https://justadesignlist.com/studio/propelland) — Madrid, San Francisco, New York, Spain, USA
 - [PROWL Studio](https://justadesignlist.com/studio/prowl-studio) — Oakland, USA
+- [Studio Bookmark](https://justadesignlist.com/studio/studio-bookmark) — Austin, USA
 - [Studio Klass](https://justadesignlist.com/studio/studio-klass) — Milan, Italy
 - [Studio Matter](https://justadesignlist.com/studio/studio-matter) — London, England
 - [TERMS](https://justadesignlist.com/studio/terms) — Melbourne, Australia

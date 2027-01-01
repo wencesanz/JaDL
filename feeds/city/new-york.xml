@@ -5,8 +5,16 @@
     <link>https://justadesignlist.com/city/new-york</link>
     <description>New additions to Just a Design List: design studios in New York.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:57:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:56:00 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feeds/city/new-york.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Eric Timothy Carlson</title>
+      <link>https://justadesignlist.com/studio/eric-timothy-carlson</link>
+      <guid isPermaLink="true">https://justadesignlist.com/studio/eric-timothy-carlson</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:00 GMT</pubDate>
+      <description>Graphic Design — New York, USA. https://www.erictimothycarlson.com</description>
+      <category>Graphic Design</category>
+    </item>
     <item>
       <title>Under After</title>
       <link>https://justadesignlist.com/studio/under-after</link>
@@ -303,18 +311,6 @@
       <category>Advertising/Campaigns</category>
       <category>Illustration</category>
       <category>Packaging</category>
-    </item>
-    <item>
-      <title>Blurr Bureau</title>
-      <link>https://justadesignlist.com/studio/blurr-bureau</link>
-      <guid isPermaLink="true">https://justadesignlist.com/studio/blurr-bureau</guid>
-      <pubDate>Tue, 01 Sep 2026 10:25:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Interactive/Digital · Motion · Advertising/Campaigns — New York, USA. https://blurrbureau.com/</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Interactive/Digital</category>
-      <category>Motion</category>
-      <category>Advertising/Campaigns</category>
     </item>
   </channel>
 </rss>

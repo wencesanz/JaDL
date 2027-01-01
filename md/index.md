@@ -1,10 +1,10 @@
 ---
 title: "Just a Design List — A curated directory of design practices"
-description: "A slow, curated index of design studios and independent designers. 1522 entries across 179 countries."
+description: "A slow, curated index of design studios and independent designers. 1525 entries across 179 countries."
 url: "https://justadesignlist.com/"
 ---
 
-# 1522 design studios and independent designers, collected without ranking.
+# 1525 design studios and independent designers, collected without ranking.
 
 A working index of studios and independent designers whose practice the editor finds worth returning to. Entries are collected slowly, without ranking, and each is kept short on purpose — a pointer, not a review. Navigate by discipline, geography, or simply read it as a list.
 
@@ -12,6 +12,9 @@ A working index of studios and independent designers whose practice the editor f
 
 ## Recent additions
 
+- [Eric Timothy Carlson](https://justadesignlist.com/studio/eric-timothy-carlson) — New York, USA
+- [Studio Bookmark](https://justadesignlist.com/studio/studio-bookmark) — Austin, USA
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China
 - [Frakas](https://justadesignlist.com/studio/frakas) — Milan, Italy
 - [Post](https://justadesignlist.com/studio/post-dublin) — Dublin, Ireland
 - [Studio Abbasi / Design Associates](https://justadesignlist.com/studio/studio-abbasi-design-associates) — Toronto, Canada · Tehran, Iran
@@ -29,35 +32,32 @@ A working index of studios and independent designers whose practice the editor f
 - [Bodkin](https://justadesignlist.com/studio/bodkin) — Bath, England
 - [Office of Open Systems](https://justadesignlist.com/studio/office-of-open-systems) — Melbourne, Australia · London, England
 - [Studio Santo](https://justadesignlist.com/studio/studio-santo) — London, England
-- [Benjamin Tuttle](https://justadesignlist.com/studio/benjamin-tuttle) — New York, USA
-- [Local Remote](https://justadesignlist.com/studio/local-remote) — Taipei, Taiwan
-- [Zach Lansdale](https://justadesignlist.com/studio/zach-lansdale) — Norwalk, USA
 
 ## By discipline
 
-- [Branding](https://justadesignlist.com/discipline/branding) (1208)
-- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (936)
+- [Branding](https://justadesignlist.com/discipline/branding) (1210)
+- [Graphic Design](https://justadesignlist.com/discipline/graphic-design) (939)
 - [Interactive/Digital](https://justadesignlist.com/discipline/interactive-digital) (759)
-- [Packaging](https://justadesignlist.com/discipline/packaging) (479)
+- [Packaging](https://justadesignlist.com/discipline/packaging) (481)
 - [Motion](https://justadesignlist.com/discipline/motion) (240)
-- [Typography](https://justadesignlist.com/discipline/typography) (200)
+- [Typography](https://justadesignlist.com/discipline/typography) (201)
 - [Advertising/Campaigns](https://justadesignlist.com/discipline/advertising-campaigns) (148)
 - [Illustration](https://justadesignlist.com/discipline/illustration) (116)
-- [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (20)
+- [Industrial Design](https://justadesignlist.com/discipline/industrial-design) (21)
 
 ## By region
 
 - [Iberia](https://justadesignlist.com/region/iberia) (207)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (250)
-- [North America](https://justadesignlist.com/region/north-america) (360)
+- [North America](https://justadesignlist.com/region/north-america) (362)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Oceania](https://justadesignlist.com/region/oceania) (97)
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (397)
-- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (99)
+- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (100)
 
 ## Most represented countries
 
-- [USA](https://justadesignlist.com/country/usa) (347)
+- [USA](https://justadesignlist.com/country/usa) (349)
 - [England](https://justadesignlist.com/country/england) (253)
 - [Spain](https://justadesignlist.com/country/spain) (204)
 - [Germany](https://justadesignlist.com/country/germany) (101)

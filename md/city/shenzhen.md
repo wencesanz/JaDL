@@ -1,6 +1,6 @@
 ---
-title: "2 design studios in Shenzhen: Branding, Advertising/Campaigns & more"
-description: "2 independent design studios in Shenzhen, hand-picked: branding, advertising/campaigns and graphic design. Each with a link to its website and work."
+title: "3 design studios in Shenzhen: Branding, Graphic Design & more"
+description: "3 independent design studios in Shenzhen, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/city/shenzhen"
 ---
 
@@ -10,9 +10,10 @@ City
 
 # Shenzhen
 
-2 independent design studios in Shenzhen, hand-picked: branding, advertising/campaigns and graphic design. Each with a link to its website and work.
+3 independent design studios in Shenzhen, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [Design by AO](https://justadesignlist.com/studio/design-by-ao) — Shenzhen, China
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China
 - [Snøhetta](https://justadesignlist.com/studio/sn-hetta) — Oslo, New York, San Francisco, Paris, Hong Kong, Melbourne, Innsbruck, Shenzhen, Adelaide, Norway, Australia, USA, France, Austria, China
 
 ---

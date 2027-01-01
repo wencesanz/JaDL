@@ -1,6 +1,6 @@
 ---
-title: "16 branding design studios in China"
-description: "16 independent branding studios in China, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "17 branding design studios in China"
+description: "17 independent branding studios in China, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/china/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in China
 
-16 independent branding studios in China, hand-picked for Just a Design List. Each with a link to its website and work.
+17 independent branding studios in China, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [2 x 4](https://justadesignlist.com/studio/2-x-4) — New York, Beijing, USA, China
@@ -19,6 +19,7 @@ Country · Branding
 - [Blow](https://justadesignlist.com/studio/blow) — Hong Kong, China
 - [BY-ENJOY](https://justadesignlist.com/studio/by-enjoy) — China
 - [Design by AO](https://justadesignlist.com/studio/design-by-ao) — Shenzhen, China
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China
 - [HDU²³ Lab](https://justadesignlist.com/studio/hdu23-lab) — Wuxi, China
 - [Indego design](https://justadesignlist.com/studio/indego-design) — Macau, China
 - [Meat](https://justadesignlist.com/studio/meat) — Toronto, Beijing, Canada, China

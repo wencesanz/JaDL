@@ -1,6 +1,6 @@
 ---
-title: "278 branding design studios in USA"
-description: "278 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "279 branding design studios in USA"
+description: "279 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/usa/branding"
 ---
 
@@ -10,7 +10,7 @@ Country · Branding
 
 # Branding in USA
 
-278 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
+279 independent branding studios in USA, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [&Walsh](https://justadesignlist.com/studio/andwalsh) — New York, USA
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -242,6 +242,7 @@ Country · Branding
 - [Studia Studio](https://justadesignlist.com/studio/studia-studio) — Jersey City, USA
 - [Studio & Marie](https://justadesignlist.com/studio/studio-and-marie) — New York, USA
 - [Studio Anthony Lane](https://justadesignlist.com/studio/studio-anthony-lane) — Minneapolis, USA
+- [Studio Bookmark](https://justadesignlist.com/studio/studio-bookmark) — Austin, USA
 - [Studio Freight](https://justadesignlist.com/studio/studio-freight) — Columbus, USA
 - [Studio Half Decent](https://justadesignlist.com/studio/studio-half-decent) — Los Angeles, USA
 - [Studio Herrström](https://justadesignlist.com/studio/studio-herrstrom) — New York, USA

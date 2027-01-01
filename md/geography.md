@@ -12,15 +12,15 @@ Geography
 
 - [Iberia](https://justadesignlist.com/region/iberia) (207)
 - [UK & Ireland](https://justadesignlist.com/region/uk-and-ireland) (250)
-- [North America](https://justadesignlist.com/region/north-america) (360)
+- [North America](https://justadesignlist.com/region/north-america) (362)
 - [Nordics](https://justadesignlist.com/region/nordics) (111)
 - [Oceania](https://justadesignlist.com/region/oceania) (97)
 - [Rest of Europe](https://justadesignlist.com/region/rest-of-europe) (397)
-- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (99)
+- [Rest of the world](https://justadesignlist.com/region/rest-of-the-world) (100)
 
 ## Countries
 
-- [USA](https://justadesignlist.com/country/usa) (347)
+- [USA](https://justadesignlist.com/country/usa) (349)
 - [England](https://justadesignlist.com/country/england) (253)
 - [Spain](https://justadesignlist.com/country/spain) (204)
 - [Germany](https://justadesignlist.com/country/germany) (101)
@@ -37,7 +37,7 @@ Geography
 - [Austria](https://justadesignlist.com/country/austria) (21)
 - [Belgium](https://justadesignlist.com/country/belgium) (20)
 - [Finland](https://justadesignlist.com/country/finland) (20)
-- [China](https://justadesignlist.com/country/china) (18)
+- [China](https://justadesignlist.com/country/china) (19)
 - [New Zealand](https://justadesignlist.com/country/new-zealand) (18)
 - [Poland](https://justadesignlist.com/country/poland) (17)
 - [Greece](https://justadesignlist.com/country/greece) (16)
@@ -89,7 +89,7 @@ Geography
 ## Cities
 
 - [London](https://justadesignlist.com/city/london) (203)
-- [New York](https://justadesignlist.com/city/new-york) (176)
+- [New York](https://justadesignlist.com/city/new-york) (177)
 - [Barcelona](https://justadesignlist.com/city/barcelona) (95)
 - [Paris](https://justadesignlist.com/city/paris) (77)
 - [Los Angeles](https://justadesignlist.com/city/los-angeles) (59)
@@ -131,9 +131,9 @@ Geography
 - [Lausanne](https://justadesignlist.com/city/lausanne) (8)
 - [Malaga](https://justadesignlist.com/city/malaga) (8)
 - [Stuttgart](https://justadesignlist.com/city/stuttgart) (8)
+- [Austin](https://justadesignlist.com/city/austin) (7)
 - [Hong Kong](https://justadesignlist.com/city/hong-kong) (7)
 - [Sao Paulo](https://justadesignlist.com/city/sao-paulo) (7)
-- [Austin](https://justadesignlist.com/city/austin) (6)
 - [Brussels](https://justadesignlist.com/city/brussels) (6)
 - [Budapest](https://justadesignlist.com/city/budapest) (6)
 - [Dubai](https://justadesignlist.com/city/dubai) (6)

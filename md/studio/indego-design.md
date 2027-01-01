@@ -1,12 +1,12 @@
 ---
 title: "Indego design — Branding, Macau, China · Just a Design List"
-description: "Indego design: branding, packaging and graphic design practice based in Macau, China. The only studio from Macau, one of 18 from China on Just a Design List, added in July 2026."
+description: "Indego design: branding, packaging and graphic design practice based in Macau, China. The only studio from Macau, one of 19 from China on Just a Design List, added in July 2026."
 url: "https://justadesignlist.com/studio/indego-design"
 ---
 
 # Indego design
 
-Indego design: branding, packaging and graphic design practice based in Macau, China. The only studio from Macau, one of 18 from China on Just a Design List, added in July 2026.
+Indego design: branding, packaging and graphic design practice based in Macau, China. The only studio from Macau, one of 19 from China on Just a Design List, added in July 2026.
 
 - **Discipline:** Branding, Packaging, Graphic Design
 - **City:** Macau

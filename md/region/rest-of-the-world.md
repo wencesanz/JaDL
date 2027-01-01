@@ -1,6 +1,6 @@
 ---
-title: "99 design studios in the rest of the world: Branding, Graphic Design & more"
-description: "99 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
+title: "100 design studios in the rest of the world: Branding, Graphic Design & more"
+description: "100 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work."
 url: "https://justadesignlist.com/region/rest-of-the-world"
 ---
 
@@ -10,7 +10,7 @@ Region
 
 # Rest of the world
 
-99 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
+100 independent design studios in the rest of the world, hand-picked: branding, graphic design and packaging. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [++hellohello](https://justadesignlist.com/studio/hellohello) — Montevideo, Uruguay
@@ -36,6 +36,7 @@ Region
 - [Design by AO](https://justadesignlist.com/studio/design-by-ao) — Shenzhen, China
 - [Do Not Design](https://justadesignlist.com/studio/do-not-design) — Singapore, Singapore
 - [Dum Dum Studio ®](https://justadesignlist.com/studio/dum-dum-studio) — Monterrey, Mexico
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China
 - [Essentis](https://justadesignlist.com/studio/essentis) — Porto Alegre, Brazil
 - [Estudio Blende](https://justadesignlist.com/studio/estudio-blende) — Montevideo, Uruguay
 - [Estudio Cariño](https://justadesignlist.com/studio/estudio-carino) — Guadalajara, Mexico

@@ -1,12 +1,12 @@
 ---
 title: "Under After — Branding, New York, USA · Just a Design List"
-description: "Under After: branding, graphic design and typography practice based in New York, USA. One of 176 studios from New York on Just a Design List, added in December 2026."
+description: "Under After: branding, graphic design and typography practice based in New York, USA. One of 177 studios from New York on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/under-after"
 ---
 
 # Under After
 
-Under After: branding, graphic design and typography practice based in New York, USA. One of 176 studios from New York on Just a Design List, added in December 2026.
+Under After: branding, graphic design and typography practice based in New York, USA. One of 177 studios from New York on Just a Design List, added in December 2026.
 
 - **Discipline:** Branding, Graphic Design, Typography, Interactive/Digital
 - **City:** New York

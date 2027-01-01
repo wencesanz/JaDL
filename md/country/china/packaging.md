@@ -1,6 +1,6 @@
 ---
-title: "12 packaging design studios in China"
-description: "12 independent packaging studios in China, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "13 packaging design studios in China"
+description: "13 independent packaging studios in China, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/country/china/packaging"
 ---
 
@@ -10,12 +10,13 @@ Country · Packaging
 
 # Packaging in China
 
-12 independent packaging studios in China, hand-picked for Just a Design List. Each with a link to its website and work.
+13 independent packaging studios in China, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [BD85BD85](https://justadesignlist.com/studio/bd85bd85) — Hong Kong, London, China, England
 - [Blow](https://justadesignlist.com/studio/blow) — Hong Kong, China
 - [Design by AO](https://justadesignlist.com/studio/design-by-ao) — Shenzhen, China
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China
 - [HDU²³ Lab](https://justadesignlist.com/studio/hdu23-lab) — Wuxi, China
 - [Indego design](https://justadesignlist.com/studio/indego-design) — Macau, China
 - [Meat](https://justadesignlist.com/studio/meat) — Toronto, Beijing, Canada, China

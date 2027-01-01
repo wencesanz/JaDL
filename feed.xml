@@ -5,8 +5,38 @@
     <link>https://justadesignlist.com</link>
     <description>A hand-edited list of design studios and freelances around the world. Curated by Wences Sanz-Alonso, from Madrid.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:42:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:23:06 GMT</lastBuildDate>
     <atom:link href="https://justadesignlist.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Eric Timothy Carlson</title>
+      <link>https://www.erictimothycarlson.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/eric-timothy-carlson</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:00 GMT</pubDate>
+      <description>Graphic Design — New York, USA.</description>
+      <category>Graphic Design</category>
+    </item>
+    <item>
+      <title>Studio Bookmark</title>
+      <link>https://studio-bookmark.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/studio-bookmark</guid>
+      <pubDate>Fri, 01 Jan 2027 16:54:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Packaging · Industrial Design — Austin, USA.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Packaging</category>
+      <category>Industrial Design</category>
+    </item>
+    <item>
+      <title>DXD Studio</title>
+      <link>https://dxdxdxd.com</link>
+      <guid isPermaLink="false">https://justadesignlist.com/studio/dxd-studio</guid>
+      <pubDate>Fri, 01 Jan 2027 16:51:00 GMT</pubDate>
+      <description>Branding · Graphic Design · Typography · Packaging — Shenzhen, China.</description>
+      <category>Branding</category>
+      <category>Graphic Design</category>
+      <category>Typography</category>
+      <category>Packaging</category>
+    </item>
     <item>
       <title>Frakas</title>
       <link>https://frakas.design</link>
@@ -277,38 +307,6 @@
       <category>Interactive/Digital</category>
       <category>Typography</category>
       <category>Industrial Design</category>
-    </item>
-    <item>
-      <title>Ortolan</title>
-      <link>https://ortolan.com.au/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/ortolan</guid>
-      <pubDate>Tue, 01 Dec 2026 14:13:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Advertising/Campaigns · Interactive/Digital · Packaging — Melbourne, Australia.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Advertising/Campaigns</category>
-      <category>Interactive/Digital</category>
-      <category>Packaging</category>
-    </item>
-    <item>
-      <title>Oscar Pico</title>
-      <link>https://www.oscarpico.es/</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/oscar-pico</guid>
-      <pubDate>Tue, 01 Dec 2026 13:51:00 GMT</pubDate>
-      <description>Interactive/Digital — Madrid, Spain.</description>
-      <category>Interactive/Digital</category>
-    </item>
-    <item>
-      <title>Amanda Guo</title>
-      <link>https://byamandaguo.com</link>
-      <guid isPermaLink="false">https://justadesignlist.com/studio/amanda-guo</guid>
-      <pubDate>Mon, 30 Nov 2026 14:38:00 GMT</pubDate>
-      <description>Branding · Graphic Design · Typography · Motion · Interactive/Digital — New York, USA.</description>
-      <category>Branding</category>
-      <category>Graphic Design</category>
-      <category>Typography</category>
-      <category>Motion</category>
-      <category>Interactive/Digital</category>
     </item>
   </channel>
 </rss>

@@ -1,12 +1,12 @@
 ---
 title: "Benjamin Tuttle — Typography, New York, USA · Just a Design List"
-description: "Benjamin Tuttle: typography and graphic design practice based in New York, USA. One of 176 studios from New York on Just a Design List, added in December 2026."
+description: "Benjamin Tuttle: typography and graphic design practice based in New York, USA. One of 177 studios from New York on Just a Design List, added in December 2026."
 url: "https://justadesignlist.com/studio/benjamin-tuttle"
 ---
 
 # Benjamin Tuttle
 
-Benjamin Tuttle: typography and graphic design practice based in New York, USA. One of 176 studios from New York on Just a Design List, added in December 2026.
+Benjamin Tuttle: typography and graphic design practice based in New York, USA. One of 177 studios from New York on Just a Design List, added in December 2026.
 
 - **Discipline:** Typography, Graphic Design
 - **City:** New York

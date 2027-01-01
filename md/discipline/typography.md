@@ -1,6 +1,6 @@
 ---
-title: "200 typography design studios worldwide, by city and country"
-description: "200 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work."
+title: "201 typography design studios worldwide, by city and country"
+description: "201 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work."
 url: "https://justadesignlist.com/discipline/typography"
 ---
 
@@ -10,7 +10,7 @@ Discipline
 
 # Typography
 
-200 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work.
+201 independent typography studios and designers from 32 countries, hand-picked for Just a Design List. Each with a link to its website and work.
 
 - [.Oddity Studio](https://justadesignlist.com/studio/oddity-studio) — Hong Kong, China
 - [1stAveDesign](https://justadesignlist.com/studio/1stavedesign) — Buenos Aires, New York, London, Los Angeles, Argentina, USA, England
@@ -62,6 +62,7 @@ Discipline
 - [Domino New York](https://justadesignlist.com/studio/domino-new-york) — New York, USA
 - [Due Studio](https://justadesignlist.com/studio/due-studio) — Perugia, Italy
 - [Dum Dum Studio ®](https://justadesignlist.com/studio/dum-dum-studio) — Monterrey, Mexico
+- [DXD Studio](https://justadesignlist.com/studio/dxd-studio) — Shenzhen, China
 - [edition.studio](https://justadesignlist.com/studio/edition-studio) — New York, USA
 - [Emi Takahashi](https://justadesignlist.com/studio/emi-takahashi) — Montreal, Canada
 - [Emily Klaebe](https://justadesignlist.com/studio/emily-klaebe) — Portland, USA
@@ -211,7 +212,6 @@ Discipline
 - [Yorgo&Co.](https://justadesignlist.com/studio/yorgoandco) — Paris, France
 - [YummyColours](https://justadesignlist.com/studio/yummycolours) — New York, Copenhagen, USA, Denmark
 - [z creative labs](https://justadesignlist.com/studio/z-creative-labs) — Zurich, Switzerland
-- [ZAINA](https://justadesignlist.com/studio/zaina) — Paris, Barcelona, France, Spain
 
 ---
 

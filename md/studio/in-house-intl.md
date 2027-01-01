@@ -1,12 +1,12 @@
 ---
 title: "In-House Intl — Branding, Austin, USA · Just a Design List"
-description: "In-House Intl: branding, graphic design and typography practice based in Austin, USA. One of 6 studios from Austin on Just a Design List, added in May 2026."
+description: "In-House Intl: branding, graphic design and typography practice based in Austin, USA. One of 7 studios from Austin on Just a Design List, added in May 2026."
 url: "https://justadesignlist.com/studio/in-house-intl"
 ---
 
 # In-House Intl
 
-In-House Intl: branding, graphic design and typography practice based in Austin, USA. One of 6 studios from Austin on Just a Design List, added in May 2026.
+In-House Intl: branding, graphic design and typography practice based in Austin, USA. One of 7 studios from Austin on Just a Design List, added in May 2026.
 
 - **Discipline:** Branding, Graphic Design, Typography
 - **City:** Austin
@@ -25,6 +25,7 @@ In-House Intl: branding, graphic design and typography practice based in Austin,
 - [Clay](https://justadesignlist.com/studio/clay)
 - [Goodside](https://justadesignlist.com/studio/goodside)
 - [Marina Zertuche](https://justadesignlist.com/studio/marina-zertuche)
+- [Studio Bookmark](https://justadesignlist.com/studio/studio-bookmark)
 - [Superexpresso](https://justadesignlist.com/studio/superexpresso)
 
 ---
