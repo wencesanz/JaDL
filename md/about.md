@@ -12,7 +12,7 @@ A working index of studios and independent designers whose practice the editor f
 
 The index is not exhaustive and makes no attempt to be. It favours small and medium studios, independent practices, and designers who publish their own work clearly on the open web.
 
-© 2026. Updated regularly with new studios and reader suggestions.
+© 2027. Updated regularly with new studios and reader suggestions.
 
 Made with love for design by Wences Sanz-Alonso, from Madrid.
 

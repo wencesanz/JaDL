@@ -38,7 +38,7 @@ window.SITE = {
     rss: "/feed.xml",
   },
   colophon: [
-    "© 2026. Updated regularly with new studios and reader suggestions.",
+    "© " + new Date().getFullYear() + ". Updated regularly with new studios and reader suggestions.", // year updates itself
     "Made with love for design by Wences Sanz-Alonso, from Madrid.",
   ],
 };
